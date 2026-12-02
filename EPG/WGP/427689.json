@@ -1,567 +1,363 @@
 [
     {
-        "start":  "2026-12-01T00:00:00.0000000",
+        "start":  "2026-12-02T00:00:00.0000000",
+        "title":  "Homegrown: The Bridge to Brooklyn",
+        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
+        "end":  "2026-12-02T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T00:30:00.0000000",
+        "title":  "The Bridge",
+        "desc":  "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season. Miscellaneous",
+        "end":  "2026-12-02T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T01:00:00.0000000",
+        "title":  "From Badalona to Brooklyn: The Jordi Fernandez Story",
+        "desc":  "",
+        "end":  "2026-12-02T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T02:30:00.0000000",
+        "title":  "Sportico Sports Business",
+        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
+        "end":  "2026-12-02T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T03:00:00.0000000",
+        "title":  "The Bare Knuckle Show",
+        "desc":  "Host Brian Soscia discusses combat sporting news, exclusive BKFC content, interviews \u0026 more from the past month. Martial Arts",
+        "end":  "2026-12-02T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T03:30:00.0000000",
+        "title":  "BKFC Rewind",
+        "desc":  "Revisit the Bare Knuckle Fighting Championship\u0027s events. Martial Arts",
+        "end":  "2026-12-02T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T04:30:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-02T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T05:00:00.0000000",
+        "title":  "Men\u0027s Club Soccer Friendlies. Liverpool vs. Wrexham",
+        "desc":  "Coverage of exhibition matches between men\u0027s club teams. Soccer",
+        "end":  "2026-12-02T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T07:00:00.0000000",
+        "title":  "Bonnies Insider",
+        "desc":  "",
+        "end":  "2026-12-02T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T07:30:00.0000000",
+        "title":  "Supergirl Surf Pro 2026. Oceanside, Calif",
+        "desc":  "",
+        "end":  "2026-12-02T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T08:30:00.0000000",
+        "title":  "Brooklyn Nets Magazine",
+        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
+        "end":  "2026-12-02T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T09:00:00.0000000",
+        "title":  "CenterStage. Best of Volume 1",
+        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
+        "end":  "2026-12-02T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T10:00:00.0000000",
+        "title":  "CenterStage. Best of Volume 2",
+        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
+        "end":  "2026-12-02T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T11:00:00.0000000",
+        "title":  "Swing Clinic With Jimmy Hanlin",
+        "desc":  "Golf tips, strategy and review of products. Golf",
+        "end":  "2026-12-02T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T11:30:00.0000000",
+        "title":  "Swing Clinic With Jimmy Hanlin",
+        "desc":  "Golf tips, strategy and review of products. Golf",
+        "end":  "2026-12-02T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T12:00:00.0000000",
+        "title":  "Nets Pod. Jason Kidd",
+        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
+        "end":  "2026-12-02T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T12:30:00.0000000",
+        "title":  "Homegrown: The Bridge to Brooklyn",
+        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
+        "end":  "2026-12-02T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T13:00:00.0000000",
+        "title":  "Homegrown: The Path to Pinstripes",
+        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
+        "end":  "2026-12-02T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T13:30:00.0000000",
+        "title":  "Breaking Par",
+        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
+        "end":  "2026-12-02T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T14:00:00.0000000",
+        "title":  "Breaking Par",
+        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
+        "end":  "2026-12-02T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T14:30:00.0000000",
+        "title":  "Sportico Sports Business",
+        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
+        "end":  "2026-12-02T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T15:00:00.0000000",
+        "title":  "The Stadium",
+        "desc":  "Go behind the scenes of one of the most iconic sports venues in the world, where the magic of baseball meets the meticulous operations that make it all possible. See the cathedral in the Bronx like you\u0027ve never seen it before! Baseball",
+        "end":  "2026-12-02T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T15:30:00.0000000",
+        "title":  "Homegrown: The Path to Pinstripes",
+        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
+        "end":  "2026-12-02T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T16:00:00.0000000",
+        "title":  "Yankeeography. Yogi Berra",
+        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
+        "end":  "2026-12-02T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T17:00:00.0000000",
+        "title":  "Yankeeography. Whitey Ford",
+        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
+        "end":  "2026-12-02T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T18:00:00.0000000",
+        "title":  "Nets Generation",
+        "desc":  "Follow the NBA journeys of the 2025 Brooklyn Nets rookie class. Miscellaneous",
+        "end":  "2026-12-02T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T18:30:00.0000000",
+        "title":  "Brooklyn Nets Magazine",
+        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
+        "end":  "2026-12-02T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T19:00:00.0000000",
+        "title":  "Yankees Classics",
+        "desc":  "Great games and individual performances of past telecasts. Baseball",
+        "end":  "2026-12-02T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T20:00:00.0000000",
+        "title":  "Bronx Beat. Best of Season 4",
+        "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
+        "end":  "2026-12-02T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T21:00:00.0000000",
+        "title":  "AC Milan Magazine",
+        "desc":  "",
+        "end":  "2026-12-03T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T00:00:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T00:30:00.0000000",
         "title":  "â‹— Brooklyn Nets Pregame",
         "desc":  "News and scores; game preview; analysis of both teams. Basketball",
-        "end":  "2026-12-01T00:30:00.0000000"
+        "end":  "2026-12-03T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T00:30:00.0000000",
-        "title":  "â‹— NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T03:00:00.0000000"
+        "start":  "2026-12-03T01:00:00.0000000",
+        "title":  "â‹— NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T03:30:00.0000000"
     },
     {
-        "start":  "2026-12-01T03:00:00.0000000",
+        "start":  "2026-12-03T03:30:00.0000000",
         "title":  "â‹— Brooklyn Nets Postgame",
         "desc":  "News, scores and highlights; interviews with players and coaches; analysis of the game. Basketball",
-        "end":  "2026-12-01T03:30:00.0000000"
+        "end":  "2026-12-03T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T03:30:00.0000000",
-        "title":  "Yankees Hot Stove",
-        "desc":  "Discussion and analysis of baseball\u0027s off-season news and roster moves. Baseball",
-        "end":  "2026-12-01T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T04:30:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-01T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T05:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T08:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T11:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-01T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T11:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-01T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T12:00:00.0000000",
-        "title":  "18 Holes With Natalie Gulbis and Jimmy Hanlin. Phoenix Cup",
-        "desc":  "Jimmy Hanlin and Natalie Gulbis showcase some of the best golf destinations. Golf",
-        "end":  "2026-12-01T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T12:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-01T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T13:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T16:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T19:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T22:00:00.0000000",
-        "title":  "The Story of My Number. Willie Randolph",
+        "start":  "2026-12-03T04:00:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
         "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-01T22:30:00.0000000"
+        "end":  "2026-12-03T04:30:00.0000000"
     },
     {
-        "start":  "2026-12-01T22:30:00.0000000",
-        "title":  "The Story of My Number. Joe Girardi",
-        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-01T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T23:00:00.0000000",
-        "title":  "Pinstripe Plates",
-        "desc":  "",
-        "end":  "2026-12-01T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T23:30:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-02T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T00:00:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-02T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T00:30:00.0000000",
-        "title":  "The Bridge",
-        "desc":  "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season. Miscellaneous",
-        "end":  "2026-12-02T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T01:00:00.0000000",
-        "title":  "From Badalona to Brooklyn: The Jordi Fernandez Story",
-        "desc":  "",
-        "end":  "2026-12-02T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T02:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-02T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T03:00:00.0000000",
-        "title":  "The Bare Knuckle Show",
-        "desc":  "Host Brian Soscia discusses combat sporting news, exclusive BKFC content, interviews \u0026 more from the past month. Martial Arts",
-        "end":  "2026-12-02T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T03:30:00.0000000",
-        "title":  "BKFC Rewind",
-        "desc":  "Revisit the Bare Knuckle Fighting Championship\u0027s events. Martial Arts",
-        "end":  "2026-12-02T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T04:30:00.0000000",
+        "start":  "2026-12-03T04:30:00.0000000",
         "title":  "Yankees Magazine",
         "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-02T05:00:00.0000000"
+        "end":  "2026-12-03T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T05:00:00.0000000",
-        "title":  "Men\u0027s Club Soccer Friendlies. Liverpool vs. Wrexham",
-        "desc":  "Coverage of exhibition matches between men\u0027s club teams. Soccer",
-        "end":  "2026-12-02T07:00:00.0000000"
+        "start":  "2026-12-03T05:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T07:00:00.0000000",
-        "title":  "Bonnies Insider",
-        "desc":  "",
-        "end":  "2026-12-02T07:30:00.0000000"
+        "start":  "2026-12-03T08:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T11:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T07:30:00.0000000",
-        "title":  "Supergirl Surf Pro 2026. Oceanside, Calif",
-        "desc":  "",
-        "end":  "2026-12-02T08:30:00.0000000"
+        "start":  "2026-12-03T11:00:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 1 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "PGA pro Jimmy Hanlin and golf influencer Claire Hogle visit Feather Sound Country Club near St. Pete-Clearwater, Florida, for a mix of golf instruction and local flavor. Golf",
+        "end":  "2026-12-03T11:30:00.0000000"
     },
     {
-        "start":  "2026-12-02T08:30:00.0000000",
-        "title":  "Brooklyn Nets Magazine",
-        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
-        "end":  "2026-12-02T09:00:00.0000000"
+        "start":  "2026-12-03T11:30:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 2 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "Jimmy Hanlin and Claire Hogle share short game tips while playing Feather Sound near St. Pete-Clearwater. They demonstrate how to add spin to chip shots, escape trouble from the woods, and use a clever dollar bill drill for bunker play. Golf",
+        "end":  "2026-12-03T12:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T09:00:00.0000000",
-        "title":  "CenterStage. Best of Volume 1",
-        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
-        "end":  "2026-12-02T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T10:00:00.0000000",
-        "title":  "CenterStage. Best of Volume 2",
-        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
-        "end":  "2026-12-02T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T11:00:00.0000000",
-        "title":  "Swing Clinic With Jimmy Hanlin",
-        "desc":  "Golf tips, strategy and review of products. Golf",
-        "end":  "2026-12-02T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T11:30:00.0000000",
-        "title":  "Swing Clinic With Jimmy Hanlin",
-        "desc":  "Golf tips, strategy and review of products. Golf",
-        "end":  "2026-12-02T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T12:00:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-02T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T12:30:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-02T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T13:00:00.0000000",
-        "title":  "Homegrown: The Path to Pinstripes",
-        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
-        "end":  "2026-12-02T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T13:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-02T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T14:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-02T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T14:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-02T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T15:00:00.0000000",
-        "title":  "The Stadium",
-        "desc":  "Go behind the scenes of one of the most iconic sports venues in the world, where the magic of baseball meets the meticulous operations that make it all possible. See the cathedral in the Bronx like you\u0027ve never seen it before! Baseball",
-        "end":  "2026-12-02T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T15:30:00.0000000",
-        "title":  "Homegrown: The Path to Pinstripes",
-        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
-        "end":  "2026-12-02T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T16:00:00.0000000",
-        "title":  "Yankeeography. Yogi Berra",
-        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
-        "end":  "2026-12-02T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T17:00:00.0000000",
-        "title":  "Yankeeography. Whitey Ford",
-        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
-        "end":  "2026-12-02T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T18:00:00.0000000",
-        "title":  "Nets Generation",
-        "desc":  "Follow the NBA journeys of the 2025 Brooklyn Nets rookie class. Miscellaneous",
-        "end":  "2026-12-02T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T18:30:00.0000000",
-        "title":  "Brooklyn Nets Magazine",
-        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
-        "end":  "2026-12-02T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T19:00:00.0000000",
-        "title":  "Yankees Classics",
-        "desc":  "Great games and individual performances of past telecasts. Baseball",
-        "end":  "2026-12-02T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T20:00:00.0000000",
-        "title":  "Bronx Beat. Best of Season 4",
-        "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
-        "end":  "2026-12-03T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T00:00:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-02T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T00:30:00.0000000",
-        "title":  "The Bridge",
-        "desc":  "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season. Miscellaneous",
-        "end":  "2026-12-02T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T01:00:00.0000000",
-        "title":  "From Badalona to Brooklyn: The Jordi Fernandez Story",
-        "desc":  "",
-        "end":  "2026-12-02T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T02:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-02T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T03:00:00.0000000",
-        "title":  "The Bare Knuckle Show",
-        "desc":  "Host Brian Soscia discusses combat sporting news, exclusive BKFC content, interviews \u0026 more from the past month. Martial Arts",
-        "end":  "2026-12-02T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T03:30:00.0000000",
-        "title":  "BKFC Rewind",
-        "desc":  "Revisit the Bare Knuckle Fighting Championship\u0027s events. Martial Arts",
-        "end":  "2026-12-02T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T04:30:00.0000000",
+        "start":  "2026-12-03T12:00:00.0000000",
         "title":  "Yankees Magazine",
         "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-02T05:00:00.0000000"
+        "end":  "2026-12-03T12:30:00.0000000"
     },
     {
-        "start":  "2026-12-02T05:00:00.0000000",
-        "title":  "Men\u0027s Club Soccer Friendlies. Liverpool vs. Wrexham",
-        "desc":  "Coverage of exhibition matches between men\u0027s club teams. Soccer",
-        "end":  "2026-12-02T07:00:00.0000000"
+        "start":  "2026-12-03T12:30:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
+        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
+        "end":  "2026-12-03T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T07:00:00.0000000",
-        "title":  "Bonnies Insider",
-        "desc":  "",
-        "end":  "2026-12-02T07:30:00.0000000"
+        "start":  "2026-12-03T13:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T16:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T07:30:00.0000000",
-        "title":  "Supergirl Surf Pro 2026. Oceanside, Calif",
-        "desc":  "",
-        "end":  "2026-12-02T08:30:00.0000000"
+        "start":  "2026-12-03T16:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T08:30:00.0000000",
-        "title":  "Brooklyn Nets Magazine",
-        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
-        "end":  "2026-12-02T09:00:00.0000000"
+        "start":  "2026-12-03T19:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-04T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-02T09:00:00.0000000",
-        "title":  "CenterStage. Best of Volume 1",
-        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
-        "end":  "2026-12-02T10:00:00.0000000"
+        "start":  "2026-12-03T00:00:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T00:30:00.0000000"
     },
     {
-        "start":  "2026-12-02T10:00:00.0000000",
-        "title":  "CenterStage. Best of Volume 2",
-        "desc":  "Superstars of sports and entertainment discuss their lives as major figures who love sports. Talk Show",
-        "end":  "2026-12-02T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T11:00:00.0000000",
-        "title":  "Swing Clinic With Jimmy Hanlin",
-        "desc":  "Golf tips, strategy and review of products. Golf",
-        "end":  "2026-12-02T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T11:30:00.0000000",
-        "title":  "Swing Clinic With Jimmy Hanlin",
-        "desc":  "Golf tips, strategy and review of products. Golf",
-        "end":  "2026-12-02T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T12:00:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-02T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T12:30:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-02T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T13:00:00.0000000",
-        "title":  "Homegrown: The Path to Pinstripes",
-        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
-        "end":  "2026-12-02T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T13:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-02T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T14:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-02T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T14:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-02T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T15:00:00.0000000",
-        "title":  "The Stadium",
-        "desc":  "Go behind the scenes of one of the most iconic sports venues in the world, where the magic of baseball meets the meticulous operations that make it all possible. See the cathedral in the Bronx like you\u0027ve never seen it before! Baseball",
-        "end":  "2026-12-02T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T15:30:00.0000000",
-        "title":  "Homegrown: The Path to Pinstripes",
-        "desc":  "Yankees fans get a look at the Scranton/Wilkes-Barre RailRiders, the New York Yankees\u0027 Triple-A team. Baseball",
-        "end":  "2026-12-02T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T16:00:00.0000000",
-        "title":  "Yankeeography. Yogi Berra",
-        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
-        "end":  "2026-12-02T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T17:00:00.0000000",
-        "title":  "Yankeeography. Whitey Ford",
-        "desc":  "The greatest names in Yankee history are brought to life in this biography series. Baseball",
-        "end":  "2026-12-02T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T18:00:00.0000000",
-        "title":  "Nets Generation",
-        "desc":  "Follow the NBA journeys of the 2025 Brooklyn Nets rookie class. Miscellaneous",
-        "end":  "2026-12-02T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T18:30:00.0000000",
-        "title":  "Brooklyn Nets Magazine",
-        "desc":  "Highlight show of the Brooklyn Nets; interviews with players and coaches. News Magazine, Sports",
-        "end":  "2026-12-02T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T19:00:00.0000000",
-        "title":  "Yankees Classics",
-        "desc":  "Great games and individual performances of past telecasts. Baseball",
-        "end":  "2026-12-02T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T20:00:00.0000000",
-        "title":  "Bronx Beat. Best of Season 4",
-        "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
-        "end":  "2026-12-03T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T00:00:00.0000000",
+        "start":  "2026-12-03T00:30:00.0000000",
         "title":  "â‹— Brooklyn Nets Pregame",
         "desc":  "News and scores; game preview; analysis of both teams. Basketball",
-        "end":  "2026-12-01T00:30:00.0000000"
+        "end":  "2026-12-03T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T00:30:00.0000000",
-        "title":  "â‹— NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T03:00:00.0000000"
+        "start":  "2026-12-03T01:00:00.0000000",
+        "title":  "â‹— NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T03:30:00.0000000"
     },
     {
-        "start":  "2026-12-01T03:00:00.0000000",
+        "start":  "2026-12-03T03:30:00.0000000",
         "title":  "â‹— Brooklyn Nets Postgame",
         "desc":  "News, scores and highlights; interviews with players and coaches; analysis of the game. Basketball",
-        "end":  "2026-12-01T03:30:00.0000000"
+        "end":  "2026-12-03T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T03:30:00.0000000",
-        "title":  "Yankees Hot Stove",
-        "desc":  "Discussion and analysis of baseball\u0027s off-season news and roster moves. Baseball",
-        "end":  "2026-12-01T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T04:30:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-01T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T05:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T08:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T11:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-01T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T11:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-01T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T12:00:00.0000000",
-        "title":  "18 Holes With Natalie Gulbis and Jimmy Hanlin. Phoenix Cup",
-        "desc":  "Jimmy Hanlin and Natalie Gulbis showcase some of the best golf destinations. Golf",
-        "end":  "2026-12-01T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T12:30:00.0000000",
-        "title":  "Sportico Sports Business",
-        "desc":  "The leading voices in the business of sports analyze the industry around your favorite leagues, teams and athletes. Miscellaneous",
-        "end":  "2026-12-01T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T13:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T16:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T19:00:00.0000000",
-        "title":  "NBA Basketball. Oklahoma City Thunder at Brooklyn Nets",
-        "desc":  "The Nets host the Oklahoma City Thunder in NBA regular-season play at Barclays Center. Oklahoma have won four straight meetings against Brooklyn, including a 121-92 victory at this same venue last March. Basketball",
-        "end":  "2026-12-01T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-01T22:00:00.0000000",
-        "title":  "The Story of My Number. Willie Randolph",
+        "start":  "2026-12-03T04:00:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
         "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-01T22:30:00.0000000"
+        "end":  "2026-12-03T04:30:00.0000000"
     },
     {
-        "start":  "2026-12-01T22:30:00.0000000",
-        "title":  "The Story of My Number. Joe Girardi",
+        "start":  "2026-12-03T04:30:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T05:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T08:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T11:00:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 1 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "PGA pro Jimmy Hanlin and golf influencer Claire Hogle visit Feather Sound Country Club near St. Pete-Clearwater, Florida, for a mix of golf instruction and local flavor. Golf",
+        "end":  "2026-12-03T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T11:30:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 2 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "Jimmy Hanlin and Claire Hogle share short game tips while playing Feather Sound near St. Pete-Clearwater. They demonstrate how to add spin to chip shots, escape trouble from the woods, and use a clever dollar bill drill for bunker play. Golf",
+        "end":  "2026-12-03T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T12:00:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T12:30:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
         "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-01T23:00:00.0000000"
+        "end":  "2026-12-03T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T23:00:00.0000000",
-        "title":  "Pinstripe Plates",
-        "desc":  "",
-        "end":  "2026-12-01T23:30:00.0000000"
+        "start":  "2026-12-03T13:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T16:00:00.0000000"
     },
     {
-        "start":  "2026-12-01T23:30:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-02T00:00:00.0000000"
+        "start":  "2026-12-03T16:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T19:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-04T00:00:00.0000000"
     },
     {
         "start":  "2026-12-02T00:00:00.0000000",
@@ -735,6 +531,102 @@
         "start":  "2026-12-02T20:00:00.0000000",
         "title":  "Bronx Beat. Best of Season 4",
         "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
+        "end":  "2026-12-02T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-02T21:00:00.0000000",
+        "title":  "AC Milan Magazine",
+        "desc":  "",
         "end":  "2026-12-03T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T00:00:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T00:30:00.0000000",
+        "title":  "â‹— Brooklyn Nets Pregame",
+        "desc":  "News and scores; game preview; analysis of both teams. Basketball",
+        "end":  "2026-12-03T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T01:00:00.0000000",
+        "title":  "â‹— NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T03:30:00.0000000",
+        "title":  "â‹— Brooklyn Nets Postgame",
+        "desc":  "News, scores and highlights; interviews with players and coaches; analysis of the game. Basketball",
+        "end":  "2026-12-03T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T04:00:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
+        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
+        "end":  "2026-12-03T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T04:30:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T05:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T08:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T11:00:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 1 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "PGA pro Jimmy Hanlin and golf influencer Claire Hogle visit Feather Sound Country Club near St. Pete-Clearwater, Florida, for a mix of golf instruction and local flavor. Golf",
+        "end":  "2026-12-03T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T11:30:00.0000000",
+        "title":  "The Swing Clinic. Feather Sound 2 of 2 â€“ St. Pete/Clearwater",
+        "desc":  "Jimmy Hanlin and Claire Hogle share short game tips while playing Feather Sound near St. Pete-Clearwater. They demonstrate how to add spin to chip shots, escape trouble from the woods, and use a clever dollar bill drill for bunker play. Golf",
+        "end":  "2026-12-03T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T12:00:00.0000000",
+        "title":  "Yankees Magazine",
+        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
+        "end":  "2026-12-03T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T12:30:00.0000000",
+        "title":  "The Story of My Number. Chari Hawkins",
+        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
+        "end":  "2026-12-03T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T13:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T16:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-03T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-03T19:00:00.0000000",
+        "title":  "NBA Basketball. Brooklyn Nets at Oklahoma City Thunder",
+        "desc":  "From Paycom Center in Oklahoma City. Basketball",
+        "end":  "2026-12-04T00:00:00.0000000"
     }
 ]
