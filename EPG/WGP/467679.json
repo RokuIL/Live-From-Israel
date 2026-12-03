@@ -1,347 +1,5 @@
 [
     {
-        "start":  "2026-12-02T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-02T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T00:30:00.0000000",
-        "title":  "Wheel of Fortune",
-        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-02T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T01:00:00.0000000",
-        "title":  "Dancing With the Stars",
-        "desc":  "The ballroom comes alive with holiday magic as \"Dancing With the Stars\" celebrates the season with 12 all-new festive-themed routines, dazzling holiday decor and heartwarming moments with the cast.",
-        "end":  "2026-12-02T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T02:00:00.0000000",
-        "title":  "CMA Country Christmas",
-        "desc":  "Filmed in Nashville in front of a live audience, the 17th annual \"CMA Country Christmas\" features one-of-a-kind musical performances of festive classics from country music\u0027s biggest stars.",
-        "end":  "2026-12-02T03:01:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T03:01:00.0000000",
-        "title":  "America\u0027s Funniest Home Videos",
-        "desc":  "The funniest clips from the previous 35 years; kids on the naughty list; Christmas klutzes; those hilariously fed up with the festivities.",
-        "end":  "2026-12-02T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T04:00:00.0000000",
-        "title":  "Eyewitness News at 11",
-        "desc":  "Breaking news.",
-        "end":  "2026-12-02T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T04:35:00.0000000",
-        "title":  "Jimmy Kimmel Live!",
-        "desc":  "Actress Zendaya; actress Renate Reinsve; Lucy Woodward sits in with The Cletones.",
-        "end":  "2026-12-02T05:37:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T05:37:00.0000000",
-        "title":  "Nightline",
-        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
-        "end":  "2026-12-02T06:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T06:06:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-02T06:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T06:36:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Awkwafina; gift bargains with Monica Mangin; Max McNown performs.",
-        "end":  "2026-12-02T07:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T07:36:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-02T08:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T08:06:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "A couple who lost their daughter tell of finding moments of joy while grieving; fathers discuss losing their wives to cancer; how grief affects the body; ways to heal.",
-        "end":  "2026-12-02T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-02T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-02T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-02T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Actress Eva Victor; director Tony Gilroy; Kansas City Chiefs offensive lineman Trey Smith; Deals \u0026 Steals with Tory Johnson.",
-        "end":  "2026-12-02T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T14:00:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Arnold Schwarzenegger; gift bargains with Monica Mangin; Jason Mraz performs.",
-        "end":  "2026-12-02T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T15:00:00.0000000",
-        "title":  "Eyewitness News Mornings at 10",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-02T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T16:00:00.0000000",
-        "title":  "The View",
-        "desc":  "Celebrity and political guests join the panel of hosts for up-to-the-minute hot topics and invaluable conversations.",
-        "end":  "2026-12-02T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T17:00:00.0000000",
-        "title":  "Eyewitness News at Noon",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-02T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T18:00:00.0000000",
-        "title":  "GMA3",
-        "desc":  "Author Jeff Kinney; actors Mario Lopez and Tony Danza; Deals \u0026 Steals with Tory Johnson.",
-        "end":  "2026-12-02T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T19:00:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Friends discuss how they have navigated having different financial backgrounds; a woman tells how her financial success has changed her friendships; generosity and keeping score in friendships; practical advice.",
-        "end":  "2026-12-02T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T20:00:00.0000000",
-        "title":  "General Hospital",
-        "desc":  "Sonny reunites with Michael; Cody makes a risky decision; Drew and Curtis strategize; Lulu startles Dante; Ava makes a plea.",
-        "end":  "2026-12-02T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T21:00:00.0000000",
-        "title":  "Eyewitness News First at 4",
-        "desc":  "Local and regional news coverage.",
-        "end":  "2026-12-02T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T22:00:00.0000000",
-        "title":  "Eyewitness News at 5",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-02T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T23:00:00.0000000",
-        "title":  "Eyewitness News at 6",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-02T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-02T23:30:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-03T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-03T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T00:30:00.0000000",
-        "title":  "Wheel of Fortune",
-        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-03T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T01:00:00.0000000",
-        "title":  "Scrubs",
-        "desc":  "Old friends JD and Turk scrub in together for the first time in a long time, learning that medicine has changed; interns have changed; but their bromance has stood the test of time.",
-        "end":  "2026-12-03T01:31:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T01:31:00.0000000",
-        "title":  "Abbott Elementary",
-        "desc":  "A group of dedicated, passionate teachers work to help their students succeed in life despite being outnumbered and underfunded.",
-        "end":  "2026-12-03T02:02:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T02:02:00.0000000",
-        "title":  "Shifting Gears",
-        "desc":  "Matt wrestles with his feelings for Eve, and Charlotte convinces him to go to a grief group; Riley struggles with her own \"will she or won\u0027t she\" about her feelings for Gabe.",
-        "end":  "2026-12-03T02:31:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T02:31:00.0000000",
-        "title":  "Shifting Gears",
-        "desc":  "When Carter\u0027s job pays more than Riley\u0027s, she decides to find her forever career and clashes with Matt over her future; Gabriel \"Fluffy\" Iglesias drops by Parker Customs; Matt debates letting go of a piece of the past.",
-        "end":  "2026-12-03T03:01:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T03:01:00.0000000",
-        "title":  "Shark Tank",
-        "desc":  "Erin and Sara Foster join as guest Sharks; an electric stroller wagon that takes the load off parents, a kelp facial oil for a nourished glow; a plastic-free liner for leggings.",
-        "end":  "2026-12-03T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T04:00:00.0000000",
-        "title":  "Eyewitness News at 11",
-        "desc":  "Breaking news.",
-        "end":  "2026-12-03T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T04:35:00.0000000",
-        "title":  "Jimmy Kimmel Live!",
-        "desc":  "Actress Florence Pugh; actor Yahya Abdul-Mateen II; Lizzy McAlpine performs; Lucy Woodward sits in with The Cletones.",
-        "end":  "2026-12-03T05:37:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T05:37:00.0000000",
-        "title":  "Nightline",
-        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
-        "end":  "2026-12-03T06:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T06:06:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-03T06:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T06:36:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Arnold Schwarzenegger; gift bargains with Monica Mangin; Jason Mraz performs.",
-        "end":  "2026-12-03T07:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T07:36:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-03T08:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T08:06:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Friends discuss how they have navigated having different financial backgrounds; a woman tells how her financial success has changed her friendships; generosity and keeping score in friendships; practical advice.",
-        "end":  "2026-12-03T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-03T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-03T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-03T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Actors Florence Pugh, Jason Mamoa and Anya Taylor-Joy; Lauren SÃ¡nchez Bezos discusses the Bezos Day One Fund; Charlie Gibson and Kate Gibson; Deals \u0026 Steals with Tory Johnson.",
-        "end":  "2026-12-03T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T14:00:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform\u0027s \"That Thrifting Show\").",
-        "end":  "2026-12-03T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T15:00:00.0000000",
-        "title":  "Eyewitness News Mornings at 10",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-03T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T16:00:00.0000000",
-        "title":  "The View",
-        "desc":  "Director Ava DuVernay; \"The View\" kicks off 12 Days of Holidays.",
-        "end":  "2026-12-03T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T17:00:00.0000000",
-        "title":  "Eyewitness News at Noon",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-03T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T18:00:00.0000000",
-        "title":  "GMA3",
-        "desc":  "Actors Hailee Steinfeld, Rashida Jones and Jodie Foster; \"Wellness Darties\" with Ashan Singh; The Parent Trap series with Lori Bergamotto; Dollar Store Meals with Becky Worley.",
-        "end":  "2026-12-03T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T19:00:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Settling the internet\u0027s biggest debates with the people at the center of viral conversations; the dos and don\u0027ts during holiday season.",
-        "end":  "2026-12-03T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T20:00:00.0000000",
-        "title":  "General Hospital",
-        "desc":  "Curtis shares good news; Sonny reasons with Brook Lynn; Rocco fesses up to Dante; Scout confides in Molly; Josslyn makes a mysterious call.",
-        "end":  "2026-12-03T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T21:00:00.0000000",
-        "title":  "Eyewitness News First at 4",
-        "desc":  "Local and regional news coverage.",
-        "end":  "2026-12-03T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T22:00:00.0000000",
-        "title":  "Eyewitness News at 5",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-03T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T23:00:00.0000000",
-        "title":  "Eyewitness News at 6",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-03T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-03T23:30:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-04T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-05T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-03T00:00:00.0000000",
         "title":  "Jeopardy!",
         "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
@@ -561,7 +219,127 @@
         "start":  "2026-12-04T05:37:00.0000000",
         "title":  "Nightline",
         "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-04T06:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T06:06:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-04T06:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T06:36:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform\u0027s \"That Thrifting Show\").",
+        "end":  "2026-12-04T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T07:36:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-04T08:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T08:06:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Settling the internet\u0027s biggest debates with the people at the center of viral conversations; the dos and don\u0027ts during holiday season.",
+        "end":  "2026-12-04T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T09:00:00.0000000",
+        "title":  "Good Morning America First Look",
+        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
+        "end":  "2026-12-04T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T09:30:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-04T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-04T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T12:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Actors Robert Downey Jr., Letitia Wright, Pedro Pascal and Anthony Mackie; actor Arnold Schwarzenegger; General Motors CEO Mary Barra; Deals \u0026 Steals with Tory Johnson.",
+        "end":  "2026-12-04T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T14:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Harry Hamlin; gift bargains with Monica Mangin.",
+        "end":  "2026-12-04T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T15:00:00.0000000",
+        "title":  "Eyewitness News Mornings at 10",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-04T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T16:00:00.0000000",
+        "title":  "The View",
+        "desc":  "Actor Mckenna Grace; 12 Days of Holidays.",
+        "end":  "2026-12-04T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T17:00:00.0000000",
+        "title":  "Eyewitness News at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-04T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T18:00:00.0000000",
+        "title":  "GMA3",
+        "desc":  "Actors Robert Downey Jr., Letitia Wright, Pedro Pascal and Anthony Mackie; holiday sweet treats with executive pastry chef Edan Leshnick; Deals \u0026 Steals with Tory Johnson.",
+        "end":  "2026-12-04T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T19:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Judge Marilyn Milian (\"Justice for the People With Judge Milian\") reflects on the disappearance of Michelle Parker and the recent arrest of Michelle\u0027s former fiancÃ© in connection with her murder; music industry legend Tommy Mottola (memoir \"The Bronx School of Business: Start Something From Nothing\").",
+        "end":  "2026-12-04T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T20:00:00.0000000",
+        "title":  "General Hospital",
+        "desc":  "Valentin has cause for celebration; Michael issues an ultimatum; Carly debriefs with Lucas; Lucy is up to her old tricks; Emma is in a precarious position.",
+        "end":  "2026-12-04T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T21:00:00.0000000",
+        "title":  "Eyewitness News First at 4",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-04T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T22:00:00.0000000",
+        "title":  "Eyewitness News at 5",
+        "desc":  "Local and regional news.",
+        "end":  "2026-12-04T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T23:00:00.0000000",
+        "title":  "Eyewitness News at 6",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-04T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T23:30:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
         "end":  "2026-12-05T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-06T00:00:00.0000000"
     },
     {
         "start":  "2026-12-04T00:00:00.0000000",
@@ -609,6 +387,414 @@
         "start":  "2026-12-04T05:37:00.0000000",
         "title":  "Nightline",
         "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-04T06:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T06:06:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-04T06:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T06:36:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Craig Ferguson; gift bargains with Monica Mangin; Lara Spencer (Freeform\u0027s \"That Thrifting Show\").",
+        "end":  "2026-12-04T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T07:36:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-04T08:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T08:06:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Settling the internet\u0027s biggest debates with the people at the center of viral conversations; the dos and don\u0027ts during holiday season.",
+        "end":  "2026-12-04T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T09:00:00.0000000",
+        "title":  "Good Morning America First Look",
+        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
+        "end":  "2026-12-04T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T09:30:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-04T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-04T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T12:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Actors Robert Downey Jr., Letitia Wright, Pedro Pascal and Anthony Mackie; actor Arnold Schwarzenegger; General Motors CEO Mary Barra; Deals \u0026 Steals with Tory Johnson.",
+        "end":  "2026-12-04T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T14:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Harry Hamlin; gift bargains with Monica Mangin.",
+        "end":  "2026-12-04T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T15:00:00.0000000",
+        "title":  "Eyewitness News Mornings at 10",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-04T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T16:00:00.0000000",
+        "title":  "The View",
+        "desc":  "Actor Mckenna Grace; 12 Days of Holidays.",
+        "end":  "2026-12-04T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T17:00:00.0000000",
+        "title":  "Eyewitness News at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-04T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T18:00:00.0000000",
+        "title":  "GMA3",
+        "desc":  "Actors Robert Downey Jr., Letitia Wright, Pedro Pascal and Anthony Mackie; holiday sweet treats with executive pastry chef Edan Leshnick; Deals \u0026 Steals with Tory Johnson.",
+        "end":  "2026-12-04T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T19:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Judge Marilyn Milian (\"Justice for the People With Judge Milian\") reflects on the disappearance of Michelle Parker and the recent arrest of Michelle\u0027s former fiancÃ© in connection with her murder; music industry legend Tommy Mottola (memoir \"The Bronx School of Business: Start Something From Nothing\").",
+        "end":  "2026-12-04T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T20:00:00.0000000",
+        "title":  "General Hospital",
+        "desc":  "Valentin has cause for celebration; Michael issues an ultimatum; Carly debriefs with Lucas; Lucy is up to her old tricks; Emma is in a precarious position.",
+        "end":  "2026-12-04T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T21:00:00.0000000",
+        "title":  "Eyewitness News First at 4",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-04T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T22:00:00.0000000",
+        "title":  "Eyewitness News at 5",
+        "desc":  "Local and regional news.",
+        "end":  "2026-12-04T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T23:00:00.0000000",
+        "title":  "Eyewitness News at 6",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-04T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-04T23:30:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
         "end":  "2026-12-05T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T00:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-05T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T01:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The No. 11 Texas Tech Red Raiders meet the No. 2 Utah Utes in the Big 12 Championship Game. Texas Tech enters at 11-1 after beating TCU 48-27, while unbeaten 12-0 Utah arrives in Arlington after defeating West Virginia 52-28 for a CFP berth.",
+        "end":  "2026-12-05T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T04:30:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-05T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T05:05:00.0000000",
+        "title":  "Jimmy Kimmel Live!",
+        "desc":  "Emmy-winning funnyman Jimmy Kimmel serves up comedy bits and welcomes guests that include other comics, celebrities, athletes and musicians, as well as everyday people with unusual or compelling personal stories. Kimmel\u0027s family and friends take part in the festivities, including his Cousin Sal, Uncle Frank (until his death in 2011) and childhood friend Cleto Escobedo III, who leads the show\u0027s hou",
+        "end":  "2026-12-05T06:07:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T06:07:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-05T06:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T06:37:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Harry Hamlin; gift bargains with Monica Mangin.",
+        "end":  "2026-12-05T07:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T07:37:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T08:07:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T08:07:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Judge Marilyn Milian (\"Justice for the People With Judge Milian\") reflects on the disappearance of Michelle Parker and the recent arrest of Michelle\u0027s former fiancÃ© in connection with her murder; music industry legend Tommy Mottola (memoir \"The Bronx School of Business: Start Something From Nothing\").",
+        "end":  "2026-12-05T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T09:00:00.0000000",
+        "title":  "Wildlife Nation With Jeff Corwin",
+        "desc":  "The Miccosukee Tribe of Indians of Florida works to protect the Osceola turkey; a snail kite conservation effort at Lake Okeechobee; the South Florida Wildlife Center; releasing rehabilitated animals onto tribal land in the Everglades.",
+        "end":  "2026-12-05T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T09:30:00.0000000",
+        "title":  "Sports Stars of Tomorrow",
+        "desc":  "Profiles of the top rookie, college and high-school talent in sports; athletes share their experiences, advice and personal impressions of the road to stardom.",
+        "end":  "2026-12-05T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T10:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T10:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-05T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-05T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
+        "end":  "2026-12-05T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T14:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-05T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T15:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "ABC Secret Savings December Special.",
+        "end":  "2026-12-05T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T16:00:00.0000000",
+        "title":  "Jeff Corwin: Southern Wild",
+        "desc":  "North Carolina\u0027s Blue Ridge Mountains; researchers track an endangered bat; watching fireflies emerge after sunset on an iconic mountain; North Carolina\u0027s native trout; a trek down whitewater rapids through one of North America\u0027s only temperate rain forests.",
+        "end":  "2026-12-05T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T16:30:00.0000000",
+        "title":  "The Champion\u0027s Edge with Bonnie Bernstein",
+        "desc":  "Longtime entertainment media host Kit Hoover and creative and advertising executive Donna Lamar mentor student athletes on how life skills mastered through sports can last a lifetime.",
+        "end":  "2026-12-05T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T17:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Bank of America Stadium in Charlotte, N.C.",
+        "end":  "2026-12-05T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-05T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T21:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Mercedes-Benz Stadium in Atlanta.",
+        "end":  "2026-12-06T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-06T00:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-07T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T00:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-05T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T01:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The No. 11 Texas Tech Red Raiders meet the No. 2 Utah Utes in the Big 12 Championship Game. Texas Tech enters at 11-1 after beating TCU 48-27, while unbeaten 12-0 Utah arrives in Arlington after defeating West Virginia 52-28 for a CFP berth.",
+        "end":  "2026-12-05T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T04:30:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-05T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T05:05:00.0000000",
+        "title":  "Jimmy Kimmel Live!",
+        "desc":  "Emmy-winning funnyman Jimmy Kimmel serves up comedy bits and welcomes guests that include other comics, celebrities, athletes and musicians, as well as everyday people with unusual or compelling personal stories. Kimmel\u0027s family and friends take part in the festivities, including his Cousin Sal, Uncle Frank (until his death in 2011) and childhood friend Cleto Escobedo III, who leads the show\u0027s hou",
+        "end":  "2026-12-05T06:07:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T06:07:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-05T06:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T06:37:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Harry Hamlin; gift bargains with Monica Mangin.",
+        "end":  "2026-12-05T07:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T07:37:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T08:07:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T08:07:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Judge Marilyn Milian (\"Justice for the People With Judge Milian\") reflects on the disappearance of Michelle Parker and the recent arrest of Michelle\u0027s former fiancÃ© in connection with her murder; music industry legend Tommy Mottola (memoir \"The Bronx School of Business: Start Something From Nothing\").",
+        "end":  "2026-12-05T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T09:00:00.0000000",
+        "title":  "Wildlife Nation With Jeff Corwin",
+        "desc":  "The Miccosukee Tribe of Indians of Florida works to protect the Osceola turkey; a snail kite conservation effort at Lake Okeechobee; the South Florida Wildlife Center; releasing rehabilitated animals onto tribal land in the Everglades.",
+        "end":  "2026-12-05T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T09:30:00.0000000",
+        "title":  "Sports Stars of Tomorrow",
+        "desc":  "Profiles of the top rookie, college and high-school talent in sports; athletes share their experiences, advice and personal impressions of the road to stardom.",
+        "end":  "2026-12-05T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T10:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-05T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T10:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-05T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-05T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
+        "end":  "2026-12-05T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T14:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-05T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T15:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "ABC Secret Savings December Special.",
+        "end":  "2026-12-05T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T16:00:00.0000000",
+        "title":  "Jeff Corwin: Southern Wild",
+        "desc":  "North Carolina\u0027s Blue Ridge Mountains; researchers track an endangered bat; watching fireflies emerge after sunset on an iconic mountain; North Carolina\u0027s native trout; a trek down whitewater rapids through one of North America\u0027s only temperate rain forests.",
+        "end":  "2026-12-05T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T16:30:00.0000000",
+        "title":  "The Champion\u0027s Edge with Bonnie Bernstein",
+        "desc":  "Longtime entertainment media host Kit Hoover and creative and advertising executive Donna Lamar mentor student athletes on how life skills mastered through sports can last a lifetime.",
+        "end":  "2026-12-05T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T17:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Bank of America Stadium in Charlotte, N.C.",
+        "end":  "2026-12-05T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-05T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T21:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Mercedes-Benz Stadium in Atlanta.",
+        "end":  "2026-12-06T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-06T00:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-06T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-06T01:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From the Alamodome in San Antonio.",
+        "end":  "2026-12-06T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-06T04:30:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-06T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-06T05:00:00.0000000",
+        "title":  "9-1-1",
+        "desc":  "The 118 responds to a call at a megachurch, where Bobby runs into his estranged mother; Buck is looking to expand his social circle now that Eddie has left.",
+        "end":  "2026-12-07T00:00:00.0000000"
     }
 ]
