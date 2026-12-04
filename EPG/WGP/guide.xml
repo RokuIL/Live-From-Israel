@@ -365,14 +365,6 @@
     <title lang="he">הכוורת</title>
     <desc lang="he">מי יפצח את הכוורת? שעשועון טריוויה בהנחיית שלמור שטרוזמן שבו שלושה מתמודדים מתחרים בידע ובאסטרטגיה. מי יצליח לבנות רצף שיוביל אותו לתואר מלך או מלכת הכוורת? כ' סמ'. ש.ח.</desc>
   </programme>
-  <programme start="20261204080500 +0000" stop="20261204091000 +0000" channel="Keshet 12">
-    <title lang="he">כמעט שבת שלום</title>
-    <desc lang="he">אבי כאכון מארח זמרים ואורחים שיעשו לכם את השבת. כ' עב'.(n)</desc>
-  </programme>
-  <programme start="20261204091000 +0000" stop="20261204094500 +0000" channel="Keshet 12">
-    <title lang="he">מנחם ותחיה בדרכים - מגילות - ים המלח</title>
-    <desc lang="he">מנחם ותחיה הורוביץ יוצאים בכל שבוע לעיר אחרת, כדי להכיר את ישראל דרך האנשים, הטעמים, ההיסטוריה והסיפורים שמרכיבים אותה. והפעם: מגילות - ים המלח. כ' עב'. ש.ח.(n)</desc>
-  </programme>
   <programme start="20261204094500 +0000" stop="20261204103500 +0000" channel="Keshet 12">
     <title lang="he">השיעור השבועי עם סיון רהב מאיר</title>
     <desc lang="he">שיעורה השבועי של סיון רהב מאיר, בכל שישי נקבל את השבת עם זווית אקטואלית על פרשת השבוע. כ' עב'.(n)</desc>
@@ -699,14 +691,6 @@
   <programme start="20261207213500 +0000" stop="20261207223500 +0000" channel="Keshet 12">
     <title lang="he">אברי ושרקי</title>
     <desc lang="he">אברי גלעד ויאיר שרקי בתכנית מיוחדת על כל אירועי היום בארץ ובעולם עם הפרשנים, הכתבים והאורחים המעניינים. כ' סמ'/עב'. שידור חי.</desc>
-  </programme>
-  <programme start="20261204080500 +0000" stop="20261204090000 +0000" channel="Reshet 13">
-    <title lang="he">פותחים שישי - קובי מחט וחן זנדר</title>
-    <desc lang="he">קובי מחט וחן זנדר מכניסים אתכם לסוף השבוע עם אורחים וראיונות מיוחדים, מטבח מפנק, משימות והפעלות. הופעות חיות של אומנים אהובים. ת.פ. כ' סמ'. שידור חי.(n)</desc>
-  </programme>
-  <programme start="20261204090000 +0000" stop="20261204090500 +0000" channel="Reshet 13">
-    <title lang="he">מבזק חדשות</title>
-    <desc lang="he">מבזק חדשות ערוץ 13. כ' סמ'. שידור חי.(n)</desc>
   </programme>
   <programme start="20261204090500 +0000" stop="20261204100000 +0000" channel="Reshet 13">
     <title lang="he">פותחים שישי - קובי מחט וחן זנדר</title>
@@ -1151,14 +1135,6 @@
   <programme start="20261207213000 +0000" stop="20261207220000 +0000" channel="Reshet 13">
     <title lang="he">היום שהיה - עם טל שורר</title>
     <desc lang="he">טל שורר עם תוכנית סיכום היום - כל אירועי היום שהיה: הכותרות הבולטות, הסיפורים החשובים והעדכונים האחרונים. כ' סמ' שידור חי.</desc>
-  </programme>
-  <programme start="20261204081000 +0000" stop="20261204090000 +0000" channel="i24">
-    <title lang="he">הסיפורים הגדולים</title>
-    <desc lang="he">הכתבות המרכזיות והסיפורים המרגשים ששודרו השבוע ב i24NEWS. כ' עב'. ש.ח.(n)</desc>
-  </programme>
-  <programme start="20261204090000 +0000" stop="20261204093000 +0000" channel="i24">
-    <title lang="he">חדר החדשות</title>
-    <desc lang="he">עדכונים חיים מכל הזירות עם נבחרת הכתבים והפרשנים של i24news כ' עב'. שידור חי.(n)</desc>
   </programme>
   <programme start="20261204093000 +0000" stop="20261204100000 +0000" channel="i24">
     <title lang="he">חדר החדשות</title>
@@ -1867,105 +1843,105 @@
   </programme>
   <programme start="20261209000000 +0000" stop="20261209010000 +0000" channel="NBC News NOW">
     <title lang="en">Top Story With Tom Llamas</title>
-    <desc lang="en">Reporting of breaking news and developing stories in real time.(n)</desc>
+    <desc lang="en">Reporting of breaking news and developing stories in real time.</desc>
   </programme>
   <programme start="20261209010000 +0000" stop="20261209020000 +0000" channel="NBC News NOW">
     <title lang="en">Hallie Jackson NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme start="20261209020000 +0000" stop="20261209030000 +0000" channel="NBC News NOW">
     <title lang="en">Top Story With Tom Llamas</title>
-    <desc lang="en">Reporting of breaking news and developing stories in real time.(n)</desc>
+    <desc lang="en">Reporting of breaking news and developing stories in real time.</desc>
   </programme>
   <programme start="20261209030000 +0000" stop="20261209033000 +0000" channel="NBC News NOW">
     <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)</desc>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
   <programme start="20261209033000 +0000" stop="20261209043000 +0000" channel="NBC News NOW">
     <title lang="en">Hallie Jackson NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme start="20261209043000 +0000" stop="20261209050000 +0000" channel="NBC News NOW">
     <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)</desc>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
   <programme start="20261209050000 +0000" stop="20261209060000 +0000" channel="NBC News NOW">
     <title lang="en">Top Story With Tom Llamas</title>
-    <desc lang="en">Reporting of breaking news and developing stories in real time.(n)</desc>
+    <desc lang="en">Reporting of breaking news and developing stories in real time.</desc>
   </programme>
   <programme start="20261209060000 +0000" stop="20261209063000 +0000" channel="NBC News NOW">
     <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)</desc>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
   <programme start="20261209063000 +0000" stop="20261209070000 +0000" channel="NBC News NOW">
     <title lang="en">NBC Nightly News With Tom Llamas</title>
-    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)</desc>
+    <desc lang="en">Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.</desc>
   </programme>
   <programme start="20261209070000 +0000" stop="20261209090000 +0000" channel="NBC News NOW">
     <title lang="en">Dateline NBC</title>
     <sub-title lang="en">Plot Twist</sub-title>
-    <desc lang="en">Rachel Buffett, whose former fiancé, Daniel Wozniak, was convicted of two grisly murders, talks about being at the center of the investigation.(n)</desc>
+    <desc lang="en">Rachel Buffett, whose former fiancé, Daniel Wozniak, was convicted of two grisly murders, talks about being at the center of the investigation.</desc>
   </programme>
   <programme start="20261209090000 +0000" stop="20261209100000 +0000" channel="NBC News NOW">
     <title lang="en">Dateline NBC</title>
     <sub-title lang="en">Return to Manitowoc County: The State of Wisconsin vs. Steven A. Avery</sub-title>
-    <desc lang="en">Co-lead investigator in the Steven Avery case Tom Fassbender discusses the case and allegations investigators coerced Avery's nephew, Brendan Dassey, into making a false confession.(n)</desc>
+    <desc lang="en">Co-lead investigator in the Steven Avery case Tom Fassbender discusses the case and allegations investigators coerced Avery's nephew, Brendan Dassey, into making a false confession.</desc>
   </programme>
   <programme start="20261209100000 +0000" stop="20261209103000 +0000" channel="NBC News NOW">
     <title lang="en">Early Today</title>
-    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)</desc>
+    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.</desc>
   </programme>
   <programme start="20261209103000 +0000" stop="20261209110000 +0000" channel="NBC News NOW">
     <title lang="en">Early Today</title>
-    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)</desc>
+    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.</desc>
   </programme>
   <programme start="20261209110000 +0000" stop="20261209113000 +0000" channel="NBC News NOW">
     <title lang="en">Early Today</title>
-    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)</desc>
+    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.</desc>
   </programme>
   <programme start="20261209113000 +0000" stop="20261209120000 +0000" channel="NBC News NOW">
     <title lang="en">Early Today</title>
-    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)</desc>
+    <desc lang="en">Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.</desc>
   </programme>
   <programme start="20261209120000 +0000" stop="20261209130000 +0000" channel="NBC News NOW">
     <title lang="en">Morning News NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme start="20261209130000 +0000" stop="20261209140000 +0000" channel="NBC News NOW">
     <title lang="en">Morning News NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme start="20261209140000 +0000" stop="20261209150000 +0000" channel="NBC News NOW">
     <title lang="en">Morning News NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme start="20261209150000 +0000" stop="20261209170000 +0000" channel="NBC News NOW">
     <title lang="en">Current With Christine Romans</title>
-    <desc lang="en">Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.(n)</desc>
+    <desc lang="en">Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.</desc>
   </programme>
   <programme start="20261209170000 +0000" stop="20261209180000 +0000" channel="NBC News NOW">
     <title lang="en">NBC News Daily With Vicky Nguyen</title>
-    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)</desc>
+    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.</desc>
   </programme>
   <programme start="20261209180000 +0000" stop="20261209190000 +0000" channel="NBC News NOW">
     <title lang="en">NBC News Daily With Vicky Nguyen</title>
-    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)</desc>
+    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.</desc>
   </programme>
   <programme start="20261209190000 +0000" stop="20261209200000 +0000" channel="NBC News NOW">
     <title lang="en">NBC News Daily With Kate Snow and Zinhle Essamuah</title>
-    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)</desc>
+    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.</desc>
   </programme>
   <programme start="20261209200000 +0000" stop="20261209210000 +0000" channel="NBC News NOW">
     <title lang="en">NBC News Daily With Kate Snow and Zinhle Essamuah</title>
-    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)</desc>
+    <desc lang="en">NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.</desc>
   </programme>
   <programme start="20261209210000 +0000" stop="20261209220000 +0000" channel="NBC News NOW">
     <title lang="en">Meet the Press NOW</title>
-    <desc lang="en">Looking at the key stories of the day with political newsmakers.(n)</desc>
+    <desc lang="en">Looking at the key stories of the day with political newsmakers.</desc>
   </programme>
   <programme start="20261209220000 +0000" stop="20261210000000 +0000" channel="NBC News NOW">
     <title lang="en">Hallie Jackson NOW</title>
-    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)</desc>
+    <desc lang="en">Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.</desc>
   </programme>
   <programme channel="465021" start="20261204000000 +0000" stop="20261204010000 +0000">
     <title lang="zh">Live: Erin Burnett OutFront</title>
