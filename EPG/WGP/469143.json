@@ -1,395 +1,5 @@
 [
     {
-        "start":  "2026-12-04T00:00:00.0000000",
-        "title":  "America\u0027s Funniest Home Videos",
-        "desc":  "A studio audience votes on the most hilarious home video. Alfonso Ribeiro hosts.",
-        "end":  "2026-12-04T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T00:30:00.0000000",
-        "title":  "Judy Justice",
-        "desc":  "A retired veteran demands the 10,000 dollars court maximum from a neighbor due to an arrest for a DUI at a senior center; a Missouri couple sues their former friend for trashing their remote cabin while he house-sat and looked after their dogs.",
-        "end":  "2026-12-04T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T01:00:00.0000000",
-        "title":  "Hell\u0027s Kitchen",
-        "desc":  "The Top 9 chefs celebrate the 100th anniversary of PEZ Candy in a cooking with fruit challenge; the winners are rewarded with a shucking good time, and the losers are down in the dumps.",
-        "end":  "2026-12-04T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T02:00:00.0000000",
-        "title":  "Next Level Baker",
-        "desc":  "Seven bakers tackle the notoriously tricky art of choux pastry; two bakers miss the mark and are sent to elimination for a coffee-fueled, high-stress battle that goes to the wire.",
-        "end":  "2026-12-04T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:00:00.0000000",
-        "title":  "Live: Action News Jax at 10:00pm",
-        "desc":  "Evening news from Jacksonville.",
-        "end":  "2026-12-04T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:30:00.0000000",
-        "title":  "Live: Action News Jax at 10:30pm",
-        "desc":  "Nighttime news coverage.",
-        "end":  "2026-12-04T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T04:00:00.0000000",
-        "title":  "Live: Action News Jax at 11:00pm",
-        "desc":  "Evening news from Jacksonville.",
-        "end":  "2026-12-04T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T04:35:00.0000000",
-        "title":  "Florida Tonight",
-        "desc":  "News alerts, headlines and weather forecast for Central Florida.",
-        "end":  "2026-12-04T05:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T05:05:00.0000000",
-        "title":  "TMZ",
-        "desc":  "TMZ TV tracks down today\u0027s hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.",
-        "end":  "2026-12-04T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T05:30:00.0000000",
-        "title":  "Modern Family",
-        "desc":  "Luke and Manny\u0027s hot-tempered basketball coach quits during a game, causing Jay and Phil to jockey to fill the position; Mitchell takes Cameron along to meet a prospective employer.",
-        "end":  "2026-12-04T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T06:00:00.0000000",
-        "title":  "Modern Family",
-        "desc":  "Claire is suspicious when Phil\u0027s father shows up for an expected visit; Manny is traumatized by a horror movie.",
-        "end":  "2026-12-04T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T06:30:00.0000000",
-        "title":  "Live PD Presents",
-        "desc":  "",
-        "end":  "2026-12-04T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:00:00.0000000",
-        "title":  "Crime ExposÃ© With Nancy O\u0027Dell",
-        "desc":  "A tenacious, veteran journalist is found murdered outside his Las Vegas home. Was he the victim of an attempted burglary gone wrong or something more sinister?",
-        "end":  "2026-12-04T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:30:00.0000000",
-        "title":  "Justice for the People With Judge Milian",
-        "desc":  "A man sues the owner of a vacation rental for recording him kissing another woman, then informing his wife, which ultimately ended his marriage.",
-        "end":  "2026-12-04T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T08:00:00.0000000",
-        "title":  "iCRIME With Elizabeth Vargas",
-        "desc":  "Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.",
-        "end":  "2026-12-04T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T08:30:00.0000000",
-        "title":  "Crime Beat",
-        "desc":  "Neville-Lakes\u0027 three children were killed by a drunk driver, Marco Muzzo, in a crash in Vaughan back in 2015; the driver, the son of a wealthy family, was sentenced to ten years in jail but is now out on parole while the mother is left grieving.",
-        "end":  "2026-12-04T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T09:00:00.0000000",
-        "title":  "National News Tonight",
-        "desc":  "",
-        "end":  "2026-12-04T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T09:30:00.0000000",
-        "title":  "Live: Action News Jax at 4:30am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-04T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T10:00:00.0000000",
-        "title":  "Live: Action News Jax at 5:00am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-04T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T10:30:00.0000000",
-        "title":  "Live: Action News Jax at 5:30am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-04T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T11:00:00.0000000",
-        "title":  "Live: Action News Jax at 6:00am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-04T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T12:00:00.0000000",
-        "title":  "Live: Action News Jax at 7:00am",
-        "desc":  "Morning news from Jacksonville.",
-        "end":  "2026-12-04T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T13:00:00.0000000",
-        "title":  "Live: Action News Jax at 8:00am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-04T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:00:00.0000000",
-        "title":  "Family Feud Favorites",
-        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
-        "end":  "2026-12-04T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:30:00.0000000",
-        "title":  "Family Feud Favorites",
-        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
-        "end":  "2026-12-04T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:00:00.0000000",
-        "title":  "Made in Hollywood: Teen Edition",
-        "desc":  "This educational/informational weekly series showcases how and why movies are made, including behind-the-scenes filmmaking and special effects techniques, in addition to introducing teenagers to career opportunities within the motion picture industry.",
-        "end":  "2026-12-04T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:30:00.0000000",
-        "title":  "Crime ExposÃ© With Nancy O\u0027Dell",
-        "desc":  "When Georgia rapper Rahim Grant is gunned down in his home, police sift through a complicated relationship to determine if the murder was a case of self-defense or something sinister.",
-        "end":  "2026-12-04T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T16:00:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Judge Marilyn Milian (\"Justice for the People With Judge Milian\") reflects on the disappearance of Michelle Parker and the recent arrest of Michelle\u0027s former fiancÃ© in connection with her murder; music industry legend Tommy Mottola (memoir \"The Bronx School of Business: Start Something From Nothing\").",
-        "end":  "2026-12-04T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T17:00:00.0000000",
-        "title":  "Live: Action News Jax at Noon",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-04T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T17:30:00.0000000",
-        "title":  "America\u0027s Funniest Home Videos",
-        "desc":  "A studio audience votes on the most hilarious home video. Alfonso Ribeiro hosts.",
-        "end":  "2026-12-04T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T18:00:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "Former tenants say their home was plagued with maintenance issues and threatening messages; the landlord says they knew about the problems and never paid rent.",
-        "end":  "2026-12-04T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T18:30:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "A driver says a company\u0027s SUV rear-ended her in traffic and the owner promised to pay -- until he ghosted her over the repair quote; the business owner says the damage was minor and refused her mechanic\u0027s help.",
-        "end":  "2026-12-04T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T19:00:00.0000000",
-        "title":  "The Perfect Line",
-        "desc":  "Players Carol, Jessica, Kiara and Justin compete to get the most correct answers.",
-        "end":  "2026-12-04T19:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T19:30:00.0000000",
-        "title":  "The Perfect Line",
-        "desc":  "Players Carlotta, Kat, Sami and Braden compete to get the most correct answers.",
-        "end":  "2026-12-04T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T20:00:00.0000000",
-        "title":  "Family Feud",
-        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
-        "end":  "2026-12-04T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T20:30:00.0000000",
-        "title":  "Family Feud",
-        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
-        "end":  "2026-12-04T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T21:00:00.0000000",
-        "title":  "Live: Action News Jax at 4:00pm",
-        "desc":  "Local and regional news coverage.",
-        "end":  "2026-12-04T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T21:30:00.0000000",
-        "title":  "Judy Justice",
-        "desc":  "Amid a history of assault and custody disputes, a woman sues her ex-husband for 10,000 dollars for harassment; he countersues for the same amount, alleging mental distress and accusations of kidnapping their son.",
-        "end":  "2026-12-04T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T22:00:00.0000000",
-        "title":  "Live: Action News Jax at 5:00pm",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-04T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T22:30:00.0000000",
-        "title":  "Live: Action News Jax at 5:30pm",
-        "desc":  "Evening news coverage.",
-        "end":  "2026-12-04T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:00:00.0000000",
-        "title":  "Live: Action News Jax at 6:00pm",
-        "desc":  "Local, national and international news coverage.",
-        "end":  "2026-12-04T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:30:00.0000000",
-        "title":  "Live: Action News Jax at 6:30pm",
-        "desc":  "Evening news from Jacksonville.",
-        "end":  "2026-12-05T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T00:00:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The No. 4 Fighting Illini (7-1) face the No. 16 Huskies (5-2) in the Bad Boy Mowers Series at United Center. Connecticut snapped a two-game skid and beat Rider 103-49, while Illinois is on a five-game win streak after beating Western Kentucky 116-76.",
-        "end":  "2026-12-05T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T02:00:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The North Dakota State Bison meet the New Mexico Lobos in the Mountain West Football Championship. Both 10-2 teams enter with momentum as North Dakota State beat San Jose State 38-31, while New Mexico defends home turf after topping Air Force 42-19.",
-        "end":  "2026-12-05T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T05:30:00.0000000",
-        "title":  "Modern Family",
-        "desc":  "Gloria invites the whole family on a getaway to Hawaii for Jay\u0027s birthday.",
-        "end":  "2026-12-05T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T06:00:00.0000000",
-        "title":  "Modern Family",
-        "desc":  "An unexpected reality check dampens Jay\u0027s plans for relaxation; Phil wants to make the trip romantic for Claire; the kids get into mischief when left to their own devices.",
-        "end":  "2026-12-05T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T06:30:00.0000000",
-        "title":  "Live PD Presents",
-        "desc":  "",
-        "end":  "2026-12-05T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T07:00:00.0000000",
-        "title":  "Crime ExposÃ© With Nancy O\u0027Dell",
-        "desc":  "Beloved chef-instructor Daniel Brophy is shot before class at his culinary school.",
-        "end":  "2026-12-05T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T07:30:00.0000000",
-        "title":  "Justice for the People With Judge Milian",
-        "desc":  "A landlord keeps a security deposit after a tenant violates the drug and alcohol policy; a mother and bus driver get into a fight over a child\u0027s neck chain.",
-        "end":  "2026-12-05T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T08:00:00.0000000",
-        "title":  "iCRIME With Elizabeth Vargas",
-        "desc":  "Crimes from across the country that have been captured by ordinary people on their smartphones; stories of victims, witnesses, law enforcement and the videographers themselves.",
-        "end":  "2026-12-05T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T08:30:00.0000000",
-        "title":  "Crime Beat",
-        "desc":  "Recently released on bail, a middle-aged man returns to a home he\u0027s been ordered to stay away from and allegedly attacks; after a miraculous recovery, a traumatized teenage girl and her mother wonder where Harry Rajkumar is.",
-        "end":  "2026-12-05T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T09:00:00.0000000",
-        "title":  "TMZ",
-        "desc":  "TMZ TV tracks down today\u0027s hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.",
-        "end":  "2026-12-05T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T10:00:00.0000000",
-        "title":  "Family Feud",
-        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
-        "end":  "2026-12-05T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T10:30:00.0000000",
-        "title":  "The Short List",
-        "desc":  "The sports countdown, featuring iconic themes focused upon the memorable moments and individuals in sports; the 10 memorable debuts, the 10 revered innovators, the comebacks of all time and much more.",
-        "end":  "2026-12-05T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T11:00:00.0000000",
-        "title":  "Live: Action News Jax at 6:00am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-05T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T12:00:00.0000000",
-        "title":  "Live: Action News Jax at 7:00am",
-        "desc":  "Morning news from Jacksonville.",
-        "end":  "2026-12-05T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T13:00:00.0000000",
-        "title":  "Live: Action News Jax at 8:00am",
-        "desc":  "Morning news coverage.",
-        "end":  "2026-12-05T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T14:00:00.0000000",
-        "title":  "Live: Action News Jax at 9:00am",
-        "desc":  "Morning news from Jacksonville.",
-        "end":  "2026-12-05T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T15:00:00.0000000",
-        "title":  "To Be Announced",
-        "desc":  "Programming to be announced.",
-        "end":  "2026-12-05T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T16:30:00.0000000",
-        "title":  "Live: FOX College Hoops Tip-Off",
-        "desc":  "Highlights, analysis, and preview of the day\u0027s college basketball action.",
-        "end":  "2026-12-05T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T17:00:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "From Madison Square Garden in New York.",
-        "end":  "2026-12-05T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T19:00:00.0000000",
-        "title":  "Live: Women\u0027s College Basketball",
-        "desc":  "From Barclays Center in Brooklyn, N.Y.",
-        "end":  "2026-12-05T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T21:00:00.0000000",
-        "title":  "Live: FOX College Hoops Extra",
-        "desc":  "Highlights and analysis of the day\u0027s college basketball action.",
-        "end":  "2026-12-05T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T21:30:00.0000000",
-        "title":  "Live: Women\u0027s College Basketball",
-        "desc":  "From Barclays Center in Brooklyn, N.Y.",
-        "end":  "2026-12-05T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-05T23:30:00.0000000",
-        "title":  "Live: Big Ten Championship Pregame",
-        "desc":  "Pregame buildup for the 2026 Big Ten football title game.",
-        "end":  "2026-12-06T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-05T00:00:00.0000000",
         "title":  "Live: College Basketball",
         "desc":  "The No. 4 Fighting Illini (7-1) face the No. 16 Huskies (5-2) in the Bad Boy Mowers Series at United Center. Connecticut snapped a two-game skid and beat Rider 103-49, while Illinois is on a five-game win streak after beating Western Kentucky 116-76.",
@@ -861,6 +471,480 @@
         "start":  "2026-12-07T05:00:00.0000000",
         "title":  "The Rookie",
         "desc":  "John and Celina find themselves in a hostage situation while undercover for a public safety initiative; while Angela and Nyla investigate the suspects, Tim challenges Lucy\u0027s decision-making skills.",
+        "end":  "2026-12-07T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T06:00:00.0000000",
+        "title":  "The Rookie",
+        "desc":  "When anti-LAPD billboards emerge throughout the city, the team searches for who\u0027s responsible; a car bombing prompts an investigation; Miles reconnects with an old friend; John and Bailey assess their ability to adopt.",
+        "end":  "2026-12-07T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T07:00:00.0000000",
+        "title":  "FBI: Most Wanted",
+        "desc":  "From Emmy Award winner Dick Wolf and the team behind \"FBI\" and the \"Law \u0026 Order\" franchise, \"FBI: Most Wanted\" is a high-stakes drama focusing on the Fugitive Task Force, which relentlessly tracks and captures the notorious criminals on the Bureau\u0027s Most Wanted list. Seasoned agent Jess LaCroix oversees the highly skilled team that functions as a mobile undercover unit that is always out in the fi",
+        "end":  "2026-12-07T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T08:00:00.0000000",
+        "title":  "Finally Caught",
+        "desc":  "New evidence, evolved science and new testimonies help crack real-life unsolved murder cases; with material witness interviews, expert testimony, historical footage and dramatic re-enactments.",
+        "end":  "2026-12-07T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T09:00:00.0000000",
+        "title":  "National News Tonight",
+        "desc":  "",
+        "end":  "2026-12-07T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T09:30:00.0000000",
+        "title":  "Live: Action News Jax at 4:30am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T10:00:00.0000000",
+        "title":  "Live: Action News Jax at 5:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T10:30:00.0000000",
+        "title":  "Live: Action News Jax at 5:30am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-07T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T11:00:00.0000000",
+        "title":  "Live: Action News Jax at 6:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T12:00:00.0000000",
+        "title":  "Live: Action News Jax at 7:00am",
+        "desc":  "Morning news from Jacksonville.",
+        "end":  "2026-12-07T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T13:00:00.0000000",
+        "title":  "Live: Action News Jax at 8:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T14:00:00.0000000",
+        "title":  "Family Feud Favorites",
+        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
+        "end":  "2026-12-07T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T14:30:00.0000000",
+        "title":  "Family Feud Favorites",
+        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
+        "end":  "2026-12-07T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T15:00:00.0000000",
+        "title":  "America\u0027s Heartland",
+        "desc":  "A program which helped feed America during the darkest days of World War II; growing and harvesting peaches; peach festival.",
+        "end":  "2026-12-07T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T15:30:00.0000000",
+        "title":  "Crime ExposÃ© With Nancy O\u0027Dell",
+        "desc":  "An affluent, central Florida town is shaken by the disappearance of a beloved nanny; a gruesome discovery shifts the case from a missing persons search to a murder investigation.",
+        "end":  "2026-12-07T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T16:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "From the deeply moving to the purely fun, the show is a daily destination for all things topical and a platform for viewers to connect with the people who are shaping the world through meaningful, engaging and entertaining conversations.",
+        "end":  "2026-12-07T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T17:00:00.0000000",
+        "title":  "Live: Action News Jax at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-07T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T17:30:00.0000000",
+        "title":  "TMZ",
+        "desc":  "TMZ TV tracks down today\u0027s hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.",
+        "end":  "2026-12-07T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T18:00:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "A woman says her roommate\u0027s late payments and lease violations nearly got them kicked out; the roommate says it was an honest mistake.",
+        "end":  "2026-12-07T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T18:30:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "A litigant says she was scammed by a so-called videographer, who delivered some photos but no footage; the videographer insists she was hired to promote a cruise, not film it.",
+        "end":  "2026-12-07T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T19:00:00.0000000",
+        "title":  "The Perfect Line",
+        "desc":  "Players Lauryn, Rebekah, Jen and Alex compete to get the most correct answers.",
+        "end":  "2026-12-07T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T19:30:00.0000000",
+        "title":  "The Perfect Line",
+        "desc":  "Players Stephanie, Bill, Brian and Nicolette compete to get the most correct answers.",
+        "end":  "2026-12-07T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T20:00:00.0000000",
+        "title":  "Family Feud",
+        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
+        "end":  "2026-12-07T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T20:30:00.0000000",
+        "title":  "Family Feud",
+        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
+        "end":  "2026-12-07T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T21:00:00.0000000",
+        "title":  "Live: Action News Jax at 4:00pm",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-07T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T21:30:00.0000000",
+        "title":  "Judy Justice",
+        "desc":  "A man sues for the $10k court max after being attacked by an off-leash boxer who escaped its dog walker; a neighbor\u0027s security camera captures the incident.",
+        "end":  "2026-12-07T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T22:00:00.0000000",
+        "title":  "Live: Action News Jax at 5:00pm",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-07T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T22:30:00.0000000",
+        "title":  "Live: Action News Jax at 5:30pm",
+        "desc":  "Evening news coverage.",
+        "end":  "2026-12-07T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T23:00:00.0000000",
+        "title":  "Live: Action News Jax at 6:00pm",
+        "desc":  "Local, national and international news coverage.",
+        "end":  "2026-12-07T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T23:30:00.0000000",
+        "title":  "Live: Action News Jax at 6:30pm",
+        "desc":  "Evening news from Jacksonville.",
         "end":  "2026-12-08T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T00:00:00.0000000",
+        "title":  "Live: Jaguars All Access",
+        "desc":  "Jags\u0027 live talk show where players are interviewed.",
+        "end":  "2026-12-09T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T00:00:00.0000000",
+        "title":  "Animal Control",
+        "desc":  "Victoria balances pig parenting with a hot date.",
+        "end":  "2026-12-07T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T00:30:00.0000000",
+        "title":  "Universal Basic Guys",
+        "desc":  "Darren becomes a summer camp lifeguard; Mark and Hank get into magnet fishing.",
+        "end":  "2026-12-07T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T01:00:00.0000000",
+        "title":  "The Simpsons",
+        "desc":  "Bart and Milhouse crash a bar mitzvah in tuxes and discover that no adult can resist a kid in formalwear; Marge makes finger puppet shows for Maggie.",
+        "end":  "2026-12-07T01:31:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T01:31:00.0000000",
+        "title":  "Animal Control",
+        "desc":  "The precinct hosts the annual Animal Control games and competes against the other precincts.",
+        "end":  "2026-12-07T02:02:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T02:02:00.0000000",
+        "title":  "Universal Basic Guys",
+        "desc":  "When a movie about the Jersey Devil shoots in Glantontown, Mark needs Darren\u0027s help to achieve his Hollywood dreams; Tammy tries to get access to the film\u0027s star.",
+        "end":  "2026-12-07T02:31:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T02:31:00.0000000",
+        "title":  "Grimsburg",
+        "desc":  "After an assassination attempt, the mayor hires Flute as his personal bodyguard.",
+        "end":  "2026-12-07T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T03:00:00.0000000",
+        "title":  "Live: Action News Jax at 10:00pm",
+        "desc":  "Evening news from Jacksonville.",
+        "end":  "2026-12-07T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T03:30:00.0000000",
+        "title":  "Live: Action Sports JAX Primetime",
+        "desc":  "Scores and stories from across sports of the day.",
+        "end":  "2026-12-07T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T04:00:00.0000000",
+        "title":  "In Depth With Graham Bensinger",
+        "desc":  "\"In Depth\" goes behind the scenes at the Warner Brothers lot with Chuck Lorre, the \"King of Sitcoms\"; Lorre reflects on four decades of creating some of television\u0027s biggest hits, and discusses his falling-out and reconciliation with Charlie Sheen.",
+        "end":  "2026-12-07T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T04:30:00.0000000",
+        "title":  "Hot Topics",
+        "desc":  "",
+        "end":  "2026-12-07T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T05:00:00.0000000",
+        "title":  "The Rookie",
+        "desc":  "John and Celina find themselves in a hostage situation while undercover for a public safety initiative; while Angela and Nyla investigate the suspects, Tim challenges Lucy\u0027s decision-making skills.",
+        "end":  "2026-12-07T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T06:00:00.0000000",
+        "title":  "The Rookie",
+        "desc":  "When anti-LAPD billboards emerge throughout the city, the team searches for who\u0027s responsible; a car bombing prompts an investigation; Miles reconnects with an old friend; John and Bailey assess their ability to adopt.",
+        "end":  "2026-12-07T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T07:00:00.0000000",
+        "title":  "FBI: Most Wanted",
+        "desc":  "From Emmy Award winner Dick Wolf and the team behind \"FBI\" and the \"Law \u0026 Order\" franchise, \"FBI: Most Wanted\" is a high-stakes drama focusing on the Fugitive Task Force, which relentlessly tracks and captures the notorious criminals on the Bureau\u0027s Most Wanted list. Seasoned agent Jess LaCroix oversees the highly skilled team that functions as a mobile undercover unit that is always out in the fi",
+        "end":  "2026-12-07T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T08:00:00.0000000",
+        "title":  "Finally Caught",
+        "desc":  "New evidence, evolved science and new testimonies help crack real-life unsolved murder cases; with material witness interviews, expert testimony, historical footage and dramatic re-enactments.",
+        "end":  "2026-12-07T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T09:00:00.0000000",
+        "title":  "National News Tonight",
+        "desc":  "",
+        "end":  "2026-12-07T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T09:30:00.0000000",
+        "title":  "Live: Action News Jax at 4:30am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T10:00:00.0000000",
+        "title":  "Live: Action News Jax at 5:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T10:30:00.0000000",
+        "title":  "Live: Action News Jax at 5:30am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-07T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T11:00:00.0000000",
+        "title":  "Live: Action News Jax at 6:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T12:00:00.0000000",
+        "title":  "Live: Action News Jax at 7:00am",
+        "desc":  "Morning news from Jacksonville.",
+        "end":  "2026-12-07T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T13:00:00.0000000",
+        "title":  "Live: Action News Jax at 8:00am",
+        "desc":  "Morning news coverage.",
+        "end":  "2026-12-07T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T14:00:00.0000000",
+        "title":  "Family Feud Favorites",
+        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
+        "end":  "2026-12-07T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T14:30:00.0000000",
+        "title":  "Family Feud Favorites",
+        "desc":  "\"Family Feud\" has seen some crazy moments over the years, so buckle up as we revisit these fan favorites.",
+        "end":  "2026-12-07T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T15:00:00.0000000",
+        "title":  "America\u0027s Heartland",
+        "desc":  "A program which helped feed America during the darkest days of World War II; growing and harvesting peaches; peach festival.",
+        "end":  "2026-12-07T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T15:30:00.0000000",
+        "title":  "Crime ExposÃ© With Nancy O\u0027Dell",
+        "desc":  "An affluent, central Florida town is shaken by the disappearance of a beloved nanny; a gruesome discovery shifts the case from a missing persons search to a murder investigation.",
+        "end":  "2026-12-07T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T16:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "From the deeply moving to the purely fun, the show is a daily destination for all things topical and a platform for viewers to connect with the people who are shaping the world through meaningful, engaging and entertaining conversations.",
+        "end":  "2026-12-07T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T17:00:00.0000000",
+        "title":  "Live: Action News Jax at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-07T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T17:30:00.0000000",
+        "title":  "TMZ",
+        "desc":  "TMZ TV tracks down today\u0027s hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.",
+        "end":  "2026-12-07T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T18:00:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "A woman says her roommate\u0027s late payments and lease violations nearly got them kicked out; the roommate says it was an honest mistake.",
+        "end":  "2026-12-07T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T18:30:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "A litigant says she was scammed by a so-called videographer, who delivered some photos but no footage; the videographer insists she was hired to promote a cruise, not film it.",
+        "end":  "2026-12-07T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T19:00:00.0000000",
+        "title":  "The Perfect Line",
+        "desc":  "Players Lauryn, Rebekah, Jen and Alex compete to get the most correct answers.",
+        "end":  "2026-12-07T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T19:30:00.0000000",
+        "title":  "The Perfect Line",
+        "desc":  "Players Stephanie, Bill, Brian and Nicolette compete to get the most correct answers.",
+        "end":  "2026-12-07T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T20:00:00.0000000",
+        "title":  "Family Feud",
+        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
+        "end":  "2026-12-07T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T20:30:00.0000000",
+        "title":  "Family Feud",
+        "desc":  "Family Feud is an American television game show where two families compete to name the responses to survey questions in order to win cash and prizes.",
+        "end":  "2026-12-07T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T21:00:00.0000000",
+        "title":  "Live: Action News Jax at 4:00pm",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-07T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T21:30:00.0000000",
+        "title":  "Judy Justice",
+        "desc":  "A man sues for the $10k court max after being attacked by an off-leash boxer who escaped its dog walker; a neighbor\u0027s security camera captures the incident.",
+        "end":  "2026-12-07T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T22:00:00.0000000",
+        "title":  "Live: Action News Jax at 5:00pm",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-07T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T22:30:00.0000000",
+        "title":  "Live: Action News Jax at 5:30pm",
+        "desc":  "Evening news coverage.",
+        "end":  "2026-12-07T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T23:00:00.0000000",
+        "title":  "Live: Action News Jax at 6:00pm",
+        "desc":  "Local, national and international news coverage.",
+        "end":  "2026-12-07T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-07T23:30:00.0000000",
+        "title":  "Live: Action News Jax at 6:30pm",
+        "desc":  "Evening news from Jacksonville.",
+        "end":  "2026-12-08T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T00:00:00.0000000",
+        "title":  "Live: Jaguars All Access",
+        "desc":  "Jags\u0027 live talk show where players are interviewed.",
+        "end":  "2026-12-08T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T00:30:00.0000000",
+        "title":  "Action Sports Jax - Jags Report Live",
+        "desc":  "",
+        "end":  "2026-12-08T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T01:00:00.0000000",
+        "title":  "Name That Tune",
+        "desc":  "Singer Christina Milian takes on reality-TV personality Luann de Lesseps; air force DJ Lee and computer programmer Steven put everything on the line; WWE superstar Becky Lynch takes a shot at NBA champion Lamar Odom; music lovers Justice and Paula get scrappy for the jackpot.",
+        "end":  "2026-12-08T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T03:00:00.0000000",
+        "title":  "Live: Action News Jax at 10:00pm",
+        "desc":  "Evening news from Jacksonville.",
+        "end":  "2026-12-08T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T03:30:00.0000000",
+        "title":  "Live: Action News Jax at 10:30pm",
+        "desc":  "Nighttime news coverage.",
+        "end":  "2026-12-08T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T04:00:00.0000000",
+        "title":  "Live: Action News Jax at 11:00pm",
+        "desc":  "Evening news from Jacksonville.",
+        "end":  "2026-12-08T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T04:35:00.0000000",
+        "title":  "Florida Tonight",
+        "desc":  "News alerts, headlines and weather forecast for Central Florida.",
+        "end":  "2026-12-08T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T05:05:00.0000000",
+        "title":  "TMZ",
+        "desc":  "TMZ TV tracks down today\u0027s hottest stars with their cameras, whether they are hitting the clubs or the dry cleaners.",
+        "end":  "2026-12-08T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-08T05:30:00.0000000",
+        "title":  "Modern Family",
+        "desc":  "Gloria decides to honor her late grandmother by cooking more traditional Colombian meals; Claire finds out Alex is interested in a boy; Mitchell\u0027s aversion to public displays of affection causes an argument.",
+        "end":  "2026-12-09T00:00:00.0000000"
     }
 ]

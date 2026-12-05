@@ -1,137 +1,5 @@
 [
     {
-        "start":  "2026-12-04T00:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:00:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-04T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:30:00.0000000",
-        "title":  "The Story of My Number. Chari Hawkins",
-        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-04T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T04:00:00.0000000",
-        "title":  "From Badalona to Brooklyn: The Jordi Fernandez Story",
-        "desc":  "",
-        "end":  "2026-12-04T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T05:30:00.0000000",
-        "title":  "The Bare Knuckle Show",
-        "desc":  "Host Brian Soscia discusses combat sporting news, exclusive BKFC content, interviews \u0026 more from the past month. Martial Arts",
-        "end":  "2026-12-04T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T06:00:00.0000000",
-        "title":  "BKFC Rewind",
-        "desc":  "Revisit the Bare Knuckle Fighting Championship\u0027s events. Martial Arts",
-        "end":  "2026-12-04T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:00:00.0000000",
-        "title":  "HOPE Week Remembered",
-        "desc":  "The events and stories from HOPE week. Specials, Sports",
-        "end":  "2026-12-04T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:30:00.0000000",
-        "title":  "Bonnies Insider",
-        "desc":  "",
-        "end":  "2026-12-04T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T08:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T11:00:00.0000000",
-        "title":  "Bronx Buds. Season 3",
-        "desc":  "A team of young athletes navigate the highs and lows of youth baseball, teaching valuable lessons about teamwork, perseverance, and friendship in this animated series. Baseball",
-        "end":  "2026-12-04T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T12:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-04T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T12:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-04T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T13:00:00.0000000",
-        "title":  "Bronx Beat. Best of Season 4",
-        "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
-        "end":  "2026-12-04T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:00:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-04T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:30:00.0000000",
-        "title":  "The Bridge",
-        "desc":  "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season. Miscellaneous",
-        "end":  "2026-12-04T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:00:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-04T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:30:00.0000000",
-        "title":  "Homegrown: The Bridge to Brooklyn",
-        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-04T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T16:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T19:00:00.0000000",
-        "title":  "Yankees Classics. Don Larsen\u0027s Perfect Game",
-        "desc":  "Don Larsen throws a perfect game against the Dodgers. From Oct. 8, 1956. Baseball",
-        "end":  "2026-12-04T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T21:00:00.0000000",
-        "title":  "Yankees Classics. David Cone\u0027s Perfect Game",
-        "desc":  "David Cone pitches a perfect game against the Montreal Expos. From July 18, 1999. Baseball",
-        "end":  "2026-12-04T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:00:00.0000000",
-        "title":  "Pro Football Weekly",
-        "desc":  "NFL news and highlights plus a preview of the week\u0027s top match-ups. Football",
-        "end":  "2026-12-04T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:30:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-05T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-05T00:00:00.0000000",
         "title":  "â‹— College Basketball. Lafayette at FDU",
         "desc":  "From Bogota Savings Bank Center in Hackensack, N.J. Basketball",
@@ -255,6 +123,18 @@
         "start":  "2026-12-05T18:00:00.0000000",
         "title":  "College Basketball. Lafayette at FDU",
         "desc":  "From Bogota Savings Bank Center in Hackensack, N.J. Basketball",
+        "end":  "2026-12-05T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:00:00.0000000",
+        "title":  "Homegrown: The Bridge to Brooklyn",
+        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
+        "end":  "2026-12-05T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:30:00.0000000",
+        "title":  "Nets Pod. Jason Kidd",
+        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
         "end":  "2026-12-06T00:00:00.0000000"
     },
     {
@@ -381,139 +261,19 @@
         "start":  "2026-12-05T18:00:00.0000000",
         "title":  "College Basketball. Lafayette at FDU",
         "desc":  "From Bogota Savings Bank Center in Hackensack, N.J. Basketball",
-        "end":  "2026-12-06T00:00:00.0000000"
+        "end":  "2026-12-05T20:00:00.0000000"
     },
     {
-        "start":  "2026-12-04T00:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:00:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-04T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T03:30:00.0000000",
-        "title":  "The Story of My Number. Chari Hawkins",
-        "desc":  "Explore the stories of New York Yankees icons and uncover the meanings behind the numbers that have defined their careers and their lives. Baseball",
-        "end":  "2026-12-04T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T04:00:00.0000000",
-        "title":  "From Badalona to Brooklyn: The Jordi Fernandez Story",
-        "desc":  "",
-        "end":  "2026-12-04T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T05:30:00.0000000",
-        "title":  "The Bare Knuckle Show",
-        "desc":  "Host Brian Soscia discusses combat sporting news, exclusive BKFC content, interviews \u0026 more from the past month. Martial Arts",
-        "end":  "2026-12-04T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T06:00:00.0000000",
-        "title":  "BKFC Rewind",
-        "desc":  "Revisit the Bare Knuckle Fighting Championship\u0027s events. Martial Arts",
-        "end":  "2026-12-04T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:00:00.0000000",
-        "title":  "HOPE Week Remembered",
-        "desc":  "The events and stories from HOPE week. Specials, Sports",
-        "end":  "2026-12-04T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T07:30:00.0000000",
-        "title":  "Bonnies Insider",
-        "desc":  "",
-        "end":  "2026-12-04T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T08:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T11:00:00.0000000",
-        "title":  "Bronx Buds. Season 3",
-        "desc":  "A team of young athletes navigate the highs and lows of youth baseball, teaching valuable lessons about teamwork, perseverance, and friendship in this animated series. Baseball",
-        "end":  "2026-12-04T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T12:00:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-04T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T12:30:00.0000000",
-        "title":  "Breaking Par",
-        "desc":  "A look at the game of golf through a different lens. Blair O\u0027Neal. Golf",
-        "end":  "2026-12-04T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T13:00:00.0000000",
-        "title":  "Bronx Beat. Best of Season 4",
-        "desc":  "A behind-the-scenes look at some of the best-known institutions and hidden gems in The Bronx, including small businesses, parks, landmarks and neighborhoods. Baseball",
-        "end":  "2026-12-04T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:00:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-04T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T14:30:00.0000000",
-        "title":  "The Bridge",
-        "desc":  "An all-access behind-the-scenes look at the 2025 Brooklyn Nets basketball season. Miscellaneous",
-        "end":  "2026-12-04T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:00:00.0000000",
-        "title":  "Nets Pod. Jason Kidd",
-        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
-        "end":  "2026-12-04T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T15:30:00.0000000",
+        "start":  "2026-12-05T20:00:00.0000000",
         "title":  "Homegrown: The Bridge to Brooklyn",
         "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
-        "end":  "2026-12-04T16:00:00.0000000"
+        "end":  "2026-12-05T20:30:00.0000000"
     },
     {
-        "start":  "2026-12-04T16:00:00.0000000",
-        "title":  "AC Milan Magazine",
-        "desc":  "",
-        "end":  "2026-12-04T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T19:00:00.0000000",
-        "title":  "Yankees Classics. Don Larsen\u0027s Perfect Game",
-        "desc":  "Don Larsen throws a perfect game against the Dodgers. From Oct. 8, 1956. Baseball",
-        "end":  "2026-12-04T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T21:00:00.0000000",
-        "title":  "Yankees Classics. David Cone\u0027s Perfect Game",
-        "desc":  "David Cone pitches a perfect game against the Montreal Expos. From July 18, 1999. Baseball",
-        "end":  "2026-12-04T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:00:00.0000000",
-        "title":  "Pro Football Weekly",
-        "desc":  "NFL news and highlights plus a preview of the week\u0027s top match-ups. Football",
-        "end":  "2026-12-04T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-04T23:30:00.0000000",
-        "title":  "Yankees Magazine",
-        "desc":  "New York Yankees news and highlights. News Magazine, Sports",
-        "end":  "2026-12-05T00:00:00.0000000"
+        "start":  "2026-12-05T20:30:00.0000000",
+        "title":  "Nets Pod. Jason Kidd",
+        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
+        "end":  "2026-12-06T00:00:00.0000000"
     },
     {
         "start":  "2026-12-05T00:00:00.0000000",
@@ -639,6 +399,18 @@
         "start":  "2026-12-05T18:00:00.0000000",
         "title":  "College Basketball. Lafayette at FDU",
         "desc":  "From Bogota Savings Bank Center in Hackensack, N.J. Basketball",
+        "end":  "2026-12-05T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:00:00.0000000",
+        "title":  "Homegrown: The Bridge to Brooklyn",
+        "desc":  "Nets fans get a behind-the-scenes look at the Long Island Nets, Brooklyn\u0027s G League affiliate. Basketball",
+        "end":  "2026-12-05T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-05T20:30:00.0000000",
+        "title":  "Nets Pod. Jason Kidd",
+        "desc":  "Join Nets analyst Sarah Kustok as she welcomes special guests for conversation and stories from across the Nets basketball world. Basketball",
         "end":  "2026-12-06T00:00:00.0000000"
     }
 ]
