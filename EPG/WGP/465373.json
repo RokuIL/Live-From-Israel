@@ -1,387 +1,243 @@
 [
     {
-        "start":  "2026-12-11T00:00:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "Regional Semifinal.",
-        "end":  "2026-12-11T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T02:00:00.0000000",
+        "start":  "2026-12-12T01:30:00.0000000",
         "title":  "Live: NCAA Women\u0027s Volleyball Studio",
         "desc":  "Analysts keep fans up to date with ongoing NCAA volleyball action.",
-        "end":  "2026-12-11T02:30:00.0000000"
+        "end":  "2026-12-12T02:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T02:30:00.0000000",
+        "start":  "2026-12-12T02:00:00.0000000",
         "title":  "Live: Women\u0027s College Volleyball",
         "desc":  "Regional Semifinal.",
-        "end":  "2026-12-11T04:30:00.0000000"
+        "end":  "2026-12-12T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T04:30:00.0000000",
+        "start":  "2026-12-12T04:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T05:00:00.0000000",
+        "title":  "The Breakdown With Peyton and Kuechly",
+        "desc":  "Pro Football Hall of Famers Peyton Manning and Luke Kuechly go inside the film room to preview some of the biggest upcoming Monday Night Football games and matchups of the NFL season.",
+        "end":  "2026-12-12T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T05:30:00.0000000",
+        "title":  "The Hoop Collective",
+        "desc":  "Brian Windhorst is joined by Tim MacMahon, Tim Bontemps and other insiders to sort out life in and around the NBA world.",
+        "end":  "2026-12-12T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T06:00:00.0000000",
+        "title":  "NFL Live",
+        "desc":  "Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The \"NFL Live\" crew entertains fans while offering all the latest news and analysis from across the NFL.",
+        "end":  "2026-12-12T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T07:00:00.0000000",
+        "title":  "Wrestlepalooza 2026 Kickoff Show",
+        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
+        "end":  "2026-12-12T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T08:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Saban uses the discipline he learned from his father to inspire Alabama against rival Florida.",
+        "end":  "2026-12-12T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T09:00:00.0000000",
+        "title":  "Wrestlepalooza 2026 Kickoff Show",
+        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
+        "end":  "2026-12-12T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T10:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T11:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T12:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T13:00:00.0000000",
+        "title":  "ACC Legends: Calvin Johnson",
+        "desc":  "Georgia Tech wide receiver Calvin Johnson went on to play nine seasons in the NFL. He retired after the 2015 season, and has since been inducted into the College Football Hall of Fame and the Pro Football Hall of Fame.",
+        "end":  "2026-12-12T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T13:30:00.0000000",
+        "title":  "NFL Matchup",
+        "desc":  "Sal Paolantonio, Matt Bowen and Greg Cosell bring viewers inside the film room for the X\u0027s and O\u0027s analysis of the weekend\u0027s NFL matchups.",
+        "end":  "2026-12-12T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T14:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T15:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T16:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-12T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T17:00:00.0000000",
+        "title":  "Live: Women\u0027s College Basketball",
+        "desc":  "From Paycom Center in Oklahoma City.",
+        "end":  "2026-12-12T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T19:00:00.0000000",
+        "title":  "College Basketball Live Scoreboard",
+        "desc":  "All the latest scores and highlights from college basketball.",
+        "end":  "2026-12-12T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T19:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The Oklahoma State Cowboys (8-2) and the Oklahoma Sooners (6-4) battle in a Bedlam Rivalry game at Paycom Center. Oklahoma State enters with five straight wins, while Oklahoma recently snapped a two-game skid with an 86-45 win against Alabama State.",
+        "end":  "2026-12-12T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T21:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The Clemson Tigers (5-5) and the TCU Horned Frogs (8-2) meet in a non-conference matchup at Schollmaier Arena. Clemson snapped a four-game skid and won against Le Moyne 64-40, while TCU aims for four straight wins after defeating Alabama State 88-51.",
+        "end":  "2026-12-12T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-12T23:30:00.0000000",
+        "title":  "Live: Women\u0027s College Volleyball",
+        "desc":  "",
+        "end":  "2026-12-13T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T01:30:00.0000000",
+        "title":  "Live: NCAA Women\u0027s Volleyball Studio",
+        "desc":  "Analysts keep fans up to date with ongoing NCAA volleyball action.",
+        "end":  "2026-12-13T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T02:00:00.0000000",
+        "title":  "Live: Women\u0027s College Volleyball",
+        "desc":  "",
+        "end":  "2026-12-13T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T04:00:00.0000000",
+        "title":  "Heisman Trophy Presentation",
+        "desc":  "The winner of the Heisman Trophy for this year\u0027s best college football player is announced.",
+        "end":  "2026-12-13T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T05:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Saban\u0027s bold coaching hire brings wins, tension, and a decision that could define his legacy.",
+        "end":  "2026-12-13T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T06:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "After a global event reaches beyond the football field, Saban faces one final test of adaptability.",
+        "end":  "2026-12-13T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T07:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Prairie View A\u0026M Panthers face the South Carolina State Bulldogs in the Cricket Celebration Bowl. Prairie View A\u0026M rides a six-game win streak with Tevin Carter, while South Carolina State rides a five-game win streak with Keely Watson.",
+        "end":  "2026-12-13T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T09:00:00.0000000",
+        "title":  "NBA Basketball",
+        "desc":  "The New York Knicks play against the Miami Heat at Kaseya Center in Miami. New York enters from the Atlantic Division at 12-11, while 14-8 Miami tops the Southeast Division after edging the Knicks 108-105 in their November meeting in New York.",
+        "end":  "2026-12-13T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T11:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Amid high expectations, Nick Saban arrives in Alabama to rebuild the program using his \"process.\".",
+        "end":  "2026-12-13T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T12:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "After five seasons and a contract dispute, Saban leaves Michigan State for an opportunity at LSU.",
+        "end":  "2026-12-13T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T13:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Saban uses the discipline he learned from his father to inspire Alabama against rival Florida.",
+        "end":  "2026-12-13T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T14:00:00.0000000",
         "title":  "SC Featured",
         "desc":  "Compelling stories centered around sports and athletes, ranging from dramatic to comedic.",
-        "end":  "2026-12-11T05:30:00.0000000"
+        "end":  "2026-12-13T15:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T05:30:00.0000000",
-        "title":  "Dickie V",
-        "desc":  "The remarkable life and career of the legendary Dick Vitale, ESPN\u0027s voice of college basketball for more than four decades, and an inspiration as he battles cancer, a disease he\u0027s been fighting for years as well.",
-        "end":  "2026-12-11T07:00:00.0000000"
+        "start":  "2026-12-13T15:00:00.0000000",
+        "title":  "Live: Fantasy Focus Countdown",
+        "desc":  "Experts analyze the day\u0027s NFL games and predict which players might have big games.",
+        "end":  "2026-12-13T18:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T07:00:00.0000000",
-        "title":  "NFL Live",
-        "desc":  "Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The \"NFL Live\" crew entertains fans while offering all the latest news and analysis from across the NFL.",
-        "end":  "2026-12-11T08:00:00.0000000"
+        "start":  "2026-12-13T18:00:00.0000000",
+        "title":  "Live: 2026 Global Lacrosse Games",
+        "desc":  "The inaugural Global Lacrosse Games from The St. James in Springfield, Va.",
+        "end":  "2026-12-13T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T08:00:00.0000000",
-        "title":  "Live: Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-11T09:00:00.0000000"
+        "start":  "2026-12-13T19:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Dickies Arena in Fort Worth, Texas.",
+        "end":  "2026-12-13T21:00:00.0000000"
     },
     {
-        "start":  "2026-12-11T09:00:00.0000000",
-        "title":  "E60",
-        "desc":  "Football coach Lane Kiffin grapples with his legacy and reflects on the coach, father and person he wants to be.",
-        "end":  "2026-12-11T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T10:00:00.0000000",
-        "title":  "Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-11T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T11:00:00.0000000",
-        "title":  "Live: Unsportsmanlike with Evan, Canty and Michelle",
-        "desc":  "Start the day off right with Chris Canty, Evan Cohen and Michelle Smallmon providing an energizing and informative way to take on the day. Sports, life and laughter are what it\u0027s all about.",
-        "end":  "2026-12-11T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T13:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-11T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T14:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-11T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T15:00:00.0000000",
-        "title":  "Live: Get Up",
-        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-11T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T17:00:00.0000000",
-        "title":  "Live: The Pat McAfee Show",
-        "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
-        "end":  "2026-12-11T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T19:00:00.0000000",
-        "title":  "Fantasy Focus",
-        "desc":  "Field Yates hosts ESPN\u0027s top Fantasy Football experts for a daily discussion of rankings, injuries and game previews and debate how the biggest NFL stories impact Fantasy Football.",
-        "end":  "2026-12-11T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T20:00:00.0000000",
-        "title":  "Live: NBA Today",
-        "desc":  "In-depth, comprehensive daily coverage of all aspects of the NBA from expert analysts.",
-        "end":  "2026-12-11T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T21:00:00.0000000",
-        "title":  "NFL Live",
-        "desc":  "Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The \"NFL Live\" crew entertains fans while offering all the latest news and analysis from across the NFL.",
-        "end":  "2026-12-11T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T22:00:00.0000000",
-        "title":  "College Football Live",
-        "desc":  "Want to know up-to-the-minute reports about your favorite college football team? ESPN has it covered with this weekday studio show, a roundtable format that emphasizes discussion and opinions on the sport\u0027s biggest stories and newsmakers. The half-hour program features a rotating roster of analysts that includes coaches, former players, and media personalities.",
-        "end":  "2026-12-11T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T22:30:00.0000000",
-        "title":  "FÃºtbol W",
-        "desc":  "Ali Krieger and Sebastian Salazar host a weekly studio program featuring comprehensive coverage of professional women\u0027s soccer.",
-        "end":  "2026-12-11T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-11T23:30:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "Regional Semifinal.",
-        "end":  "2026-12-12T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T01:30:00.0000000",
-        "title":  "Live: NCAA Women\u0027s Volleyball Studio",
-        "desc":  "Analysts keep fans up to date with ongoing NCAA volleyball action.",
-        "end":  "2026-12-12T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T02:00:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "Regional Semifinal.",
-        "end":  "2026-12-12T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T04:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T05:00:00.0000000",
-        "title":  "The Breakdown With Peyton and Kuechly",
-        "desc":  "Pro Football Hall of Famers Peyton Manning and Luke Kuechly go inside the film room to preview some of the biggest upcoming Monday Night Football games and matchups of the NFL season.",
-        "end":  "2026-12-12T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T05:30:00.0000000",
-        "title":  "The Hoop Collective",
-        "desc":  "Brian Windhorst is joined by Tim MacMahon, Tim Bontemps and other insiders to sort out life in and around the NBA world.",
-        "end":  "2026-12-12T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T06:00:00.0000000",
-        "title":  "NFL Live",
-        "desc":  "Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The \"NFL Live\" crew entertains fans while offering all the latest news and analysis from across the NFL.",
-        "end":  "2026-12-12T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T07:00:00.0000000",
-        "title":  "Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-12T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T08:00:00.0000000",
-        "title":  "Saban",
-        "desc":  "Saban uses the discipline he learned from his father to inspire Alabama against rival Florida.",
-        "end":  "2026-12-12T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T09:00:00.0000000",
-        "title":  "Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-12T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T10:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T11:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T12:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T13:00:00.0000000",
-        "title":  "ACC Legends: Calvin Johnson",
-        "desc":  "Georgia Tech wide receiver Calvin Johnson went on to play nine seasons in the NFL. He retired after the 2015 season, and has since been inducted into the College Football Hall of Fame and the Pro Football Hall of Fame.",
-        "end":  "2026-12-12T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T13:30:00.0000000",
-        "title":  "NFL Matchup",
-        "desc":  "Sal Paolantonio, Matt Bowen and Greg Cosell bring viewers inside the film room for the X\u0027s and O\u0027s analysis of the weekend\u0027s NFL matchups.",
-        "end":  "2026-12-12T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T14:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T15:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T16:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T17:00:00.0000000",
-        "title":  "Live: Women\u0027s College Basketball",
-        "desc":  "From Paycom Center in Oklahoma City.",
-        "end":  "2026-12-12T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T19:00:00.0000000",
+        "start":  "2026-12-13T21:00:00.0000000",
         "title":  "College Basketball Live Scoreboard",
         "desc":  "All the latest scores and highlights from college basketball.",
-        "end":  "2026-12-12T19:30:00.0000000"
+        "end":  "2026-12-13T21:30:00.0000000"
     },
     {
-        "start":  "2026-12-12T19:30:00.0000000",
+        "start":  "2026-12-13T21:30:00.0000000",
         "title":  "Live: College Basketball",
-        "desc":  "The Oklahoma State Cowboys (8-2) and the Oklahoma Sooners (6-4) battle in a Bedlam Rivalry game at Paycom Center. Oklahoma State enters with five straight wins, while Oklahoma recently snapped a two-game skid with an 86-45 win against Alabama State.",
-        "end":  "2026-12-12T21:30:00.0000000"
+        "desc":  "From Dickies Arena in Fort Worth, Texas.",
+        "end":  "2026-12-13T23:30:00.0000000"
     },
     {
-        "start":  "2026-12-12T21:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The Clemson Tigers (5-5) and the TCU Horned Frogs (8-2) meet in a non-conference matchup at Schollmaier Arena. Clemson snapped a four-game skid and won against Le Moyne 64-40, while TCU aims for four straight wins after defeating Alabama State 88-51.",
-        "end":  "2026-12-12T23:30:00.0000000"
+        "start":  "2026-12-13T23:30:00.0000000",
+        "title":  "Bad Beats",
+        "desc":  "A look at the moments that drove sports bettors wild during recent games.",
+        "end":  "2026-12-14T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-12T23:30:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "",
-        "end":  "2026-12-13T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T01:30:00.0000000",
-        "title":  "Live: NCAA Women\u0027s Volleyball Studio",
-        "desc":  "Analysts keep fans up to date with ongoing NCAA volleyball action.",
-        "end":  "2026-12-12T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T02:00:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "Regional Semifinal.",
-        "end":  "2026-12-12T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T04:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T05:00:00.0000000",
-        "title":  "The Breakdown With Peyton and Kuechly",
-        "desc":  "Pro Football Hall of Famers Peyton Manning and Luke Kuechly go inside the film room to preview some of the biggest upcoming Monday Night Football games and matchups of the NFL season.",
-        "end":  "2026-12-12T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T05:30:00.0000000",
-        "title":  "The Hoop Collective",
-        "desc":  "Brian Windhorst is joined by Tim MacMahon, Tim Bontemps and other insiders to sort out life in and around the NBA world.",
-        "end":  "2026-12-12T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T06:00:00.0000000",
-        "title":  "NFL Live",
-        "desc":  "Host Laura Rutledge takes the helm of this weekday show featuring the likes of Marcus Spears, Dan Orlovsky, Mina Kimes, and Adam Schefter. The \"NFL Live\" crew entertains fans while offering all the latest news and analysis from across the NFL.",
-        "end":  "2026-12-12T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T07:00:00.0000000",
-        "title":  "Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-12T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T08:00:00.0000000",
-        "title":  "Saban",
-        "desc":  "Saban uses the discipline he learned from his father to inspire Alabama against rival Florida.",
-        "end":  "2026-12-12T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T09:00:00.0000000",
-        "title":  "Wrestlepalooza 2026 Kickoff Show",
-        "desc":  "Get ready for all the action at Wrestlepalooza 2026.",
-        "end":  "2026-12-12T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T10:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T11:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T12:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T13:00:00.0000000",
-        "title":  "ACC Legends: Calvin Johnson",
-        "desc":  "Georgia Tech wide receiver Calvin Johnson went on to play nine seasons in the NFL. He retired after the 2015 season, and has since been inducted into the College Football Hall of Fame and the Pro Football Hall of Fame.",
-        "end":  "2026-12-12T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T13:30:00.0000000",
-        "title":  "NFL Matchup",
-        "desc":  "Sal Paolantonio, Matt Bowen and Greg Cosell bring viewers inside the film room for the X\u0027s and O\u0027s analysis of the weekend\u0027s NFL matchups.",
-        "end":  "2026-12-12T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T14:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T15:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T16:00:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-12T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T17:00:00.0000000",
-        "title":  "Live: Women\u0027s College Basketball",
-        "desc":  "From Paycom Center in Oklahoma City.",
-        "end":  "2026-12-12T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T19:00:00.0000000",
-        "title":  "College Basketball Live Scoreboard",
-        "desc":  "All the latest scores and highlights from college basketball.",
-        "end":  "2026-12-12T19:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T19:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The Oklahoma State Cowboys (8-2) and the Oklahoma Sooners (6-4) battle in a Bedlam Rivalry game at Paycom Center. Oklahoma State enters with five straight wins, while Oklahoma recently snapped a two-game skid with an 86-45 win against Alabama State.",
-        "end":  "2026-12-12T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T21:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The Clemson Tigers (5-5) and the TCU Horned Frogs (8-2) meet in a non-conference matchup at Schollmaier Arena. Clemson snapped a four-game skid and won against Le Moyne 64-40, while TCU aims for four straight wins after defeating Alabama State 88-51.",
-        "end":  "2026-12-12T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-12T23:30:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "",
-        "end":  "2026-12-13T00:00:00.0000000"
+        "start":  "2026-12-14T00:00:00.0000000",
+        "title":  "Live: Women\u0027s College Soccer",
+        "desc":  "First Horizon Stadium, Cary, NC USA.",
+        "end":  "2026-12-15T00:00:00.0000000"
     },
     {
         "start":  "2026-12-13T01:30:00.0000000",
@@ -405,30 +261,132 @@
         "start":  "2026-12-13T05:00:00.0000000",
         "title":  "Saban",
         "desc":  "Saban\u0027s bold coaching hire brings wins, tension, and a decision that could define his legacy.",
+        "end":  "2026-12-13T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T06:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "After a global event reaches beyond the football field, Saban faces one final test of adaptability.",
+        "end":  "2026-12-13T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T07:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Prairie View A\u0026M Panthers face the South Carolina State Bulldogs in the Cricket Celebration Bowl. Prairie View A\u0026M rides a six-game win streak with Tevin Carter, while South Carolina State rides a five-game win streak with Keely Watson.",
+        "end":  "2026-12-13T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T09:00:00.0000000",
+        "title":  "NBA Basketball",
+        "desc":  "The New York Knicks play against the Miami Heat at Kaseya Center in Miami. New York enters from the Atlantic Division at 12-11, while 14-8 Miami tops the Southeast Division after edging the Knicks 108-105 in their November meeting in New York.",
+        "end":  "2026-12-13T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T11:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Amid high expectations, Nick Saban arrives in Alabama to rebuild the program using his \"process.\".",
+        "end":  "2026-12-13T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T12:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "After five seasons and a contract dispute, Saban leaves Michigan State for an opportunity at LSU.",
+        "end":  "2026-12-13T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T13:00:00.0000000",
+        "title":  "Saban",
+        "desc":  "Saban uses the discipline he learned from his father to inspire Alabama against rival Florida.",
+        "end":  "2026-12-13T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T14:00:00.0000000",
+        "title":  "SC Featured",
+        "desc":  "Compelling stories centered around sports and athletes, ranging from dramatic to comedic.",
+        "end":  "2026-12-13T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T15:00:00.0000000",
+        "title":  "Live: Fantasy Focus Countdown",
+        "desc":  "Experts analyze the day\u0027s NFL games and predict which players might have big games.",
+        "end":  "2026-12-13T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T18:00:00.0000000",
+        "title":  "Live: 2026 Global Lacrosse Games",
+        "desc":  "The inaugural Global Lacrosse Games from The St. James in Springfield, Va.",
+        "end":  "2026-12-13T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T19:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Dickies Arena in Fort Worth, Texas.",
+        "end":  "2026-12-13T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T21:00:00.0000000",
+        "title":  "College Basketball Live Scoreboard",
+        "desc":  "All the latest scores and highlights from college basketball.",
+        "end":  "2026-12-13T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T21:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Dickies Arena in Fort Worth, Texas.",
+        "end":  "2026-12-13T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-13T23:30:00.0000000",
+        "title":  "Bad Beats",
+        "desc":  "A look at the moments that drove sports bettors wild during recent games.",
         "end":  "2026-12-14T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-13T01:30:00.0000000",
-        "title":  "Live: NCAA Women\u0027s Volleyball Studio",
-        "desc":  "Analysts keep fans up to date with ongoing NCAA volleyball action.",
-        "end":  "2026-12-13T02:00:00.0000000"
+        "start":  "2026-12-14T00:00:00.0000000",
+        "title":  "Live: Women\u0027s College Soccer",
+        "desc":  "First Horizon Stadium, Cary, NC USA.",
+        "end":  "2026-12-14T02:00:00.0000000"
     },
     {
-        "start":  "2026-12-13T02:00:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "",
-        "end":  "2026-12-13T04:00:00.0000000"
+        "start":  "2026-12-14T02:00:00.0000000",
+        "title":  "30 for 30",
+        "desc":  "An intimate look at tennis legend and trailblazer Billie Jean King, revealing the inner turmoil and immense sacrifices behind her journey to transform her sport and inspire generations.",
+        "end":  "2026-12-14T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-13T04:00:00.0000000",
+        "start":  "2026-12-14T04:00:00.0000000",
         "title":  "Heisman Trophy Presentation",
         "desc":  "The winner of the Heisman Trophy for this year\u0027s best college football player is announced.",
-        "end":  "2026-12-13T05:00:00.0000000"
+        "end":  "2026-12-14T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-13T05:00:00.0000000",
-        "title":  "Saban",
-        "desc":  "Saban\u0027s bold coaching hire brings wins, tension, and a decision that could define his legacy.",
-        "end":  "2026-12-14T00:00:00.0000000"
+        "start":  "2026-12-14T05:00:00.0000000",
+        "title":  "X Games Aspen 2026",
+        "desc":  "From Buttermilk Mountain in Aspen, Colo.",
+        "end":  "2026-12-15T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-14T00:00:00.0000000",
+        "title":  "Live: Women\u0027s College Soccer",
+        "desc":  "First Horizon Stadium, Cary, NC USA.",
+        "end":  "2026-12-14T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-14T02:00:00.0000000",
+        "title":  "30 for 30",
+        "desc":  "An intimate look at tennis legend and trailblazer Billie Jean King, revealing the inner turmoil and immense sacrifices behind her journey to transform her sport and inspire generations.",
+        "end":  "2026-12-14T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-14T04:00:00.0000000",
+        "title":  "Heisman Trophy Presentation",
+        "desc":  "The winner of the Heisman Trophy for this year\u0027s best college football player is announced.",
+        "end":  "2026-12-14T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-14T05:00:00.0000000",
+        "title":  "X Games Aspen 2026",
+        "desc":  "From Buttermilk Mountain in Aspen, Colo.",
+        "end":  "2026-12-15T00:00:00.0000000"
     }
 ]
