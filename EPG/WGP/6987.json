@@ -1,56 +1,314 @@
 [
     {
-        "start":  "2026-12-14T00:00:00.0000000",
-        "title":  "Football Night in America",
+        "start":  "2026-12-15T01:15:00.0000000",
+        "title":  "NFL Monday Night Football: Steelers vs. Jaguars",
         "desc":  "",
-        "end":  "2026-12-14T01:15:00.0000000"
+        "end":  "2026-12-15T04:30:00.0000000"
     },
     {
-        "start":  "2026-12-14T01:15:00.0000000",
-        "title":  "NFL Sunday Night Football: Bills vs. Packers",
-        "desc":  "",
-        "end":  "2026-12-14T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-14T04:30:00.0000000",
+        "start":  "2026-12-15T04:30:00.0000000",
         "title":  "SC with Jay Onrait",
         "desc":  "",
-        "end":  "2026-12-15T00:00:00.0000000"
+        "end":  "2026-12-15T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T00:00:00.0000000",
-        "title":  "Football Night in America",
+        "start":  "2026-12-15T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-14T01:15:00.0000000"
+        "end":  "2026-12-15T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T01:15:00.0000000",
-        "title":  "NFL Sunday Night Football: Bills vs. Packers",
+        "start":  "2026-12-15T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-14T04:30:00.0000000"
+        "end":  "2026-12-15T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T04:30:00.0000000",
+        "start":  "2026-12-15T08:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T08:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T09:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T10:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T11:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T12:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T13:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T14:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T15:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T16:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T17:30:00.0000000",
+        "title":  "SC: November Plays of the Month",
+        "desc":  "",
+        "end":  "2026-12-15T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T18:00:00.0000000",
+        "title":  "Breaking Down Barriers: Anthony Duclair Foundation",
+        "desc":  "",
+        "end":  "2026-12-15T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T18:30:00.0000000",
+        "title":  "2025 STIHL Timbersports: Men\u0027s Canadian Championship â€“ Hot Saw Showdown",
+        "desc":  "",
+        "end":  "2026-12-15T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T19:00:00.0000000",
+        "title":  "Big Day with Peter Schrager",
+        "desc":  "",
+        "end":  "2026-12-15T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T20:00:00.0000000",
+        "title":  "NBA Today",
+        "desc":  "",
+        "end":  "2026-12-15T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T21:00:00.0000000",
+        "title":  "NFL Live",
+        "desc":  "",
+        "end":  "2026-12-15T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T22:00:00.0000000",
+        "title":  "College Football Live",
+        "desc":  "",
+        "end":  "2026-12-15T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T22:30:00.0000000",
+        "title":  "Pardon The Interruption",
+        "desc":  "",
+        "end":  "2026-12-15T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T23:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-16T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T00:30:00.0000000",
+        "title":  "Winnipeg Jets Pre-Game",
+        "desc":  "",
+        "end":  "2026-12-16T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T01:00:00.0000000",
+        "title":  "Winnipeg Jets on TSN: Jets vs. Blues",
+        "desc":  "",
+        "end":  "2026-12-17T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T00:30:00.0000000",
+        "title":  "Winnipeg Jets Pre-Game",
+        "desc":  "",
+        "end":  "2026-12-16T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T01:00:00.0000000",
+        "title":  "Winnipeg Jets on TSN: Jets vs. Blues",
+        "desc":  "",
+        "end":  "2026-12-17T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T01:15:00.0000000",
+        "title":  "NFL Monday Night Football: Steelers vs. Jaguars",
+        "desc":  "",
+        "end":  "2026-12-15T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T04:30:00.0000000",
         "title":  "SC with Jay Onrait",
         "desc":  "",
-        "end":  "2026-12-15T00:00:00.0000000"
+        "end":  "2026-12-15T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T00:00:00.0000000",
-        "title":  "Football Night in America",
+        "start":  "2026-12-15T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-14T01:15:00.0000000"
+        "end":  "2026-12-15T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T01:15:00.0000000",
-        "title":  "NFL Sunday Night Football: Bills vs. Packers",
+        "start":  "2026-12-15T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-14T04:30:00.0000000"
+        "end":  "2026-12-15T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-14T04:30:00.0000000",
-        "title":  "SC with Jay Onrait",
+        "start":  "2026-12-15T08:00:00.0000000",
+        "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-15T00:00:00.0000000"
+        "end":  "2026-12-15T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T08:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T09:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T10:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T11:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T12:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T13:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T14:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T15:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T16:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-15T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T17:30:00.0000000",
+        "title":  "SC: November Plays of the Month",
+        "desc":  "",
+        "end":  "2026-12-15T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T18:00:00.0000000",
+        "title":  "Breaking Down Barriers: Anthony Duclair Foundation",
+        "desc":  "",
+        "end":  "2026-12-15T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T18:30:00.0000000",
+        "title":  "2025 STIHL Timbersports: Men\u0027s Canadian Championship â€“ Hot Saw Showdown",
+        "desc":  "",
+        "end":  "2026-12-15T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T19:00:00.0000000",
+        "title":  "Big Day with Peter Schrager",
+        "desc":  "",
+        "end":  "2026-12-15T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T20:00:00.0000000",
+        "title":  "NBA Today",
+        "desc":  "",
+        "end":  "2026-12-15T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T21:00:00.0000000",
+        "title":  "NFL Live",
+        "desc":  "",
+        "end":  "2026-12-15T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T22:00:00.0000000",
+        "title":  "College Football Live",
+        "desc":  "",
+        "end":  "2026-12-15T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T22:30:00.0000000",
+        "title":  "Pardon The Interruption",
+        "desc":  "",
+        "end":  "2026-12-15T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-15T23:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-16T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T00:30:00.0000000",
+        "title":  "Winnipeg Jets Pre-Game",
+        "desc":  "",
+        "end":  "2026-12-16T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-16T01:00:00.0000000",
+        "title":  "Winnipeg Jets on TSN: Jets vs. Blues",
+        "desc":  "",
+        "end":  "2026-12-17T00:00:00.0000000"
     }
 ]
