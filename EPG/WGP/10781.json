@@ -1,215 +1,5 @@
 [
     {
-        "start":  "2026-12-15T00:00:00.0000000",
-        "title":  "Formel 3: FIA-Meisterschaft",
-        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen in Melbourne auf dem Plan. (Senderinfo).",
-        "end":  "2026-12-15T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T01:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Australien",
-        "desc":  "Neue Regeln, noch mehr Spannung: Die Formel 1 startet in Australien in die neue Saison. Welcher Fahrer holt in Melbourne den Sieg? (Senderinfo).",
-        "end":  "2026-12-15T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T03:00:00.0000000",
-        "title":  "Motorsport: Indy Car Series",
-        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
-        "end":  "2026-12-15T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T05:00:00.0000000",
-        "title":  "Formel 1",
-        "desc":  "Sky zeigt den RÃ¼ckblick auf die F1-Saison 1999. (Senderinfo).",
-        "end":  "2026-12-15T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T06:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T07:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T08:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T09:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T11:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T13:00:00.0000000",
-        "title":  "Formel 1",
-        "desc":  "Der britische F1-Reporter Ted Kravitz blickt fÃ¼r Sky auf das Rennen zurÃ¼ck und gibt seine EinschÃ¤tzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).",
-        "end":  "2026-12-15T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T13:30:00.0000000",
-        "title":  "F1 Academy",
-        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
-        "end":  "2026-12-15T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T14:30:00.0000000",
-        "title":  "F1 Academy",
-        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
-        "end":  "2026-12-15T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T15:30:00.0000000",
-        "title":  "World Rally Championship",
-        "desc":  "Die preisgekrÃ¶nte Serie \"More than Machine\" kehrt mit der 3. Staffel zurÃ¼ck und bietet einen Blick hinter die Kulissen der WRC-Saison 2026, in der bis zur letzten Sekunde um den Titel gekÃ¤mpft wurde. (Senderinfo).",
-        "end":  "2026-12-15T16:15:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T16:15:00.0000000",
-        "title":  "Rallye: FIA-Weltmeisterschaft",
-        "desc":  "",
-        "end":  "2026-12-15T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T16:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Singapur",
-        "desc":  "Vettels persÃ¶nlicher Grand Slam: In Singapur 2013 ist der Heppenheimer nicht aufzuhalten. Von der Pole aus fÃ¼hrt Vettel das Rennen ohne Unterbrechung an und sorgt fÃ¼r die schnellste Runde. (Senderinfo).",
-        "end":  "2026-12-15T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T19:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-15T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T21:00:00.0000000",
-        "title":  "NTT IndyCar Series",
-        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
-        "end":  "2026-12-15T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-15T23:00:00.0000000",
-        "title":  "F1 Academy",
-        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
-        "end":  "2026-12-16T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T00:00:00.0000000",
-        "title":  "F1 Academy",
-        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
-        "end":  "2026-12-16T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T01:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von China",
-        "desc":  "Perfekter Start: In Australien holte Mercedes den Doppelsieg. Ãœberzeugen George Russell und Kimi Antonelli auch in China? (Senderinfo).",
-        "end":  "2026-12-16T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T03:00:00.0000000",
-        "title":  "NTT IndyCar Series",
-        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
-        "end":  "2026-12-16T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T05:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T06:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T08:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T09:30:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T11:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T13:00:00.0000000",
-        "title":  "Formel 1",
-        "desc":  "Der britische F1-Reporter Ted Kravitz blickt fÃ¼r Sky auf das Rennen zurÃ¼ck und gibt seine EinschÃ¤tzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).",
-        "end":  "2026-12-16T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T13:30:00.0000000",
-        "title":  "Motorsport",
-        "desc":  "Die groÃŸe Abschlussgala des Automobil-Weltverbandes: Die FIA, der weltweite Dachverband des Motorsports, feiert in Shanghai die Weltmeister der Saison 2026. (Senderinfo).",
-        "end":  "2026-12-16T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T15:30:00.0000000",
-        "title":  "Motorsport: GT World Challenge Europe",
-        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
-        "end":  "2026-12-16T16:15:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T16:15:00.0000000",
-        "title":  "Motorsport: GT World Challenge Europe",
-        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
-        "end":  "2026-12-16T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T17:00:00.0000000",
-        "title":  "Formel 2",
-        "desc":  "Die Formel 2 ist das ultimative Sprungbrett in die Formel 1. In den letzten zehn Jahren hat die Nachwuchsserie ganze 22 F1-Fahrer hervorgebracht, von denen 12 auch 2026 noch im Starterfeld stehen. (Senderinfo).",
-        "end":  "2026-12-16T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T17:30:00.0000000",
-        "title":  "Rallye: Rallye Italien",
-        "desc":  "Ob auf Asphalt, Schnee oder Schotter â€“ die FIA Rallye-Weltmeisterschaft WRC steht fÃ¼r Motorsport-Abenteuer. (Senderinfo).",
-        "end":  "2026-12-16T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T19:00:00.0000000",
-        "title":  "Formel 1: GroÃŸer Preis von Japan",
-        "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
-        "end":  "2026-12-16T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T21:00:00.0000000",
-        "title":  "Motorsport: Indy Car Series",
-        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
-        "end":  "2026-12-16T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T23:00:00.0000000",
-        "title":  "Motorsport",
-        "desc":  "Die groÃŸe Abschlussgala des Automobil-Weltverbandes: Die FIA, der weltweite Dachverband des Motorsports, feiert in Shanghai die Weltmeister der Saison 2026. (Senderinfo).",
-        "end":  "2026-12-17T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-16T00:00:00.0000000",
         "title":  "F1 Academy",
         "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
@@ -414,6 +204,12 @@
         "end":  "2026-12-18T00:00:00.0000000"
     },
     {
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Miami auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-19T00:00:00.0000000"
+    },
+    {
         "start":  "2026-12-17T01:00:00.0000000",
         "title":  "Formel 1: GroÃŸer Preis von Japan",
         "desc":  "HÃ¶henflug: Auch in Shanghai lieÃŸ Mercedes mit dem Doppelsieg die Muskeln spielen. Folgt die nÃ¤chste Machtdemonstration in Japan? (Senderinfo).",
@@ -514,5 +310,233 @@
         "title":  "Formel 2: FIA-Meisterschaft",
         "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Miami auf dem Plan. (Senderinfo).",
         "end":  "2026-12-18T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Miami auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T01:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis der USA",
+        "desc":  "Kaum aufzuhalten: In Suzuka holte sich Kimi Antonelli die WM-FÃ¼hrung. LÃ¤sst der Italiener auch in Miami die Muskeln spielen? (Senderinfo).",
+        "end":  "2026-12-18T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T03:00:00.0000000",
+        "title":  "Motorsport: Indy Car Series",
+        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
+        "end":  "2026-12-18T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:00:00.0000000",
+        "title":  "Formel 1",
+        "desc":  "Wer hat der Saison seinen Stempel aufgedrÃ¼ckt? Welche Fahrer lieferten sich einen packenden Titelkampf? \"How the Season was Won\" blickt auf historische Saisons zurÃ¼ck und liefert spannende Insights. (Senderinfo).",
+        "end":  "2026-12-18T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T07:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T09:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:00:00.0000000",
+        "title":  "Formel 1",
+        "desc":  "Der britische F1-Reporter Ted Kravitz blickt fÃ¼r Sky auf das Rennen zurÃ¼ck und gibt seine EinschÃ¤tzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).",
+        "end":  "2026-12-18T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:30:00.0000000",
+        "title":  "F1 Academy",
+        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
+        "end":  "2026-12-18T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T14:30:00.0000000",
+        "title":  "F1 Academy",
+        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
+        "end":  "2026-12-18T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:30:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:30:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:30:00.0000000",
+        "title":  "Motorsport: GT World Challenge Europe",
+        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
+        "end":  "2026-12-18T18:15:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T18:15:00.0000000",
+        "title":  "Motorsport: GT World Challenge Europe",
+        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
+        "end":  "2026-12-18T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T19:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T21:00:00.0000000",
+        "title":  "Motorsport: Indy Car Series",
+        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
+        "end":  "2026-12-18T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-19T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Miami auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T01:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis der USA",
+        "desc":  "Kaum aufzuhalten: In Suzuka holte sich Kimi Antonelli die WM-FÃ¼hrung. LÃ¤sst der Italiener auch in Miami die Muskeln spielen? (Senderinfo).",
+        "end":  "2026-12-18T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T03:00:00.0000000",
+        "title":  "Motorsport: Indy Car Series",
+        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
+        "end":  "2026-12-18T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:00:00.0000000",
+        "title":  "Formel 1",
+        "desc":  "Wer hat der Saison seinen Stempel aufgedrÃ¼ckt? Welche Fahrer lieferten sich einen packenden Titelkampf? \"How the Season was Won\" blickt auf historische Saisons zurÃ¼ck und liefert spannende Insights. (Senderinfo).",
+        "end":  "2026-12-18T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T07:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T09:30:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:00:00.0000000",
+        "title":  "Formel 1",
+        "desc":  "Der britische F1-Reporter Ted Kravitz blickt fÃ¼r Sky auf das Rennen zurÃ¼ck und gibt seine EinschÃ¤tzungen zum Rennwochenende. Mit spannenden Einblicken in das Fahrerlager. (Senderinfo).",
+        "end":  "2026-12-18T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:30:00.0000000",
+        "title":  "F1 Academy",
+        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
+        "end":  "2026-12-18T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T14:30:00.0000000",
+        "title":  "F1 Academy",
+        "desc":  "Frauenpower auf dem Weg in die Formel 1: Sky zeigt die F1 Academy. Welche Fahrerin setzt sich in der vierten Saison der Rennserie durch? Und wie schlÃ¤gt sich Mathilda Paatz? (Senderinfo).",
+        "end":  "2026-12-18T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:30:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:30:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-18T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:30:00.0000000",
+        "title":  "Motorsport: GT World Challenge Europe",
+        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
+        "end":  "2026-12-18T18:15:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T18:15:00.0000000",
+        "title":  "Motorsport: GT World Challenge Europe",
+        "desc":  "Die GT World Challenge Europe gab auch 2026 Vollgas: Wer raste in der Saison zum Sieg und krÃ¶nte sich zum Champ? Der groÃŸe RÃ¼ckblick auf das vergangene Jahr. (Senderinfo).",
+        "end":  "2026-12-18T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T19:00:00.0000000",
+        "title":  "Formel 1: GroÃŸer Preis von Kanada",
+        "desc":  "Auf Kurs: In Miami holte Kimi Antonelli seinen dritten Sieg hintereinander. Wer hÃ¤lt den jungen Italiener in Montreal auf? (Senderinfo).",
+        "end":  "2026-12-18T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T21:00:00.0000000",
+        "title":  "Motorsport: Indy Car Series",
+        "desc":  "Motorsport aus Nordamerika: Sky zeigt alle Rennen der NTT IndyCar Series live â€“ die grÃ¶ÃŸte Rennserie der USA. Wer holt 2026 den groÃŸen Titel und wie schlÃ¤gt sich Mick Schumacher? (Senderinfo).",
+        "end":  "2026-12-18T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "Formel 2: FIA-Meisterschaft",
+        "desc":  "Motorsport pur: Sky zeigt sÃ¤mtliche Sessions der Formel 2, der Formel 3 sowie die Rennen des Porsche Mobil 1 Supercup live. Diesmal stehen die F2-Rennen von Montreal auf dem Plan. (Senderinfo).",
+        "end":  "2026-12-19T00:00:00.0000000"
     }
 ]
