@@ -1,392 +1,212 @@
 [
     {
-        "start":  "2026-12-16T00:00:00.0000000",
-        "title":  "Stihl Timbersports",
-        "desc":  "From Budapest, Hungary - The best in the world compete across 4 disciplines to see which athlete and country will be crowned champion.",
-        "end":  "2026-12-16T00:30:00.0000000"
+        "start":  "2026-12-17T01:00:00.0000000",
+        "title":  "Women\u0027s Football Weekly",
+        "desc":  "Discover the best of the action from the top divisions of women\u0027s football in Italy, Germany and the Netherlands with this brand-new highlights show.",
+        "end":  "2026-12-17T01:30:00.0000000"
     },
     {
-        "start":  "2026-12-16T00:30:00.0000000",
+        "start":  "2026-12-17T01:30:00.0000000",
+        "title":  "The Story of FIFA World Cup 2026",
+        "desc":  "Highlights and special moments from the FIFA World Cup 2026.",
+        "end":  "2026-12-17T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T03:30:00.0000000",
+        "title":  "The Clay Travis Show",
+        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
+        "end":  "2026-12-17T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T04:00:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
+        "end":  "2026-12-17T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T04:30:00.0000000",
+        "title":  "The Gronk \u0026 Jules Show",
+        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
+        "end":  "2026-12-17T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T05:00:00.0000000",
+        "title":  "Greatest Races: NASCAR",
+        "desc":  "The 2007 \"Great American Race\" saw Kevin Harvick snatch victory by just 0.02 seconds over Mark Martin in a dramatic, chaotic last-lap dash.",
+        "end":  "2026-12-17T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T07:30:00.0000000",
+        "title":  "We\u0027ve Lost Dale Earnhardt: 25 Years Later",
+        "desc":  "In the 25 years since the death of Dale Earnhardt, much about NASCAR has changed... and much has stayed the same. Earnhardt\u0027s friends, competitors, and fans, as well as current drivers, reflect on the Intimidator\u0027s life, legacy, and lasting impact.",
+        "end":  "2026-12-17T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T08:30:00.0000000",
+        "title":  "SuÃ¡rez",
+        "desc":  "Set against NASCAR\u0027s historic 2025 Mexico City race, this story follows Daniel\u0027s emotional homecoming as he returns to the country that shaped him, racing not just for victory, but for something far greater.",
+        "end":  "2026-12-17T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T09:30:00.0000000",
+        "title":  "The Clay Travis Show",
+        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
+        "end":  "2026-12-17T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T10:00:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
+        "end":  "2026-12-17T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T10:30:00.0000000",
+        "title":  "Women\u0027s Football Weekly",
+        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
+        "end":  "2026-12-17T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T11:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "From F\u0026M Bank Arena in Clarksville, Tenn.",
+        "end":  "2026-12-17T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T12:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
+        "end":  "2026-12-17T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T13:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
+        "end":  "2026-12-17T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T14:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "From Alliant Energy Center in Madison, Wisc.",
+        "end":  "2026-12-17T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T15:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "From Alliant Energy Center in Madison, Wisc.",
+        "end":  "2026-12-17T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T17:00:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-17T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T21:30:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
+        "end":  "2026-12-17T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T22:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "From Texas Motorplex in Ennis, Texas.",
+        "end":  "2026-12-17T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-17T23:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
+        "end":  "2026-12-18T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
+        "end":  "2026-12-18T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T01:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "From In-N-Out Burger Pomona Dragstrip in Pomona, Calif.",
+        "end":  "2026-12-18T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T02:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
+        "end":  "2026-12-18T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T03:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "The first stop on the worldwide western journey is the First Nations Rodeo and Relay Races from the world-famous Calgary Stampede grounds in Alberta, Canada.",
+        "end":  "2026-12-18T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T04:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "Wild World of Western Sports heads to Paris, France for the World Reining Horse Continental Championships of Europe.",
+        "end":  "2026-12-18T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "Wild World\u0027s 3rd stop takes the audience back to the north to the spectacular Canadian province of British Columbia for the Cloverdale Rodeo and Country Fair.",
+        "end":  "2026-12-18T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:00:00.0000000",
         "title":  "Wild World of Western Sports",
         "desc":  "40 years and running the National Chuckwagon Races is a sporting event that moves at its own pace; in a world where everything is designed to be flashy and fast - these races remind us that ole sturdy and reliable wagons can still go pretty fast too.",
-        "end":  "2026-12-16T01:30:00.0000000"
+        "end":  "2026-12-18T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-16T01:30:00.0000000",
+        "start":  "2026-12-18T07:00:00.0000000",
         "title":  "Wild World of Western Sports",
         "desc":  "Wild World heads as far west in the continental United States as possible with a one-of-a-kind rodeo right on the beautiful coastline of California; the Pacific Ocean is the ultimate western backdrop for breakaway roping and saddle bronc riding.",
-        "end":  "2026-12-16T02:30:00.0000000"
+        "end":  "2026-12-18T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-16T02:30:00.0000000",
+        "start":  "2026-12-18T08:00:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Globe Life Field in Arlington, Tex.",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Globe Life Field in Arlington, Texas.",
+        "end":  "2026-12-18T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:30:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Arlington, Texas.",
+        "end":  "2026-12-18T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:30:00.0000000",
         "title":  "The Gronk \u0026 Jules Show",
         "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-16T03:00:00.0000000"
+        "end":  "2026-12-18T16:00:00.0000000"
     },
     {
-        "start":  "2026-12-16T03:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "Oklahoma quarterback John Mateer erased a 10-0 halftime deficit to tie the game early in the fourth quarter, but Michigan cornerback Jyaire Hill snagged a pivotal interception to set up Jordan Marshall\u0027s go-ahead touchdown.",
-        "end":  "2026-12-16T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T04:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Purdue Boilermakers face the Wake Forest Demon Deacons at Ross-Ade Stadium. Purdue opened its 2026 campaign with a 44-19 victory over Indiana State, while head coach Jake Dickert has Wake Forest at 1-0 following a 38-16 win over Akron.",
-        "end":  "2026-12-16T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T07:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "Classic replays of NCAA college football games.",
-        "end":  "2026-12-16T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The No. 8 UCLA Bruins (8-0) face the Minnesota Golden Gophers (5-3) at Huntington Bank Stadium for a Big Ten game. UCLA enters undefeated in eight games after shutting out Nevada 27-0, while Minnesota is coming off a 23-16 overtime defeat to Indiana.",
-        "end":  "2026-12-16T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T11:00:00.0000000",
-        "title":  "United Football League",
-        "desc":  "The Columbus Aviators host the Louisville Kings during a regular-season UFL game. Louisville defeated Dallas 37-23 as Columbus defeated Birmingham 36-29. Kings\u0027 Ian Wheeler highlights with five rushing TDs while Aviators\u0027 John Lovett has two TDs.",
-        "end":  "2026-12-16T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T12:00:00.0000000",
-        "title":  "United Football League",
-        "desc":  "The St. Louis Battlehawks host the Louisville Kings for the United Football League semifinals at The Dome at America\u0027s Center. St. Louis ranks second in the UFL. The winner of this playoff clash advances directly to the 2026 UFL Championship Game.",
-        "end":  "2026-12-16T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T15:00:00.0000000",
-        "title":  "The Team: Michigan Football",
-        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
-        "end":  "2026-12-16T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T16:30:00.0000000",
-        "title":  "The Team: Michigan Football",
-        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
-        "end":  "2026-12-16T17:15:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T17:15:00.0000000",
-        "title":  "Live: Saudi League Soccer",
-        "desc":  "From Al Majma\u0027ah Sports City in Saudi Arabia.",
-        "end":  "2026-12-16T19:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T19:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-16T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T20:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The No. 5 Indiana Hoosiers host the No. 4 Ohio State Buckeyes for a top-five Big Ten conference showdown. The Hoosiers and Buckeyes are both 3-0 in league play. Indiana relies on Josh Hoover to lead the team, while Julian Sayin leads Ohio State.",
-        "end":  "2026-12-16T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T21:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "No. 7 Indiana visits Nebraska in a Week 6 Big Ten game. Indiana beat Rutgers, 47-15, in Week 5 for its fifth straight win, while Nebraska beat Maryland, 48-23. Josh Hoover leads Indiana, while Nebraska is paced by quarterback Anthony Colandrea.",
-        "end":  "2026-12-16T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T22:00:00.0000000",
-        "title":  "UEFA Nations League Magazine",
-        "desc":  "The official magazine show highlighting matches, star players, team previews and exclusive interviews surrounding the UEFA Nations League.",
-        "end":  "2026-12-16T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-16T23:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina plays Spain in the Final match of the FIFA World Cup at New York New Jersey Stadium. Spain secured a 2-0 shutout over France to advance to the finals. Lionel Messi assisted the winning goal in Argentina\u0027s 2-1 victory over England.",
-        "end":  "2026-12-17T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T01:00:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Discover the best of the action from the top divisions of women\u0027s football in Italy, Germany and the Netherlands with this brand-new highlights show.",
-        "end":  "2026-12-17T01:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T01:30:00.0000000",
-        "title":  "The Story of FIFA World Cup 2026",
-        "desc":  "Highlights and special moments from the FIFA World Cup 2026.",
-        "end":  "2026-12-17T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T03:30:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T04:00:00.0000000",
+        "start":  "2026-12-18T16:00:00.0000000",
         "title":  "The Joel Klatt Show: A College Football Podcast",
         "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T04:30:00.0000000"
+        "end":  "2026-12-18T16:30:00.0000000"
     },
     {
-        "start":  "2026-12-17T04:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-17T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T05:00:00.0000000",
-        "title":  "Greatest Races: NASCAR",
-        "desc":  "The 2007 \"Great American Race\" saw Kevin Harvick snatch victory by just 0.02 seconds over Mark Martin in a dramatic, chaotic last-lap dash.",
-        "end":  "2026-12-17T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:30:00.0000000",
-        "title":  "We\u0027ve Lost Dale Earnhardt: 25 Years Later",
-        "desc":  "In the 25 years since the death of Dale Earnhardt, much about NASCAR has changed... and much has stayed the same. Earnhardt\u0027s friends, competitors, and fans, as well as current drivers, reflect on the Intimidator\u0027s life, legacy, and lasting impact.",
-        "end":  "2026-12-17T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:30:00.0000000",
-        "title":  "SuÃ¡rez",
-        "desc":  "Set against NASCAR\u0027s historic 2025 Mexico City race, this story follows Daniel\u0027s emotional homecoming as he returns to the country that shaped him, racing not just for victory, but for something far greater.",
-        "end":  "2026-12-17T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T09:30:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:00:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:30:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-17T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T11:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From F\u0026M Bank Arena in Clarksville, Tenn.",
-        "end":  "2026-12-17T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T12:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-17T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T13:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-17T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T14:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-17T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T15:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-17T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:00:00.0000000",
+        "start":  "2026-12-18T16:30:00.0000000",
         "title":  "Live: Horse Racing",
         "desc":  "The best racehorses square off in the premier races from across the country.",
-        "end":  "2026-12-17T21:30:00.0000000"
+        "end":  "2026-12-18T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T21:30:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T22:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "From Texas Motorplex in Ennis, Texas.",
-        "end":  "2026-12-17T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
-        "end":  "2026-12-18T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
-        "end":  "2026-12-19T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T01:00:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Discover the best of the action from the top divisions of women\u0027s football in Italy, Germany and the Netherlands with this brand-new highlights show.",
-        "end":  "2026-12-17T01:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T01:30:00.0000000",
-        "title":  "The Story of FIFA World Cup 2026",
-        "desc":  "Highlights and special moments from the FIFA World Cup 2026.",
-        "end":  "2026-12-17T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T03:30:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T04:00:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T04:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-17T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T05:00:00.0000000",
-        "title":  "Greatest Races: NASCAR",
-        "desc":  "The 2007 \"Great American Race\" saw Kevin Harvick snatch victory by just 0.02 seconds over Mark Martin in a dramatic, chaotic last-lap dash.",
-        "end":  "2026-12-17T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:30:00.0000000",
-        "title":  "We\u0027ve Lost Dale Earnhardt: 25 Years Later",
-        "desc":  "In the 25 years since the death of Dale Earnhardt, much about NASCAR has changed... and much has stayed the same. Earnhardt\u0027s friends, competitors, and fans, as well as current drivers, reflect on the Intimidator\u0027s life, legacy, and lasting impact.",
-        "end":  "2026-12-17T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:30:00.0000000",
-        "title":  "SuÃ¡rez",
-        "desc":  "Set against NASCAR\u0027s historic 2025 Mexico City race, this story follows Daniel\u0027s emotional homecoming as he returns to the country that shaped him, racing not just for victory, but for something far greater.",
-        "end":  "2026-12-17T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T09:30:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:00:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:30:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-17T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T11:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From F\u0026M Bank Arena in Clarksville, Tenn.",
-        "end":  "2026-12-17T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T12:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-17T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T13:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-17T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T14:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-17T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T15:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-17T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:00:00.0000000",
-        "title":  "Live: Horse Racing",
-        "desc":  "The best racehorses square off in the premier races from across the country.",
-        "end":  "2026-12-17T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T21:30:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T22:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "From Texas Motorplex in Ennis, Texas.",
-        "end":  "2026-12-17T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
-        "end":  "2026-12-18T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Nine Lucas Oil Series classes compete for the drive to the championship at over 60 events nationally to culminate in a world championship in Pomona, Calif.",
-        "end":  "2026-12-18T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T01:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "From In-N-Out Burger Pomona Dragstrip in Pomona, Calif.",
-        "end":  "2026-12-18T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T02:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
-        "end":  "2026-12-18T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T03:00:00.0000000",
-        "title":  "Wild World of Western Sports",
-        "desc":  "The first stop on the worldwide western journey is the First Nations Rodeo and Relay Races from the world-famous Calgary Stampede grounds in Alberta, Canada.",
-        "end":  "2026-12-18T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T04:00:00.0000000",
-        "title":  "Wild World of Western Sports",
-        "desc":  "Wild World of Western Sports heads to Paris, France for the World Reining Horse Continental Championships of Europe.",
-        "end":  "2026-12-18T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:00:00.0000000",
-        "title":  "Wild World of Western Sports",
-        "desc":  "Wild World\u0027s 3rd stop takes the audience back to the north to the spectacular Canadian province of British Columbia for the Cloverdale Rodeo and Country Fair.",
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "NHRA Drag Racing",
+        "desc":  "From The Strip at Las Vegas Motor Speedway in Las Vegas.",
         "end":  "2026-12-19T00:00:00.0000000"
     },
     {
@@ -423,6 +243,84 @@
         "start":  "2026-12-18T05:00:00.0000000",
         "title":  "Wild World of Western Sports",
         "desc":  "Wild World\u0027s 3rd stop takes the audience back to the north to the spectacular Canadian province of British Columbia for the Cloverdale Rodeo and Country Fair.",
+        "end":  "2026-12-18T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "40 years and running the National Chuckwagon Races is a sporting event that moves at its own pace; in a world where everything is designed to be flashy and fast - these races remind us that ole sturdy and reliable wagons can still go pretty fast too.",
+        "end":  "2026-12-18T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T07:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "Wild World heads as far west in the continental United States as possible with a one-of-a-kind rodeo right on the beautiful coastline of California; the Pacific Ocean is the ultimate western backdrop for breakaway roping and saddle bronc riding.",
+        "end":  "2026-12-18T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:00:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Globe Life Field in Arlington, Tex.",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Globe Life Field in Arlington, Texas.",
+        "end":  "2026-12-18T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:30:00.0000000",
+        "title":  "The American Rodeo",
+        "desc":  "From Arlington, Texas.",
+        "end":  "2026-12-18T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:30:00.0000000",
+        "title":  "The Gronk \u0026 Jules Show",
+        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
+        "end":  "2026-12-18T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:00:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
+        "end":  "2026-12-18T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:30:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-18T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "NHRA Drag Racing",
+        "desc":  "From The Strip at Las Vegas Motor Speedway in Las Vegas.",
         "end":  "2026-12-19T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T02:00:00.0000000",
+        "title":  "NHRA Drag Racing",
+        "desc":  "In-N-Out Burger Pomona Dragstrip.",
+        "end":  "2026-12-19T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T05:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
+        "end":  "2026-12-20T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T02:00:00.0000000",
+        "title":  "NHRA Drag Racing",
+        "desc":  "In-N-Out Burger Pomona Dragstrip.",
+        "end":  "2026-12-19T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T05:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
+        "end":  "2026-12-20T00:00:00.0000000"
     }
 ]
