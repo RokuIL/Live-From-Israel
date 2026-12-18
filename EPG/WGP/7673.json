@@ -90,64 +90,22 @@
         "end":  "2026-12-20T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T00:00:00.0000000",
-        "title":  "â‹— NBA Basketball",
-        "desc":  "Washington Wizards at Boston Celtics. The Boston Celtics face the Washington Wizards in the NBA",
-        "end":  "2026-12-17T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T02:30:00.0000000",
+        "start":  "2026-12-19T00:00:00.0000000",
         "title":  "Through the Night",
         "desc":  "A comprehensive review of all the football news, plus a look at the headlines and a full round-up of sports news",
-        "end":  "2026-12-17T07:00:00.0000000"
+        "end":  "2026-12-19T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T07:00:00.0000000",
+        "start":  "2026-12-19T07:00:00.0000000",
+        "title":  "â‹— Sky Sports Breakfast",
+        "desc":  "Stay across the biggest sports stories this morning with a wrap-up of the headlines",
+        "end":  "2026-12-19T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:30:00.0000000",
         "title":  "â‹— Test Cricket",
-        "desc":  "1st Test, Day 1: South Africa v England. Stephen Fleming\u0027s first Test series as England head coach begins against ICC Test world champions South Africa with day one in Johannesburg",
-        "end":  "2026-12-17T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T15:30:00.0000000",
-        "title":  "â‹— PDC World Darts Championship",
-        "desc":  "Day 7. Day seven of the 2026-27 World Darts Championship at Alexandra Palace in London gets underway with the afternoon session",
-        "end":  "2026-12-17T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T16:30:00.0000000",
-        "title":  "â‹— Sports Desk",
-        "desc":  "Keep across all the very latest sports news â€“ including breaking news, live updates and interviews with all the big names",
-        "end":  "2026-12-17T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:00:00.0000000",
-        "title":  "â‹— The Premier League Show",
-        "desc":  "Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs",
-        "end":  "2026-12-17T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T18:00:00.0000000",
-        "title":  "â‹— The Premier League Show",
-        "desc":  "Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs",
-        "end":  "2026-12-17T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T19:00:00.0000000",
-        "title":  "â‹— EFL Cup",
-        "desc":  "Quarter-Final: Fleetwood Town v Everton. In the quarter-finals of the 2026-27 Carabao Cup, David Moyes\u0027 Everton pay a visit to League Two Fleetwood Town",
-        "end":  "2026-12-17T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T22:30:00.0000000",
-        "title":  "â‹— Paper Talk",
-        "desc":  "A look at the big stories dominating the news headlines, with discussion and analysis of sport\u0027s major topics",
-        "end":  "2026-12-17T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:00:00.0000000",
-        "title":  "â‹— Through the Night",
-        "desc":  "A comprehensive review of all the football news, plus a look at the headlines and a full round-up of sports news",
-        "end":  "2026-12-18T00:00:00.0000000"
+        "desc":  "1st Test, Day 3: South Africa v England. Day three of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg",
+        "end":  "2026-12-20T00:00:00.0000000"
     },
     {
         "start":  "2026-12-18T00:00:00.0000000",
@@ -171,6 +129,72 @@
         "start":  "2026-12-18T07:30:00.0000000",
         "title":  "â‹— Test Cricket",
         "desc":  "1st Test, Day 2: South Africa v England. Day two of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg",
+        "end":  "2026-12-18T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:30:00.0000000",
+        "title":  "â‹— PDC World Darts Championship",
+        "desc":  "Day 8. Day eight of the 2026-27 World Darts Championship at Alexandra Palace in London gets underway with the afternoon session",
+        "end":  "2026-12-18T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:30:00.0000000",
+        "title":  "â‹— Total Football",
+        "desc":  "Get the definitive take from the managers and players themselves, with live press conferences, interviews and the biggest headlines ahead of the weekend to come",
+        "end":  "2026-12-18T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:00:00.0000000",
+        "title":  "â‹— The Premier League Show",
+        "desc":  "Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs",
+        "end":  "2026-12-18T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T18:00:00.0000000",
+        "title":  "The Premier League Show",
+        "desc":  "Your essential daily guide to the Premier League. With exclusive interviews, topical debate and the latest news from all 20 top-flight clubs",
+        "end":  "2026-12-18T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T19:00:00.0000000",
+        "title":  "â‹— Sports Centre",
+        "desc":  "Round-up of the sports news with live analysis and comments, plus extended interviews with the headline makers",
+        "end":  "2026-12-18T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T19:30:00.0000000",
+        "title":  "â‹— West Bromwich Albion â€“ Sheffield United. EFL Championship",
+        "desc":  "West Brom play host to Sheffield United at the Hawthorns in the Sky Bet Championship",
+        "end":  "2026-12-18T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T22:00:00.0000000",
+        "title":  "â‹— PDC World Darts Championship",
+        "desc":  "Day 8. Day eight of the 2026-27 World Darts Championship at Alexandra Palace in London concludes with the evening session",
+        "end":  "2026-12-18T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "â‹— Through the Night",
+        "desc":  "A comprehensive review of all the football news, plus a look at the headlines and a full round-up of sports news",
         "end":  "2026-12-19T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T00:00:00.0000000",
+        "title":  "Through the Night",
+        "desc":  "A comprehensive review of all the football news, plus a look at the headlines and a full round-up of sports news",
+        "end":  "2026-12-19T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:00:00.0000000",
+        "title":  "â‹— Sky Sports Breakfast",
+        "desc":  "Stay across the biggest sports stories this morning with a wrap-up of the headlines",
+        "end":  "2026-12-19T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:30:00.0000000",
+        "title":  "â‹— Test Cricket",
+        "desc":  "1st Test, Day 3: South Africa v England. Day three of the opening Test in a three-match series between South Africa and England at the Wanderers in Johannesburg",
+        "end":  "2026-12-20T00:00:00.0000000"
     }
 ]
