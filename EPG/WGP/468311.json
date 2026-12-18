@@ -1,437 +1,5 @@
 [
     {
-        "start":  "2026-12-17T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2026-12-17T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T00:30:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2026-12-17T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T01:00:00.0000000",
-        "title":  "Survivor",
-        "desc":  "One castaway is crowned Sole Survivor and awarded the $1 million prize.",
-        "end":  "2026-12-17T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T04:00:00.0000000",
-        "title":  "CBS News New York 11pm",
-        "desc":  "Local news coverage.",
-        "end":  "2026-12-17T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T04:35:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Hannah Veldhoen; JJ From The Sipp; Mike P. Burton; Paul Morrissey.",
-        "end":  "2026-12-17T05:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T05:05:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Carmen Morales; Matt Lockwood; Brandon Vestal; Jay Reid.",
-        "end":  "2026-12-17T05:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T05:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy, Sheryl Underwood, Billy Gardell, Byron Allen, Natasha Leggero and Jay Mohr.",
-        "end":  "2026-12-17T06:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T06:05:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
-        "end":  "2026-12-17T06:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T06:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy, Sheryl Underwood, Billy Gardell, Byron Allen, Natasha Leggero and Jay Mohr.",
-        "end":  "2026-12-17T07:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:05:00.0000000",
-        "title":  "Cindy Crawford talks about the latest breakthroughs in skincare",
-        "desc":  "Join Cindy Crawford as she talks to real customers about the breakthrough skincare system that keeps them looking their best. Take a trip to the stunning French countryside to see the rare French melon that defies the aging process.",
-        "end":  "2026-12-17T07:37:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:37:00.0000000",
-        "title":  "Paid Programming",
-        "desc":  "Paid programming.",
-        "end":  "2026-12-17T07:39:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:39:00.0000000",
-        "title":  "Operation Smile",
-        "desc":  "Transforming lives and bringing smiles to children around the world.",
-        "end":  "2026-12-17T08:09:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:09:00.0000000",
-        "title":  "Paid Programming",
-        "desc":  "Paid programming.",
-        "end":  "2026-12-17T08:10:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:10:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-17T08:40:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:40:00.0000000",
-        "title":  "CBS News Roundup",
-        "desc":  "The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.",
-        "end":  "2026-12-17T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T09:00:00.0000000",
-        "title":  "CBS News Mornings",
-        "desc":  "CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.",
-        "end":  "2026-12-17T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T09:30:00.0000000",
-        "title":  "CBS News New York This Morning 4:30am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-17T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:00:00.0000000",
-        "title":  "CBS News New York This Morning 5am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-17T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T11:00:00.0000000",
-        "title":  "CBS News New York This Morning 6am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-17T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T12:00:00.0000000",
-        "title":  "CBS Mornings",
-        "desc":  "Reporting on international news stories, interviews, and in-depth pieces, covering topics from news, sports, climate and technology to race, health, parenting and personal finance.",
-        "end":  "2026-12-17T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T14:00:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Actors Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan (\"Jumanji: Open World\").",
-        "end":  "2026-12-17T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T14:30:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Actors Dwayne Johnson, Jack Black, Kevin Hart and Karen Gillan (\"Jumanji: Open World\"); Drew and her guests play a round of running charades.",
-        "end":  "2026-12-17T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T15:00:00.0000000",
-        "title":  "Let\u0027s Make a Deal",
-        "desc":  "Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.",
-        "end":  "2026-12-17T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T16:00:00.0000000",
-        "title":  "The Price Is Right",
-        "desc":  "Television\u0027s longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.",
-        "end":  "2026-12-17T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:00:00.0000000",
-        "title":  "CBS News New York 12pm",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-17T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:30:00.0000000",
-        "title":  "The Young and the Restless",
-        "desc":  "Victor helps Nick figure out his next chapter; Lily seeks Nate\u0027s counsel; Abby warns Devon about repeating past mistakes.",
-        "end":  "2026-12-17T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T18:30:00.0000000",
-        "title":  "The Bold and the Beautiful",
-        "desc":  "Dylan defends Will when Darcy questions his actions; Brooke and Katie take a small step to repair old wounds.",
-        "end":  "2026-12-17T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T19:00:00.0000000",
-        "title":  "Beyond the Gates",
-        "desc":  "Nicole and Kial share an intimate moment; Anita and Vernon enjoy a quiet holiday; an unexpected hiccup leaves Shanice in a lurch, causing Kat, Eva and Samantha to band together.",
-        "end":  "2026-12-17T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T20:00:00.0000000",
-        "title":  "Judge Judy",
-        "desc":  "A woman learns her fiancÃ© vacationed in a timeshare with another woman; a man sues his former employer for unpaid baby-sitting fees and missing belongings, while she countersues for costs to change her locks.",
-        "end":  "2026-12-17T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T20:30:00.0000000",
-        "title":  "Adam\u0027s Law",
-        "desc":  "A bride says the caterer arrived late and failed to deliver promised food and services.",
-        "end":  "2026-12-17T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T21:00:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "A homeowner claims she paid for quality work and got costly defects; the contractor claims she changed the recipe mid-project.",
-        "end":  "2026-12-17T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T21:30:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "An aunt says she lent her niece money for a car -- but the niece says it was a free ride from some generous seniors; now they\u0027re stuck in a legal traffic jam over who gets the vehicle.",
-        "end":  "2026-12-17T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T22:00:00.0000000",
-        "title":  "CBS News New York 5pm",
-        "desc":  "Evening news coverage.",
-        "end":  "2026-12-17T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:00:00.0000000",
-        "title":  "CBS News New York 6pm",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-17T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:30:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-18T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2026-12-18T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:30:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2026-12-18T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T01:00:00.0000000",
-        "title":  "I Love Lucy: 75 Years of Laughter",
-        "desc":  "Bringing together exclusive footage, memorable moments and new interviews with Carol Burnett, Paul W. Downs, Lucia Aniello, Andy Garcia, Carrie Preston, Amy Poehler and more to celebrate the beloved series.",
-        "end":  "2026-12-18T01:58:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T01:58:00.0000000",
-        "title":  "I Love Lucy Classic Episodes",
-        "desc":  "Lucy, Ricky, Fred and Ethel reminisce as they trim the tree on Christmas Eve; the Ricardos purchase a new washing machine and agree to sell their old one to the Mertzes.",
-        "end":  "2026-12-18T03:02:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T03:02:00.0000000",
-        "title":  "Cupertino",
-        "desc":  "Michael and Olivia defend a wrongfully imprisoned teen against a tech-biased judge and an ADA citing AI-fabricated precedent; sparks reignite between Michael and Nichole.",
-        "end":  "2026-12-18T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T04:00:00.0000000",
-        "title":  "CBS News New York 11pm",
-        "desc":  "Local news coverage.",
-        "end":  "2026-12-18T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T04:35:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Aida Rodriguez; Zako Ryan; DC Benny; Guy Torry.",
-        "end":  "2026-12-18T05:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:05:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Shawn Pelofsky; Chris Kattan; Dean Edwards; Kevin Sullivan.",
-        "end":  "2026-12-18T05:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
-        "end":  "2026-12-18T06:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T06:05:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
-        "end":  "2026-12-18T06:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T06:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
-        "end":  "2026-12-18T07:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T07:05:00.0000000",
-        "title":  "Operation Smile",
-        "desc":  "Transforming lives and bringing smiles to children around the world.",
-        "end":  "2026-12-18T07:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T07:35:00.0000000",
-        "title":  "The Aging Brain",
-        "desc":  "Learn what\u0027s behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ\u0027s Darrin Peterson and Dale Bredesen MD.",
-        "end":  "2026-12-18T08:09:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T08:09:00.0000000",
-        "title":  "Paid Programming",
-        "desc":  "Paid programming.",
-        "end":  "2026-12-18T08:10:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T08:10:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-18T08:40:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T08:40:00.0000000",
-        "title":  "CBS News Roundup",
-        "desc":  "The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.",
-        "end":  "2026-12-18T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T09:00:00.0000000",
-        "title":  "CBS News Mornings",
-        "desc":  "CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.",
-        "end":  "2026-12-18T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T09:30:00.0000000",
-        "title":  "CBS News New York This Morning 4:30am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-18T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T10:00:00.0000000",
-        "title":  "CBS News New York This Morning 5am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-18T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T11:00:00.0000000",
-        "title":  "CBS News New York This Morning 6am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-18T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T12:00:00.0000000",
-        "title":  "CBS Mornings",
-        "desc":  "Actor Samuel L. Jackson.",
-        "end":  "2026-12-18T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T14:00:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Sunny Anderson and Valerie Bertinelli hit the latest headlines with Drew at the news desk; Sunny cooks with Heathcote Bakery.",
-        "end":  "2026-12-18T14:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T14:30:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Actress Lily-Rose Depp (\"Werwulf\").",
-        "end":  "2026-12-18T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T15:00:00.0000000",
-        "title":  "Let\u0027s Make a Deal",
-        "desc":  "Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.",
-        "end":  "2026-12-18T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T16:00:00.0000000",
-        "title":  "The Price Is Right",
-        "desc":  "Television\u0027s longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.",
-        "end":  "2026-12-18T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T17:00:00.0000000",
-        "title":  "CBS News New York 12pm",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-18T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T17:30:00.0000000",
-        "title":  "The Young and the Restless",
-        "desc":  "Victor holds his cards close to the vest with Phyllis; Devon calls Billy\u0027s bluff; Diane takes matters into her own hands to protect her family.",
-        "end":  "2026-12-18T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T18:30:00.0000000",
-        "title":  "The Bold and the Beautiful",
-        "desc":  "Finn fears Sheila may have overheard too much; Carter worries about Steffy\u0027s wellbeing; Katie encounters a mysterious man.",
-        "end":  "2026-12-18T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T19:00:00.0000000",
-        "title":  "Beyond the Gates",
-        "desc":  "Ted and Andre do some reshuffling; Kat and Shanice clear the air; Nicole struggles with complicated feelings.",
-        "end":  "2026-12-18T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T20:00:00.0000000",
-        "title":  "Judge Judy",
-        "desc":  "A dog trainer sues a breeder for the return of pit bull Adonis, mental anguish and training fees; Adonis\u0027 new owner sues a breeder for the cost of the animal and its living expenses; a woman says she left a rental unit because it was bedbug-infested.",
-        "end":  "2026-12-18T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T20:30:00.0000000",
-        "title":  "Adam\u0027s Law",
-        "desc":  "A master tenant says one of the tenants stopped paying after moving her wife in.",
-        "end":  "2026-12-18T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T21:00:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "A woman claims her parked SUV was damaged when a driver backed into it; the driver claims her vehicle was barely scratched.",
-        "end":  "2026-12-18T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T21:30:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "What was supposed to be a dream truck becomes a nightmare ride! The owner says a restoration expert missed deadlines and damaged the vehicle, while the mechanic argues that the customer kept moving the goalposts. This classic car clash is running on fumes and fueled by finger-pointing!",
-        "end":  "2026-12-18T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T22:00:00.0000000",
-        "title":  "CBS News New York 5pm",
-        "desc":  "Evening news coverage.",
-        "end":  "2026-12-18T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T23:00:00.0000000",
-        "title":  "CBS News New York 6pm",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-18T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T23:30:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-19T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2026-12-20T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-18T00:00:00.0000000",
         "title":  "Inside Edition",
         "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
@@ -699,7 +267,559 @@
         "start":  "2026-12-19T05:35:00.0000000",
         "title":  "Funny You Should Ask",
         "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-19T06:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T06:05:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
+        "end":  "2026-12-19T06:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T06:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-19T07:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:05:00.0000000",
+        "title":  "Protect Your Family From Identity Theft",
+        "desc":  "Every 5 seconds there\u0027s a victim of identity theft; LifeLock helps alert you, restore your identity, and reimburse lost fundsâ€”leading the way in protecting families every day.",
+        "end":  "2026-12-19T07:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:35:00.0000000",
+        "title":  "Paid Programming",
+        "desc":  "Paid programming.",
+        "end":  "2026-12-19T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:36:00.0000000",
+        "title":  "Paid Programming",
+        "desc":  "Paid programming.",
+        "end":  "2026-12-19T08:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T08:05:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2026-12-19T08:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T08:35:00.0000000",
+        "title":  "Missing",
+        "desc":  "Missing persons cases come from all over the United States.",
+        "end":  "2026-12-19T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:00:00.0000000",
+        "title":  "Pets.TV",
+        "desc":  "A visit to Creekwater Alpaca Farm for a day in the life of an alpaca; learning about their care, personalities, daily routines, and the people who raise these gentle animals.",
+        "end":  "2026-12-19T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:30:00.0000000",
+        "title":  "Real Green",
+        "desc":  "Green success stories; recycling milk cartons.",
+        "end":  "2026-12-19T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T10:00:00.0000000",
+        "title":  "Judge Judy",
+        "desc":  "A teen\u0027s mother denies owing his aunt for child support; a man says his former friend drunkenly crashed his vehicle; ex-lovers dispute payment of veterinary bills after their dog is hit by a car.",
+        "end":  "2026-12-19T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T10:30:00.0000000",
+        "title":  "Game Time With Boomer Esiason",
+        "desc":  "College and Pro Football Hall of Famer Champ Bailey.",
+        "end":  "2026-12-19T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T11:00:00.0000000",
+        "title":  "Lucky Dog: Paws With Purpose",
+        "desc":  "When Brandon goes to San Antonio to work on advanced training with Smoky the canine ambassador, the connection leads him to a dog named Peaches, and a military family who wants a pup just like her.",
+        "end":  "2026-12-19T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T11:30:00.0000000",
+        "title":  "Lucky Dog: Down Under",
+        "desc":  "After losing their beloved dog, a couple hopes to form a connection with a greyhound named Walt; a mother and daughter are looking for canine companionship, but Coke\u0027s rough past might stand in the way.",
+        "end":  "2026-12-19T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T12:00:00.0000000",
+        "title":  "CBS Saturday Morning",
+        "desc":  "Each Saturday morning, Adriana Diaz and Kelly O\u0027Grady report on the week\u0027s top stories; the broadcast, known for its signature segments The Dish and Saturday Sessions, offers insightful conversations with artists, authors, chefs and musicians.",
+        "end":  "2026-12-19T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T14:00:00.0000000",
+        "title":  "CBS News New York Saturday 9am",
+        "desc":  "Weekend news coverage.",
+        "end":  "2026-12-19T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T15:00:00.0000000",
+        "title":  "CBS News New York Saturday 10am",
+        "desc":  "Weekend news coverage.",
+        "end":  "2026-12-19T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T16:00:00.0000000",
+        "title":  "CBS News New York Saturday 11am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-19T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T16:30:00.0000000",
+        "title":  "The Point",
+        "desc":  "",
+        "end":  "2026-12-19T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T17:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Madison Square Garden in New York.",
+        "end":  "2026-12-19T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T19:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Madison Square Garden in New York.",
+        "end":  "2026-12-19T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T22:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Acrisure Arena in Palm Desert, Calif.",
         "end":  "2026-12-20T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T00:00:00.0000000",
+        "title":  "Inside Edition",
+        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
+        "end":  "2026-12-19T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T00:30:00.0000000",
+        "title":  "Entertainment Tonight",
+        "desc":  "News and features about performers, productions and the milieu.",
+        "end":  "2026-12-19T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T01:00:00.0000000",
+        "title":  "Sheriff Country",
+        "desc":  "When a domestic abuse survivor becomes the prime suspect in a shocking murder, Mickey must navigate mounting political pressure and conflicting loyalties as Cassidy fights to ensure the investigation reveals the truth.",
+        "end":  "2026-12-19T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T02:00:00.0000000",
+        "title":  "Fire Country",
+        "desc":  "When a dangerous ultimatum threatens Sharon and everything Station 42 stands for, Bode and Manny face an impossible choice that puts the future of Edgewater on the line.",
+        "end":  "2026-12-19T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T03:00:00.0000000",
+        "title":  "Boston Blue",
+        "desc":  "As Danny and Lena search for Elena and Arturo MuÃ±oz, the investigation into Elena\u0027s kidnapping uncovers a shocking conspiracy; Sarah faces mounting pressure from Chief Lanigan over Danny and Lena\u0027s rogue operation.",
+        "end":  "2026-12-19T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T04:00:00.0000000",
+        "title":  "CBS News New York 11pm",
+        "desc":  "Local news coverage.",
+        "end":  "2026-12-19T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T04:35:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Erica Spera; Ray Harrington; Anyi Malik; T.J. Miller.",
+        "end":  "2026-12-19T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T05:05:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Subhah Agarwal; Jamie Kaler; Drew Lynch; Dean Edwards.",
+        "end":  "2026-12-19T05:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T05:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-19T06:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T06:05:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
+        "end":  "2026-12-19T06:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T06:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-19T07:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:05:00.0000000",
+        "title":  "Protect Your Family From Identity Theft",
+        "desc":  "Every 5 seconds there\u0027s a victim of identity theft; LifeLock helps alert you, restore your identity, and reimburse lost fundsâ€”leading the way in protecting families every day.",
+        "end":  "2026-12-19T07:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:35:00.0000000",
+        "title":  "Paid Programming",
+        "desc":  "Paid programming.",
+        "end":  "2026-12-19T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:36:00.0000000",
+        "title":  "Paid Programming",
+        "desc":  "Paid programming.",
+        "end":  "2026-12-19T08:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T08:05:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2026-12-19T08:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T08:35:00.0000000",
+        "title":  "Missing",
+        "desc":  "Missing persons cases come from all over the United States.",
+        "end":  "2026-12-19T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:00:00.0000000",
+        "title":  "Pets.TV",
+        "desc":  "A visit to Creekwater Alpaca Farm for a day in the life of an alpaca; learning about their care, personalities, daily routines, and the people who raise these gentle animals.",
+        "end":  "2026-12-19T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:30:00.0000000",
+        "title":  "Real Green",
+        "desc":  "Green success stories; recycling milk cartons.",
+        "end":  "2026-12-19T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T10:00:00.0000000",
+        "title":  "Judge Judy",
+        "desc":  "A teen\u0027s mother denies owing his aunt for child support; a man says his former friend drunkenly crashed his vehicle; ex-lovers dispute payment of veterinary bills after their dog is hit by a car.",
+        "end":  "2026-12-19T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T10:30:00.0000000",
+        "title":  "Game Time With Boomer Esiason",
+        "desc":  "College and Pro Football Hall of Famer Champ Bailey.",
+        "end":  "2026-12-19T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T11:00:00.0000000",
+        "title":  "Lucky Dog: Paws With Purpose",
+        "desc":  "When Brandon goes to San Antonio to work on advanced training with Smoky the canine ambassador, the connection leads him to a dog named Peaches, and a military family who wants a pup just like her.",
+        "end":  "2026-12-19T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T11:30:00.0000000",
+        "title":  "Lucky Dog: Down Under",
+        "desc":  "After losing their beloved dog, a couple hopes to form a connection with a greyhound named Walt; a mother and daughter are looking for canine companionship, but Coke\u0027s rough past might stand in the way.",
+        "end":  "2026-12-19T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T12:00:00.0000000",
+        "title":  "CBS Saturday Morning",
+        "desc":  "Each Saturday morning, Adriana Diaz and Kelly O\u0027Grady report on the week\u0027s top stories; the broadcast, known for its signature segments The Dish and Saturday Sessions, offers insightful conversations with artists, authors, chefs and musicians.",
+        "end":  "2026-12-19T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T14:00:00.0000000",
+        "title":  "CBS News New York Saturday 9am",
+        "desc":  "Weekend news coverage.",
+        "end":  "2026-12-19T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T15:00:00.0000000",
+        "title":  "CBS News New York Saturday 10am",
+        "desc":  "Weekend news coverage.",
+        "end":  "2026-12-19T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T16:00:00.0000000",
+        "title":  "CBS News New York Saturday 11am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-19T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T16:30:00.0000000",
+        "title":  "The Point",
+        "desc":  "",
+        "end":  "2026-12-19T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T17:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Madison Square Garden in New York.",
+        "end":  "2026-12-19T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T19:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Madison Square Garden in New York.",
+        "end":  "2026-12-19T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T22:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Acrisure Arena in Palm Desert, Calif.",
+        "end":  "2026-12-20T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T00:30:00.0000000",
+        "title":  "Live: Inside College Basketball",
+        "desc":  "In-depth highlights and analysis of the latest college basketball results and news. Plus profiles of coaches and players from the nation\u0027s elite teams and previews of the top upcoming games.",
+        "end":  "2026-12-20T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T01:00:00.0000000",
+        "title":  "Live: NFL Football",
+        "desc":  "The Buffalo Bills host the Chicago Bears in NFL regular-season play at Highmark Stadium. With three weeks left in the regular season, two of the conference\u0027s stronger sides meet in a Week 15 contest in Buffalo.",
+        "end":  "2026-12-20T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T04:30:00.0000000",
+        "title":  "CBS News New York at 11P",
+        "desc":  "Jessica Moore hosts.",
+        "end":  "2026-12-20T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T05:05:00.0000000",
+        "title":  "Official Jets Podcast",
+        "desc":  "Eric Allen and Bart Scott deliver exclusive insight, analysis and perspectives on the New York Jets.",
+        "end":  "2026-12-20T05:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T05:35:00.0000000",
+        "title":  "Blue Bloods",
+        "desc":  "Danny and Baez investigate a murder attempt against a celebrated fertility doctor with a seemingly pristine reputation; Eddie must intervene in a Reagan family matter involving Danny\u0027s boys; Erin helps Anthony find justice after a date goes wrong.",
+        "end":  "2026-12-21T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "Inside Edition",
+        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
+        "end":  "2026-12-18T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:30:00.0000000",
+        "title":  "Entertainment Tonight",
+        "desc":  "News and features about performers, productions and the milieu.",
+        "end":  "2026-12-18T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T01:00:00.0000000",
+        "title":  "I Love Lucy: 75 Years of Laughter",
+        "desc":  "Bringing together exclusive footage, memorable moments and new interviews with Carol Burnett, Paul W. Downs, Lucia Aniello, Andy Garcia, Carrie Preston, Amy Poehler and more to celebrate the beloved series.",
+        "end":  "2026-12-18T01:58:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T01:58:00.0000000",
+        "title":  "I Love Lucy Classic Episodes",
+        "desc":  "Lucy, Ricky, Fred and Ethel reminisce as they trim the tree on Christmas Eve; the Ricardos purchase a new washing machine and agree to sell their old one to the Mertzes.",
+        "end":  "2026-12-18T03:02:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T03:02:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "Michael and Olivia defend a wrongfully imprisoned teen against a tech-biased judge and an ADA citing AI-fabricated precedent; sparks reignite between Michael and Nichole.",
+        "end":  "2026-12-18T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T04:00:00.0000000",
+        "title":  "CBS News New York 11pm",
+        "desc":  "Local news coverage.",
+        "end":  "2026-12-18T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T04:35:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Aida Rodriguez; Zako Ryan; DC Benny; Guy Torry.",
+        "end":  "2026-12-18T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:05:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Shawn Pelofsky; Chris Kattan; Dean Edwards; Kevin Sullivan.",
+        "end":  "2026-12-18T05:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-18T06:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:05:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
+        "end":  "2026-12-18T06:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T06:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Natasha Leggero; Jay Mohr.",
+        "end":  "2026-12-18T07:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T07:05:00.0000000",
+        "title":  "Operation Smile",
+        "desc":  "Transforming lives and bringing smiles to children around the world.",
+        "end":  "2026-12-18T07:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T07:35:00.0000000",
+        "title":  "The Aging Brain",
+        "desc":  "Learn what\u0027s behind mental decline with age, and how to improve memory, focus and concentration with NeuroQ\u0027s Darrin Peterson and Dale Bredesen MD.",
+        "end":  "2026-12-18T08:09:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:09:00.0000000",
+        "title":  "Paid Programming",
+        "desc":  "Paid programming.",
+        "end":  "2026-12-18T08:10:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:10:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2026-12-18T08:40:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:40:00.0000000",
+        "title":  "CBS News Roundup",
+        "desc":  "The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.",
+        "end":  "2026-12-18T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T09:00:00.0000000",
+        "title":  "CBS News Mornings",
+        "desc":  "CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.",
+        "end":  "2026-12-18T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T09:30:00.0000000",
+        "title":  "CBS News New York This Morning 4:30am",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-18T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T10:00:00.0000000",
+        "title":  "CBS News New York This Morning 5am",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "CBS News New York This Morning 6am",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-18T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T12:00:00.0000000",
+        "title":  "CBS Mornings",
+        "desc":  "Actor Samuel L. Jackson.",
+        "end":  "2026-12-18T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T14:00:00.0000000",
+        "title":  "The Drew Barrymore Show",
+        "desc":  "Sunny Anderson and Valerie Bertinelli hit the latest headlines with Drew at the news desk; Sunny cooks with Heathcote Bakery.",
+        "end":  "2026-12-18T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T14:30:00.0000000",
+        "title":  "The Drew Barrymore Show",
+        "desc":  "Actress Lily-Rose Depp (\"Werwulf\").",
+        "end":  "2026-12-18T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:00:00.0000000",
+        "title":  "Let\u0027s Make a Deal",
+        "desc":  "Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.",
+        "end":  "2026-12-18T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T16:00:00.0000000",
+        "title":  "The Price Is Right",
+        "desc":  "Television\u0027s longest-running game show, featuring host Drew Carey, where audience members try to win cash and prizes.",
+        "end":  "2026-12-18T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:00:00.0000000",
+        "title":  "CBS News New York 12pm",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-18T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:30:00.0000000",
+        "title":  "The Young and the Restless",
+        "desc":  "Victor holds his cards close to the vest with Phyllis; Devon calls Billy\u0027s bluff; Diane takes matters into her own hands to protect her family.",
+        "end":  "2026-12-18T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T18:30:00.0000000",
+        "title":  "The Bold and the Beautiful",
+        "desc":  "Finn fears Sheila may have overheard too much; Carter worries about Steffy\u0027s wellbeing; Katie encounters a mysterious man.",
+        "end":  "2026-12-18T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T19:00:00.0000000",
+        "title":  "Beyond the Gates",
+        "desc":  "Ted and Andre do some reshuffling; Kat and Shanice clear the air; Nicole struggles with complicated feelings.",
+        "end":  "2026-12-18T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T20:00:00.0000000",
+        "title":  "Judge Judy",
+        "desc":  "A dog trainer sues a breeder for the return of pit bull Adonis, mental anguish and training fees; Adonis\u0027 new owner sues a breeder for the cost of the animal and its living expenses; a woman says she left a rental unit because it was bedbug-infested.",
+        "end":  "2026-12-18T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T20:30:00.0000000",
+        "title":  "Adam\u0027s Law",
+        "desc":  "A master tenant says one of the tenants stopped paying after moving her wife in.",
+        "end":  "2026-12-18T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T21:00:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "A woman claims her parked SUV was damaged when a driver backed into it; the driver claims her vehicle was barely scratched.",
+        "end":  "2026-12-18T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T21:30:00.0000000",
+        "title":  "Hot Bench",
+        "desc":  "What was supposed to be a dream truck becomes a nightmare ride! The owner says a restoration expert missed deadlines and damaged the vehicle, while the mechanic argues that the customer kept moving the goalposts. This classic car clash is running on fumes and fueled by finger-pointing!",
+        "end":  "2026-12-18T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T22:00:00.0000000",
+        "title":  "CBS News New York 5pm",
+        "desc":  "Evening news coverage.",
+        "end":  "2026-12-18T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:00:00.0000000",
+        "title":  "CBS News New York 6pm",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-18T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T23:30:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2026-12-19T00:00:00.0000000"
     },
     {
         "start":  "2026-12-19T00:00:00.0000000",

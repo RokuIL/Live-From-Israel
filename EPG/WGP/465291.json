@@ -1,380 +1,212 @@
 [
     {
-        "start":  "2026-12-17T00:00:00.0000000",
+        "start":  "2026-12-18T00:00:00.0000000",
+        "title":  "The Clay Travis Show",
+        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
+        "end":  "2026-12-18T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T00:30:00.0000000",
         "title":  "The Joel Klatt Show: A College Football Podcast",
         "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T00:30:00.0000000"
+        "end":  "2026-12-18T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T00:30:00.0000000",
+        "start":  "2026-12-18T01:00:00.0000000",
+        "title":  "UEFA Nations League Soccer",
+        "desc":  "League A, Group 3.",
+        "end":  "2026-12-18T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T03:00:00.0000000",
+        "title":  "UEFA Nations League Soccer",
+        "desc":  "League A, Group 1.",
+        "end":  "2026-12-18T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T05:00:00.0000000",
         "title":  "The Gronk \u0026 Jules Show",
         "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-17T01:00:00.0000000"
+        "end":  "2026-12-18T05:30:00.0000000"
     },
     {
-        "start":  "2026-12-17T01:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "No. 7 Indiana visits Nebraska in a Week 6 Big Ten game. Indiana beat Rutgers, 47-15, in Week 5 for its fifth straight win, while Nebraska beat Maryland, 48-23. Josh Hoover leads Indiana, while Nebraska is paced by quarterback Anthony Colandrea.",
-        "end":  "2026-12-17T02:00:00.0000000"
+        "start":  "2026-12-18T05:30:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
+        "end":  "2026-12-18T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T02:00:00.0000000",
+        "start":  "2026-12-18T07:00:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
+        "end":  "2026-12-18T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T08:00:00.0000000",
+        "title":  "NHRA Drag Racing",
+        "desc":  "In-N-Out Burger Pomona Dragstrip.",
+        "end":  "2026-12-18T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T11:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
+        "end":  "2026-12-18T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T12:00:00.0000000",
+        "title":  "TMZ Sports",
+        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
+        "end":  "2026-12-18T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T12:30:00.0000000",
+        "title":  "The Gronk \u0026 Jules Show",
+        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
+        "end":  "2026-12-18T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T13:00:00.0000000",
+        "title":  "Live: Wake Up Barstool",
+        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
+        "end":  "2026-12-18T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T15:00:00.0000000",
+        "title":  "Wake Up Barstool",
+        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
+        "end":  "2026-12-18T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T17:00:00.0000000",
+        "title":  "Live: The Herd With Colin Cowherd",
+        "desc":  "A thought-provoking, opinionated and topic-driven journey through the sports stories of the day with host Colin Cowherd.",
+        "end":  "2026-12-18T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T20:00:00.0000000",
+        "title":  "Live: First Things First",
+        "desc":  "Nick Wright, Chris Broussard and Kevin Wildes explore and offer their opinions on the biggest stories in sports.",
+        "end":  "2026-12-18T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T22:00:00.0000000",
+        "title":  "Live: First Things First: OT",
+        "desc":  "Nick Wright, Chris Broussard, Kevin Wildes and OT anchor Danny Parkins offer their opinions on the day\u0027s sports stories.",
+        "end":  "2026-12-18T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-18T22:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
+        "end":  "2026-12-19T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T00:30:00.0000000",
+        "title":  "The Gronk \u0026 Jules Show",
+        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
+        "end":  "2026-12-19T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T01:00:00.0000000",
+        "title":  "Pokerstars Big Game on Tour",
+        "desc":  "The Loose Cannon has tripled his stack, facing top pros and comedian Tony Hinchcliffe in 100 hands of high stakes Hold\u0027em.",
+        "end":  "2026-12-19T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T02:00:00.0000000",
+        "title":  "Pokerstars Big Game on Tour",
+        "desc":  "Tony Hinchcliffe gets starstruck by Antonio Esfandiari, as The Magician finds himself in a head-to-head battle against Doug Polk for table dominance; the pressure is on Loose Cannon Scott to lock down his profit, and on Etay to get out of the hole.",
+        "end":  "2026-12-19T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T03:00:00.0000000",
+        "title":  "Pokerstars Big Game on Tour",
+        "desc":  "It\u0027s the final session of this high-stakes cash game in Las Vegas. Will Loose Cannon Scott Gaughan be returning to Canada with a six-figure profit? Can Doug Polk and Esther Taylor get out of the red? Is comedian Tony Hinchcliffe going to make quads again?",
+        "end":  "2026-12-19T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T04:00:00.0000000",
+        "title":  "TMZ Sports",
+        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
+        "end":  "2026-12-19T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T04:30:00.0000000",
+        "title":  "TMZ Sports Weekend",
+        "desc":  "Our news team constantly breaks exclusive stories featuring the biggest stars in sports.",
+        "end":  "2026-12-19T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T05:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
+        "end":  "2026-12-19T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:00:00.0000000",
+        "title":  "2026 MLS Cup",
+        "desc":  "The New England Revolution play against Vancouver Whitecaps FC at BC Place in the MLS Cup final. New England enters from the Eastern Conference after beating Charlotte 2-0, while Western Conference champion Vancouver arrives off a 2-0 win.",
+        "end":  "2026-12-19T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:00:00.0000000",
         "title":  "Greatest Games: College Football",
         "desc":  "Classic replays of NCAA college football games.",
-        "end":  "2026-12-17T05:00:00.0000000"
+        "end":  "2026-12-19T12:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T05:00:00.0000000",
+        "start":  "2026-12-19T12:00:00.0000000",
         "title":  "Greatest Games: College Football",
         "desc":  "From Galaxy Stadium in Lubbock, Texas.",
-        "end":  "2026-12-17T06:00:00.0000000"
+        "end":  "2026-12-19T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-17T06:00:00.0000000",
-        "title":  "The Team: Michigan Football",
-        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
-        "end":  "2026-12-17T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:00:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T07:30:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:00:00.0000000",
-        "title":  "NFL Films Presents",
-        "desc":  "A unique perspective on the heroes and personalities of the NFL.",
-        "end":  "2026-12-17T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T08:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "The Loose Cannon has tripled his stack, facing top pros and comedian Tony Hinchcliffe in 100 hands of high stakes Hold\u0027em.",
-        "end":  "2026-12-17T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T09:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Tony Hinchcliffe gets starstruck by Antonio Esfandiari, as The Magician finds himself in a head-to-head battle against Doug Polk for table dominance; the pressure is on Loose Cannon Scott to lock down his profit, and on Etay to get out of the hole.",
-        "end":  "2026-12-17T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T10:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "It\u0027s the final session of this high-stakes cash game in Las Vegas. Will Loose Cannon Scott Gaughan be returning to Canada with a six-figure profit? Can Doug Polk and Esther Taylor get out of the red? Is comedian Tony Hinchcliffe going to make quads again?",
-        "end":  "2026-12-17T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T11:30:00.0000000",
-        "title":  "TMZ Sports",
-        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
-        "end":  "2026-12-17T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T12:00:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-17T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T12:30:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-17T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T13:00:00.0000000",
-        "title":  "Live: Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-17T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T15:00:00.0000000",
-        "title":  "Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-17T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T17:00:00.0000000",
-        "title":  "Live: The Herd With Colin Cowherd",
-        "desc":  "A thought-provoking, opinionated and topic-driven journey through the sports stories of the day with host Colin Cowherd.",
-        "end":  "2026-12-17T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T20:00:00.0000000",
-        "title":  "Live: First Things First",
-        "desc":  "Nick Wright, Chris Broussard and Kevin Wildes explore and offer their opinions on the biggest stories in sports.",
-        "end":  "2026-12-17T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T22:00:00.0000000",
-        "title":  "Live: First Things First: OT",
-        "desc":  "Nick Wright, Chris Broussard, Kevin Wildes and OT anchor Danny Parkins offer their opinions on the day\u0027s sports stories.",
-        "end":  "2026-12-17T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:00:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-17T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-17T23:30:00.0000000",
-        "title":  "NFL Films Presents",
-        "desc":  "A unique perspective on the heroes and personalities of the NFL.",
-        "end":  "2026-12-18T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:00:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-18T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:30:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-18T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T01:00:00.0000000",
-        "title":  "UEFA Nations League Soccer",
-        "desc":  "League A, Group 3.",
-        "end":  "2026-12-18T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T03:00:00.0000000",
-        "title":  "UEFA Nations League Soccer",
-        "desc":  "League A, Group 1.",
-        "end":  "2026-12-18T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:00:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-18T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:30:00.0000000",
+        "start":  "2026-12-19T13:00:00.0000000",
         "title":  "The Team: Michigan Football",
         "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
-        "end":  "2026-12-18T07:00:00.0000000"
+        "end":  "2026-12-19T14:30:00.0000000"
     },
     {
-        "start":  "2026-12-18T07:00:00.0000000",
+        "start":  "2026-12-19T14:30:00.0000000",
         "title":  "The Team: Michigan Football",
         "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
-        "end":  "2026-12-18T08:00:00.0000000"
+        "end":  "2026-12-19T15:30:00.0000000"
     },
     {
-        "start":  "2026-12-18T08:00:00.0000000",
-        "title":  "NHRA Drag Racing",
-        "desc":  "In-N-Out Burger Pomona Dragstrip.",
-        "end":  "2026-12-18T11:00:00.0000000"
+        "start":  "2026-12-19T15:30:00.0000000",
+        "title":  "Fort Lauderdale International Boat Show",
+        "desc":  "The Fort Lauderdale International Boat Show is the greatest boat show on the seven seas; it is recognized as the largest in-water boat show in the world; the five-day show features products ranging from sunglasses to superyachts and everything in between.",
+        "end":  "2026-12-19T16:30:00.0000000"
     },
     {
-        "start":  "2026-12-18T11:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
-        "end":  "2026-12-18T12:00:00.0000000"
+        "start":  "2026-12-19T16:30:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-19T18:00:00.0000000"
     },
     {
-        "start":  "2026-12-18T12:00:00.0000000",
-        "title":  "TMZ Sports",
-        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
-        "end":  "2026-12-18T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T12:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-18T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T13:00:00.0000000",
-        "title":  "Live: Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-18T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T15:00:00.0000000",
-        "title":  "Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-18T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T17:00:00.0000000",
-        "title":  "Live: The Herd With Colin Cowherd",
-        "desc":  "A thought-provoking, opinionated and topic-driven journey through the sports stories of the day with host Colin Cowherd.",
-        "end":  "2026-12-18T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T20:00:00.0000000",
-        "title":  "Live: First Things First",
-        "desc":  "Nick Wright, Chris Broussard and Kevin Wildes explore and offer their opinions on the biggest stories in sports.",
-        "end":  "2026-12-18T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T22:00:00.0000000",
-        "title":  "Live: First Things First: OT",
-        "desc":  "Nick Wright, Chris Broussard, Kevin Wildes and OT anchor Danny Parkins offer their opinions on the day\u0027s sports stories.",
-        "end":  "2026-12-18T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T22:30:00.0000000",
+        "start":  "2026-12-19T18:00:00.0000000",
         "title":  "Live: College Basketball",
-        "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
-        "end":  "2026-12-19T00:00:00.0000000"
+        "desc":  "The South Carolina Gamecocks (9-2) face the Maryland Terrapins (6-6) at CFG Bank Arena in an NCAA basketball game. South Carolina lost 66-57 to Clemson and broke its four-game win streak, while Maryland defeated Morgan State 95-51 at home.",
+        "end":  "2026-12-19T20:00:00.0000000"
     },
     {
-        "start":  "2026-12-18T00:00:00.0000000",
-        "title":  "The Clay Travis Show",
-        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
-        "end":  "2026-12-18T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T00:30:00.0000000",
-        "title":  "The Joel Klatt Show: A College Football Podcast",
-        "desc":  "Picks for the final title weekend, including #14 UCLA vs. #11 Indiana in a Big Ten Play-In.",
-        "end":  "2026-12-18T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T01:00:00.0000000",
-        "title":  "UEFA Nations League Soccer",
-        "desc":  "League A, Group 3.",
-        "end":  "2026-12-18T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T03:00:00.0000000",
-        "title":  "UEFA Nations League Soccer",
-        "desc":  "League A, Group 1.",
-        "end":  "2026-12-18T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:00:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-18T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T05:30:00.0000000",
-        "title":  "The Team: Michigan Football",
-        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
-        "end":  "2026-12-18T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T07:00:00.0000000",
-        "title":  "The Team: Michigan Football",
-        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
-        "end":  "2026-12-18T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T08:00:00.0000000",
-        "title":  "NHRA Drag Racing",
-        "desc":  "In-N-Out Burger Pomona Dragstrip.",
-        "end":  "2026-12-18T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T11:00:00.0000000",
-        "title":  "NHRA Sportsman Series",
-        "desc":  "Join NHRA as we celebrate the champions of the 2026 Lucas Oil Drag Racing Series and look back at the defining moments that led to championship glory.",
-        "end":  "2026-12-18T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T12:00:00.0000000",
-        "title":  "TMZ Sports",
-        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
-        "end":  "2026-12-18T12:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T12:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-18T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T13:00:00.0000000",
-        "title":  "Live: Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-18T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T15:00:00.0000000",
-        "title":  "Wake Up Barstool",
-        "desc":  "Dave Portnoy, Big Cat, PFT and the Barstool crew bring viral headlines, big-name guests and a TV show built by the common sports fan, for the common sports fan.",
-        "end":  "2026-12-18T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T17:00:00.0000000",
-        "title":  "Live: The Herd With Colin Cowherd",
-        "desc":  "A thought-provoking, opinionated and topic-driven journey through the sports stories of the day with host Colin Cowherd.",
-        "end":  "2026-12-18T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T20:00:00.0000000",
-        "title":  "Live: First Things First",
-        "desc":  "Nick Wright, Chris Broussard and Kevin Wildes explore and offer their opinions on the biggest stories in sports.",
-        "end":  "2026-12-18T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T22:00:00.0000000",
-        "title":  "Live: First Things First: OT",
-        "desc":  "Nick Wright, Chris Broussard, Kevin Wildes and OT anchor Danny Parkins offer their opinions on the day\u0027s sports stories.",
-        "end":  "2026-12-18T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-18T22:30:00.0000000",
+        "start":  "2026-12-19T20:00:00.0000000",
         "title":  "Live: College Basketball",
-        "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
-        "end":  "2026-12-19T00:00:00.0000000"
+        "desc":  "From Gainbridge Fieldhouse in Indianapolis.",
+        "end":  "2026-12-19T22:00:00.0000000"
     },
     {
-        "start":  "2026-12-19T00:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Former teammates, best friends and NFL legends Rob Gronkowski and Julian Edelman react to each week of the football season as only they can.",
-        "end":  "2026-12-19T01:00:00.0000000"
+        "start":  "2026-12-19T22:00:00.0000000",
+        "title":  "Live: FS1 College Hoops Extra",
+        "desc":  "Highlights and analysis of the day\u0027s College Basketball action.",
+        "end":  "2026-12-19T22:30:00.0000000"
     },
     {
-        "start":  "2026-12-19T01:00:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "The Loose Cannon has tripled his stack, facing top pros and comedian Tony Hinchcliffe in 100 hands of high stakes Hold\u0027em.",
-        "end":  "2026-12-19T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T02:00:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Tony Hinchcliffe gets starstruck by Antonio Esfandiari, as The Magician finds himself in a head-to-head battle against Doug Polk for table dominance; the pressure is on Loose Cannon Scott to lock down his profit, and on Etay to get out of the hole.",
-        "end":  "2026-12-19T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T03:00:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "It\u0027s the final session of this high-stakes cash game in Las Vegas. Will Loose Cannon Scott Gaughan be returning to Canada with a six-figure profit? Can Doug Polk and Esther Taylor get out of the red? Is comedian Tony Hinchcliffe going to make quads again?",
-        "end":  "2026-12-19T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T04:00:00.0000000",
-        "title":  "TMZ Sports",
-        "desc":  "Gossip and exclusive stories about athletes\u0027 personal lives.",
-        "end":  "2026-12-19T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T04:30:00.0000000",
-        "title":  "TMZ Sports Weekend",
-        "desc":  "Our news team constantly breaks exclusive stories featuring the biggest stars in sports.",
-        "end":  "2026-12-19T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T05:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
+        "start":  "2026-12-19T22:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Gainbridge Fieldhouse in Indianapolis.",
         "end":  "2026-12-20T00:00:00.0000000"
     },
     {
@@ -417,6 +249,120 @@
         "start":  "2026-12-19T05:00:00.0000000",
         "title":  "College Basketball",
         "desc":  "The Missouri Tigers play against the No. 13 Indiana Hoosiers at Simon Skjodt Assembly Hall in Bloomington. Missouri enters at 7-4 after an 83-75 overtime loss to Nebraska, while unbeaten 12-0 Indiana arrives off an 82-80 victory over UCF recently.",
+        "end":  "2026-12-19T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T07:00:00.0000000",
+        "title":  "2026 MLS Cup",
+        "desc":  "The New England Revolution play against Vancouver Whitecaps FC at BC Place in the MLS Cup final. New England enters from the Eastern Conference after beating Charlotte 2-0, while Western Conference champion Vancouver arrives off a 2-0 win.",
+        "end":  "2026-12-19T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T09:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "Classic replays of NCAA college football games.",
+        "end":  "2026-12-19T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T12:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "From Galaxy Stadium in Lubbock, Texas.",
+        "end":  "2026-12-19T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T13:00:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
+        "end":  "2026-12-19T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T14:30:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
+        "end":  "2026-12-19T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T15:30:00.0000000",
+        "title":  "Fort Lauderdale International Boat Show",
+        "desc":  "The Fort Lauderdale International Boat Show is the greatest boat show on the seven seas; it is recognized as the largest in-water boat show in the world; the five-day show features products ranging from sunglasses to superyachts and everything in between.",
+        "end":  "2026-12-19T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T16:30:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-19T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T18:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The South Carolina Gamecocks (9-2) face the Maryland Terrapins (6-6) at CFG Bank Arena in an NCAA basketball game. South Carolina lost 66-57 to Clemson and broke its four-game win streak, while Maryland defeated Morgan State 95-51 at home.",
+        "end":  "2026-12-19T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T20:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Gainbridge Fieldhouse in Indianapolis.",
+        "end":  "2026-12-19T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T22:00:00.0000000",
+        "title":  "Live: FS1 College Hoops Extra",
+        "desc":  "Highlights and analysis of the day\u0027s College Basketball action.",
+        "end":  "2026-12-19T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-19T22:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Gainbridge Fieldhouse in Indianapolis.",
         "end":  "2026-12-20T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T00:30:00.0000000",
+        "title":  "Stihl Timbersports",
+        "desc":  "From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.",
+        "end":  "2026-12-20T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T01:00:00.0000000",
+        "title":  "Summer of \u002794",
+        "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
+        "end":  "2026-12-20T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T03:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Alaska Airlines Arena in Seattle.",
+        "end":  "2026-12-20T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T05:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "From TD Garden in Boston.",
+        "end":  "2026-12-21T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T00:30:00.0000000",
+        "title":  "Stihl Timbersports",
+        "desc":  "From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.",
+        "end":  "2026-12-20T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T01:00:00.0000000",
+        "title":  "Summer of \u002794",
+        "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
+        "end":  "2026-12-20T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T03:00:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "From Alaska Airlines Arena in Seattle.",
+        "end":  "2026-12-20T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-20T05:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "From TD Garden in Boston.",
+        "end":  "2026-12-21T00:00:00.0000000"
     }
 ]
