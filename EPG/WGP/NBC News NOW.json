@@ -1,155 +1,5 @@
 [
     {
-        "start":  "2026-12-19T00:00:00.0000000",
-        "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
-        "end":  "2026-12-19T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T01:00:00.0000000",
-        "title":  "Holiday Lights",
-        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
-        "end":  "2026-12-19T01:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T01:30:00.0000000",
-        "title":  "Preserving 100 Years of NBC",
-        "desc":  "Explore how preservationists are protecting NBC\u0027s archived history as the network celebrates its 100th anniversary; go inside the audio and video vaults where you\u0027ll meet the people keeping these broadcasts accessible for future generations.(n)",
-        "end":  "2026-12-19T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T02:00:00.0000000",
-        "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
-        "end":  "2026-12-19T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T03:00:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
-        "end":  "2026-12-19T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T03:30:00.0000000",
-        "title":  "Hallie Jackson NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
-        "end":  "2026-12-19T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T04:30:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
-        "end":  "2026-12-19T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T05:00:00.0000000",
-        "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
-        "end":  "2026-12-19T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T06:00:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
-        "end":  "2026-12-19T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T06:30:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
-        "end":  "2026-12-19T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T07:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "When Ohio mother Heather Bogle goes missing, a detective identifies multiple suspects, until he himself comes under scrutiny for his investigation.(n)",
-        "end":  "2026-12-19T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T08:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "When a young woman is found dead in a field on the outskirts of Green Bay, Wis., a fitness tracker helps detectives solve the mystery.(n)",
-        "end":  "2026-12-19T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T10:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "Former DEA agent Andrew Hogan details his search for Mexican drug lord Joaquín \"El Chapo\" Guzmán with never-before-seen videos and photographs.(n)",
-        "end":  "2026-12-19T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T11:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "Through new interviews with insiders, take a look into Manson\u0027s world; learn how a career-criminal convinced his followers to kill innocent victims and deliver him the fame he craved.(n)",
-        "end":  "2026-12-19T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T12:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "Lester Holt spends two nights locked up and embedded inside the largest maximum security prison in America, the notorious Louisiana State Penitentiary, also known as Angola.(n)",
-        "end":  "2026-12-19T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T13:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "A pilot flees following a plane crash, becomes a fugitive and lives a double life for decades.(n)",
-        "end":  "2026-12-19T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T15:00:00.0000000",
-        "title":  "NBC News Reports: LA\u0027s Most Tasteful Burglar",
-        "desc":  "NBC News uncovers the story behind stolen artwork tied to the same discerning bandit.(n)",
-        "end":  "2026-12-19T15:40:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T15:40:00.0000000",
-        "title":  "NBC News Reports: Rebuilding After the LA Fires",
-        "desc":  "NBC News follows two families as they grapple with financial hardship, emotional trauma, stifling bureaucracy and an insurance industry in crisis in the year after the most destructive fires in Los Angeles history.(n)",
-        "end":  "2026-12-19T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T16:00:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
-        "end":  "2026-12-19T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T16:30:00.0000000",
-        "title":  "Saturday Today",
-        "desc":  "News headlines, interviews and stories intended to inform, entertain, inspire and set the agenda each morning for Americans and help viewers with their finances, health and well-being.(n)",
-        "end":  "2026-12-19T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T18:00:00.0000000",
-        "title":  "Holiday Lights",
-        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
-        "end":  "2026-12-19T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T18:30:00.0000000",
-        "title":  "Preserving 100 Years of NBC",
-        "desc":  "Explore how preservationists are protecting NBC\u0027s archived history as the network celebrates its 100th anniversary; go inside the audio and video vaults where you\u0027ll meet the people keeping these broadcasts accessible for future generations.(n)",
-        "end":  "2026-12-19T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T19:00:00.0000000",
-        "title":  "Dateline NBC: The Favorite Son",
-        "desc":  "A couple is murdered shortly after their wedding and police suspect a family feud is the cause; Josh Mankiewicz looks back at what started the dispute that left him floored.(n)",
-        "end":  "2026-12-19T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T21:00:00.0000000",
-        "title":  "Dateline NBC",
-        "desc":  "As a murder victim\u0027s sisters dedicate themselves to finding the killer, an unexpected source turns the case upside down.(n)",
-        "end":  "2026-12-19T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-19T23:00:00.0000000",
-        "title":  "Dateline NBC: Prairie Confidential",
-        "desc":  "A murder case considered closed by North Dakota detectives is suddenly reopened when a confidential informant comes forward with a tip about an unlikely suspect.(n)",
-        "end":  "2026-12-20T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-20T00:00:00.0000000",
         "title":  "Dateline NBC: Secrets of Lake Seminole",
         "desc":  "A man disappears after a duck hunting trip in Florida on his sixth wedding anniversary and is later found to have been murdered.(n)",
@@ -272,139 +122,139 @@
     {
         "start":  "2026-12-21T00:00:00.0000000",
         "title":  "Dateline NBC: The Mansion on Ocean Boulevard",
-        "desc":  "When two tragic deaths occur within one week of each other in a wealthy city in California, families begin to wonder what happened inside a beachfront mansion.",
+        "desc":  "When two tragic deaths occur within one week of each other in a wealthy city in California, families begin to wonder what happened inside a beachfront mansion.(n)",
         "end":  "2026-12-21T01:00:00.0000000"
     },
     {
         "start":  "2026-12-21T01:00:00.0000000",
         "title":  "NBC News Reports: LA\u0027s Most Tasteful Burglar",
-        "desc":  "NBC News uncovers the story behind stolen artwork tied to the same discerning bandit.",
+        "desc":  "NBC News uncovers the story behind stolen artwork tied to the same discerning bandit.(n)",
         "end":  "2026-12-21T01:40:00.0000000"
     },
     {
         "start":  "2026-12-21T01:40:00.0000000",
         "title":  "NBC News Reports: Rebuilding After the LA Fires",
-        "desc":  "NBC News follows two families as they grapple with financial hardship, emotional trauma, stifling bureaucracy and an insurance industry in crisis in the year after the most destructive fires in Los Angeles history.",
+        "desc":  "NBC News follows two families as they grapple with financial hardship, emotional trauma, stifling bureaucracy and an insurance industry in crisis in the year after the most destructive fires in Los Angeles history.(n)",
         "end":  "2026-12-21T02:00:00.0000000"
     },
     {
         "start":  "2026-12-21T02:00:00.0000000",
         "title":  "Meet the Press",
-        "desc":  "Interviews with public figures and those making news, setting the political agenda and spotlighting the impact Washington decision-making has on Americans.",
+        "desc":  "Sen. Tim Scott (R-S.C.); Sen. Tina Smith (D-Minn.); Rep. Thomas Massie (R-Ky.); roundtable discussion with Adrienne Elrod, Jonathan Martin and Marc Short.(n)",
         "end":  "2026-12-21T03:00:00.0000000"
     },
     {
         "start":  "2026-12-21T03:00:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
         "end":  "2026-12-21T03:30:00.0000000"
     },
     {
         "start":  "2026-12-21T03:30:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
         "end":  "2026-12-21T04:00:00.0000000"
     },
     {
         "start":  "2026-12-21T04:00:00.0000000",
         "title":  "Dateline NBC",
-        "desc":  "The sister of a man who died after robbing a bank when a bomb that was placed around his neck detonated talks about the case.",
+        "desc":  "The sister of a man who died after robbing a bank when a bomb that was placed around his neck detonated talks about the case.(n)",
         "end":  "2026-12-21T06:00:00.0000000"
     },
     {
         "start":  "2026-12-21T06:00:00.0000000",
         "title":  "Dateline NBC",
-        "desc":  "Secrets emerge, and a family is torn apart when a cop\u0027s wife is shot to death in her bed.",
+        "desc":  "Secrets emerge, and a family is torn apart when a cop\u0027s wife is shot to death in her bed.(n)",
         "end":  "2026-12-21T08:00:00.0000000"
     },
     {
         "start":  "2026-12-21T08:00:00.0000000",
         "title":  "Dateline NBC: Down the Back Staircase",
-        "desc":  "Michael Peterson, who was granted a new trial after the 2003 conviction in the murder of his wife was overturned, discusses the case and his decision to enter an Alford plea.",
+        "desc":  "Michael Peterson, who was granted a new trial after the 2003 conviction in the murder of his wife was overturned, discusses the case and his decision to enter an Alford plea.(n)",
         "end":  "2026-12-21T10:00:00.0000000"
     },
     {
         "start":  "2026-12-21T10:00:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
         "end":  "2026-12-21T10:30:00.0000000"
     },
     {
         "start":  "2026-12-21T10:30:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
         "end":  "2026-12-21T11:00:00.0000000"
     },
     {
         "start":  "2026-12-21T11:00:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
         "end":  "2026-12-21T11:30:00.0000000"
     },
     {
         "start":  "2026-12-21T11:30:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
         "end":  "2026-12-21T12:00:00.0000000"
     },
     {
         "start":  "2026-12-21T12:00:00.0000000",
         "title":  "Morning News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
         "end":  "2026-12-21T13:00:00.0000000"
     },
     {
         "start":  "2026-12-21T13:00:00.0000000",
         "title":  "Morning News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
         "end":  "2026-12-21T14:00:00.0000000"
     },
     {
         "start":  "2026-12-21T14:00:00.0000000",
         "title":  "Morning News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
         "end":  "2026-12-21T15:00:00.0000000"
     },
     {
         "start":  "2026-12-21T15:00:00.0000000",
         "title":  "Current With Christine Romans",
-        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.",
+        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.(n)",
         "end":  "2026-12-21T17:00:00.0000000"
     },
     {
         "start":  "2026-12-21T17:00:00.0000000",
         "title":  "NBC News Daily With Vicky Nguyen",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
         "end":  "2026-12-21T18:00:00.0000000"
     },
     {
         "start":  "2026-12-21T18:00:00.0000000",
         "title":  "NBC News Daily With Vicky Nguyen",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
         "end":  "2026-12-21T19:00:00.0000000"
     },
     {
         "start":  "2026-12-21T19:00:00.0000000",
         "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
         "end":  "2026-12-21T20:00:00.0000000"
     },
     {
         "start":  "2026-12-21T20:00:00.0000000",
         "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
         "end":  "2026-12-21T21:00:00.0000000"
     },
     {
         "start":  "2026-12-21T21:00:00.0000000",
         "title":  "Meet the Press NOW",
-        "desc":  "Looking at the key stories of the day with political newsmakers.",
+        "desc":  "Looking at the key stories of the day with political newsmakers.(n)",
         "end":  "2026-12-21T22:00:00.0000000"
     },
     {
         "start":  "2026-12-21T22:00:00.0000000",
         "title":  "Hallie Jackson NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
         "end":  "2026-12-22T00:00:00.0000000"
     },
     {
@@ -716,187 +566,403 @@
     {
         "start":  "2026-12-24T00:00:00.0000000",
         "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
+        "desc":  "Reporting of breaking news and developing stories in real time.",
         "end":  "2026-12-24T01:00:00.0000000"
     },
     {
         "start":  "2026-12-24T01:00:00.0000000",
         "title":  "Hallie Jackson NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
         "end":  "2026-12-24T02:00:00.0000000"
     },
     {
         "start":  "2026-12-24T02:00:00.0000000",
         "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
+        "desc":  "Reporting of breaking news and developing stories in real time.",
         "end":  "2026-12-24T03:00:00.0000000"
     },
     {
         "start":  "2026-12-24T03:00:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
         "end":  "2026-12-24T03:30:00.0000000"
     },
     {
         "start":  "2026-12-24T03:30:00.0000000",
         "title":  "Hallie Jackson NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
         "end":  "2026-12-24T04:30:00.0000000"
     },
     {
         "start":  "2026-12-24T04:30:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
         "end":  "2026-12-24T05:00:00.0000000"
     },
     {
         "start":  "2026-12-24T05:00:00.0000000",
         "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.(n)",
+        "desc":  "Reporting of breaking news and developing stories in real time.",
         "end":  "2026-12-24T06:00:00.0000000"
     },
     {
         "start":  "2026-12-24T06:00:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
         "end":  "2026-12-24T06:30:00.0000000"
     },
     {
         "start":  "2026-12-24T06:30:00.0000000",
         "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
         "end":  "2026-12-24T07:00:00.0000000"
     },
     {
         "start":  "2026-12-24T07:00:00.0000000",
         "title":  "Dateline NBC",
-        "desc":  "A woman continues searching for answers after the investigation into her daughter\u0027s murder goes cold.(n)",
+        "desc":  "A woman continues searching for answers after the investigation into her daughter\u0027s murder goes cold.",
         "end":  "2026-12-24T08:00:00.0000000"
     },
     {
         "start":  "2026-12-24T08:00:00.0000000",
         "title":  "Dateline NBC",
-        "desc":  "When an Iowa woman is attacked while home alone with her three children, the confrontation turns deadly.(n)",
+        "desc":  "When an Iowa woman is attacked while home alone with her three children, the confrontation turns deadly.",
         "end":  "2026-12-24T10:00:00.0000000"
     },
     {
         "start":  "2026-12-24T10:00:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
         "end":  "2026-12-24T10:30:00.0000000"
     },
     {
         "start":  "2026-12-24T10:30:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
         "end":  "2026-12-24T11:00:00.0000000"
     },
     {
         "start":  "2026-12-24T11:00:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
         "end":  "2026-12-24T11:30:00.0000000"
     },
     {
         "start":  "2026-12-24T11:30:00.0000000",
         "title":  "Early Today",
-        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
         "end":  "2026-12-24T12:00:00.0000000"
     },
     {
         "start":  "2026-12-24T12:00:00.0000000",
         "title":  "NBC News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
         "end":  "2026-12-24T13:00:00.0000000"
     },
     {
         "start":  "2026-12-24T13:00:00.0000000",
         "title":  "NBC News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
         "end":  "2026-12-24T14:00:00.0000000"
     },
     {
         "start":  "2026-12-24T14:00:00.0000000",
         "title":  "NBC News NOW",
-        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.(n)",
+        "desc":  "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
         "end":  "2026-12-24T15:00:00.0000000"
     },
     {
         "start":  "2026-12-24T15:00:00.0000000",
         "title":  "Current With Christine Romans",
-        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.(n)",
+        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.",
         "end":  "2026-12-24T16:00:00.0000000"
     },
     {
         "start":  "2026-12-24T16:00:00.0000000",
         "title":  "Current With Christine Romans",
-        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.(n)",
+        "desc":  "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.",
         "end":  "2026-12-24T17:00:00.0000000"
     },
     {
         "start":  "2026-12-24T17:00:00.0000000",
         "title":  "NBC News Daily With Vicky Nguyen",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
         "end":  "2026-12-24T18:00:00.0000000"
     },
     {
         "start":  "2026-12-24T18:00:00.0000000",
         "title":  "NBC News Daily With Vicky Nguyen",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
         "end":  "2026-12-24T19:00:00.0000000"
     },
     {
         "start":  "2026-12-24T19:00:00.0000000",
         "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
         "end":  "2026-12-24T20:00:00.0000000"
     },
     {
         "start":  "2026-12-24T20:00:00.0000000",
         "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
         "end":  "2026-12-24T21:00:00.0000000"
     },
     {
         "start":  "2026-12-24T21:00:00.0000000",
         "title":  "Holiday Lights",
-        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.",
         "end":  "2026-12-24T21:30:00.0000000"
     },
     {
         "start":  "2026-12-24T21:30:00.0000000",
         "title":  "NBC Nightly News: Great Americans",
-        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.(n)",
+        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.",
         "end":  "2026-12-24T21:45:00.0000000"
     },
     {
         "start":  "2026-12-24T21:45:00.0000000",
         "title":  "NBC Nightly News: Great Americans: Service and Sacrifice",
-        "desc":  "Tom Llamas sits down with Americans who answered the call for their country.(n)",
+        "desc":  "Tom Llamas sits down with Americans who answered the call for their country.",
         "end":  "2026-12-24T22:15:00.0000000"
     },
     {
         "start":  "2026-12-24T22:15:00.0000000",
         "title":  "NBC Nightly News: Great Americans",
-        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.(n)",
+        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.",
         "end":  "2026-12-24T22:30:00.0000000"
     },
     {
         "start":  "2026-12-24T22:30:00.0000000",
         "title":  "Preserving 100 Years of NBC",
-        "desc":  "Explore how preservationists are protecting NBC\u0027s archived history as the network celebrates its 100th anniversary; go inside the audio and video vaults where you\u0027ll meet the people keeping these broadcasts accessible for future generations.(n)",
+        "desc":  "Explore how preservationists are protecting NBC\u0027s archived history as the network celebrates its 100th anniversary; go inside the audio and video vaults where you\u0027ll meet the people keeping these broadcasts accessible for future generations.",
         "end":  "2026-12-24T23:00:00.0000000"
     },
     {
         "start":  "2026-12-24T23:00:00.0000000",
         "title":  "SNL 50 Rewind: The Early Years of Saturday Night Live",
-        "desc":  "The creation of Saturday Night Live as told by the original cast, produced by NBC News.(n)",
+        "desc":  "The creation of Saturday Night Live as told by the original cast, produced by NBC News.",
         "end":  "2026-12-24T23:30:00.0000000"
     },
     {
         "start":  "2026-12-24T23:30:00.0000000",
         "title":  "Holiday Lights",
-        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.",
         "end":  "2026-12-25T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "NBC Nightly News: Great Americans",
+        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.(n)",
+        "end":  "2026-12-25T00:15:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:15:00.0000000",
+        "title":  "NBC Nightly News: Great Americans: Service and Sacrifice",
+        "desc":  "Tom Llamas sits down with Americans who answered the call for their country.(n)",
+        "end":  "2026-12-25T00:45:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:45:00.0000000",
+        "title":  "NBC Nightly News: Great Americans",
+        "desc":  "Americans who have positively impacted their communities discuss how our country contributed to their success.(n)",
+        "end":  "2026-12-25T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T01:00:00.0000000",
+        "title":  "NBC4: Beyond the Marble",
+        "desc":  "Tommy McFly takes you to interesting, interactive and important spots celebrating American history.(n)",
+        "end":  "2026-12-25T01:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T01:30:00.0000000",
+        "title":  "Preserving 100 Years of NBC",
+        "desc":  "Explore how preservationists are protecting NBC\u0027s archived history as the network celebrates its 100th anniversary; go inside the audio and video vaults where you\u0027ll meet the people keeping these broadcasts accessible for future generations.(n)",
+        "end":  "2026-12-25T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T02:00:00.0000000",
+        "title":  "Full Disclosure: Reality Behind Spielberg\u0027s Disclosure Day",
+        "desc":  "Go behind the scenes of the summer blockbuster and explore the real UFO files that inspired the film; hosted by Gadi Schwartz, featuring interviews with Steven Spielberg, Emily Blunt, Josh O\u0027Connor, and screenwriter David Koepp.(n)",
+        "end":  "2026-12-25T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T02:30:00.0000000",
+        "title":  "Steven Spielberg: The Fable Man",
+        "desc":  "Steven Spielberg\u0027s life and career - from the moment he fell in love with movies, to his early encounters with hate, and personal drama he\u0027s waited his whole life to reveal.(n)",
+        "end":  "2026-12-25T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:00:00.0000000",
+        "title":  "NBC Nightly News With Tom Llamas",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "end":  "2026-12-25T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:30:00.0000000",
+        "title":  "South Side to the Sistine",
+        "desc":  "A look at Pope Leo XIV\u0027s journey from the South Side of Chicago to the Sistine Chapel.(n)",
+        "end":  "2026-12-25T04:34:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T04:34:00.0000000",
+        "title":  "Christmas Eve Mass",
+        "desc":  "Christmas Eve mass.(n)",
+        "end":  "2026-12-25T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T06:00:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T06:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T06:30:00.0000000",
+        "title":  "NBC Nightly News With Tom Llamas",
+        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.(n)",
+        "end":  "2026-12-25T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T07:00:00.0000000",
+        "title":  "Dateline NBC: The Prussian Blue Mystery",
+        "desc":  "When a San Diego woman who is near death arrives at an emergency room, the FBI and local law enforcement are called in to try to solve a medical mystery and a horrific crime.(n)",
+        "end":  "2026-12-25T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T08:00:00.0000000",
+        "title":  "Dateline NBC: The Laci Peterson Story: A Dateline Investigation",
+        "desc":  "After following the case for more than fifteen years, Dateline delivers a comprehensive report with rarely-seen interrogation video, new insight from prosecutors, and surprising details from the other woman, Amber Frey, who helped uncover the truth.(n)",
+        "end":  "2026-12-25T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T10:00:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T10:30:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T11:00:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T11:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T11:30:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T12:00:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T12:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T12:30:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T13:00:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T13:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T13:30:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T14:00:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T14:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T14:30:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T15:00:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T15:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T15:30:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T16:00:00.0000000",
+        "title":  "Early Today",
+        "desc":  "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.(n)",
+        "end":  "2026-12-25T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T16:30:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T17:00:00.0000000",
+        "title":  "NBC News Daily With Vicky Nguyen",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T18:00:00.0000000",
+        "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T19:00:00.0000000",
+        "title":  "NBC News Daily With Vicky Nguyen",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T20:00:00.0000000",
+        "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T21:00:00.0000000",
+        "title":  "NBC News Daily With Vicky Nguyen",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T22:00:00.0000000",
+        "title":  "NBC News Daily With Kate Snow and Zinhle Essamuah",
+        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.(n)",
+        "end":  "2026-12-25T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T23:00:00.0000000",
+        "title":  "Holiday Lights",
+        "desc":  "Join Savannah Sellers for a festive look at the best lights during the most wonderful time of the year.(n)",
+        "end":  "2026-12-25T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T23:30:00.0000000",
+        "title":  "Full Disclosure: Reality Behind Spielberg\u0027s Disclosure Day",
+        "desc":  "Go behind the scenes of the summer blockbuster and explore the real UFO files that inspired the film; hosted by Gadi Schwartz, featuring interviews with Steven Spielberg, Emily Blunt, Josh O\u0027Connor, and screenwriter David Koepp.(n)",
+        "end":  "2026-12-26T00:00:00.0000000"
     }
 ]
