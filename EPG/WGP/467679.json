@@ -1,311 +1,5 @@
 [
     {
-        "start":  "2026-12-20T00:00:00.0000000",
-        "title":  "The Magnificent Mile",
-        "desc":  "2007 lights festival.",
-        "end":  "2026-12-20T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T01:00:00.0000000",
-        "title":  "9-1-1: Nashville",
-        "desc":  "A blinding agent strikes Nashville during a pollen storm, leaving Blythe and others critically ill; Rogue and the 113 race to find a cure and the source; Sam and Roxie perform an emergency heart transplant; Blythe discovers Sam\u0027s secret.",
-        "end":  "2026-12-20T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T02:00:00.0000000",
-        "title":  "9-1-1: Nashville",
-        "desc":  "Don turns to Rogue for advice as he navigates a personal predicament; Rogue works to get closer to The Pharaoh; tensions rise at Nashville Dispatch between Cammie and Dr. Zellner.",
-        "end":  "2026-12-20T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T03:00:00.0000000",
-        "title":  "9-1-1: Nashville",
-        "desc":  "Rogue and the 113 race to stop a dangerous situation involving some of Nashville\u0027s most vulnerable citizens, as The Pharaoh\u0027s latest scheme takes a sinister turn.",
-        "end":  "2026-12-20T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T04:00:00.0000000",
-        "title":  "Eyewitness News at 11",
-        "desc":  "Breaking news.",
-        "end":  "2026-12-20T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T05:00:00.0000000",
-        "title":  "On the Red Carpet Presents: Avengers: Doomsday",
-        "desc":  "The stars assemble for \"Avengers: Doomsday\"; go inside the blockbuster world premiere, hear from the all-star cast and relive the most unforgettable \"Avengers\" red carpet moments.",
-        "end":  "2026-12-20T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T05:30:00.0000000",
-        "title":  "9-1-1",
-        "desc":  "After the 118 responds to several calls from the same person, Hen steps in to offer them advice; Eddie confronts his parents and takes a big step in his relationship with his son.",
-        "end":  "2026-12-20T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T06:30:00.0000000",
-        "title":  "9-1-1",
-        "desc":  "Following the tragic events at the lab, the 118 must come together to lay their fallen hero to rest; despite her own grief, Athena re-investigates the death of a child to help a grieving mother.",
-        "end":  "2026-12-20T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T07:30:00.0000000",
-        "title":  "Fast: Home Rescue",
-        "desc":  "Tre and Cierra Boston rescue a house in Louisville, Mississippi after it was damaged in a flood; with only five days to pull it off, they transform the property into a sportsman\u0027s lodge themed home.",
-        "end":  "2026-12-20T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T08:30:00.0000000",
-        "title":  "Beautiful Homes \u0026 Great Estates",
-        "desc":  "The secluded Villa Splendido Estate.",
-        "end":  "2026-12-20T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T09:00:00.0000000",
-        "title":  "Localish: Plus Life",
-        "desc":  "",
-        "end":  "2026-12-20T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T09:30:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-20T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T10:00:00.0000000",
-        "title":  "Wheel of Fortune",
-        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-20T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T10:30:00.0000000",
-        "title":  "The Song",
-        "desc":  "A look at the stories behind some of music\u0027s biggest hits and biggest stars.",
-        "end":  "2026-12-20T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T11:00:00.0000000",
-        "title":  "Eyewitness News Sunday Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-20T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T13:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
-        "end":  "2026-12-20T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T14:00:00.0000000",
-        "title":  "Eyewitness News Sunday Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-20T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T15:00:00.0000000",
-        "title":  "This Week With George Stephanopoulos",
-        "desc":  "Anchor George Stephanopoulos and co-anchors Martha Raddatz and Jonathan Karl interview top newsmakers and officials, with reporting from across the country and roundtable debates over the hottest political issues.",
-        "end":  "2026-12-20T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T16:00:00.0000000",
-        "title":  "Eyewitness News Up Close",
-        "desc":  "Getting to the heart of the matter, whether itâ€™s about how things are working in government, or how theyâ€™re not working; it shows how public-policy decisions are made.",
-        "end":  "2026-12-20T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T16:30:00.0000000",
-        "title":  "Tiempo",
-        "desc":  "Hosted by Joe Torres.",
-        "end":  "2026-12-20T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T17:00:00.0000000",
-        "title":  "Hearts of Heroes",
-        "desc":  "When danger strikes hundreds of feet above the ground, first responders perform daring rescues atop towering cranes and alongside high-rise buildings, where one wrong move could prove deadly.",
-        "end":  "2026-12-20T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T17:30:00.0000000",
-        "title":  "Home for Good",
-        "desc":  "Art and the team give two female police officers home renovations to help them decompress and recharge outside of their uniforms.",
-        "end":  "2026-12-20T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T18:00:00.0000000",
-        "title":  "Live: Women\u0027s College Basketball",
-        "desc":  "The No. 7 LSU Tigers face the No. 11 UConn Huskies in the Sprouts Farmers Market ESPNW Invitational at Bridgestone Arena. UConn enters this game with two straight wins and defeated Creighton 85-52, while LSU aims for a perfect 14-0 record.",
-        "end":  "2026-12-20T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T20:00:00.0000000",
-        "title":  "Live: NCAA Women\u0027s Volleyball Tournament Studio",
-        "desc":  "Volleyball analysts discuss the ongoing NCAA Women\u0027s Volleyball Tournament.",
-        "end":  "2026-12-20T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T20:30:00.0000000",
-        "title":  "Live: Women\u0027s College Volleyball",
-        "desc":  "From the Alamodome in San Antonio.",
-        "end":  "2026-12-20T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T23:00:00.0000000",
-        "title":  "Eyewitness News at 6",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-20T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-20T23:30:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-21T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T00:00:00.0000000",
-        "title":  "America\u0027s Funniest Home Videos",
-        "desc":  "Santa mishaps; sledding wipeouts; gift goofs; nine of the season\u0027s best compete for the $100,000 grand prize.",
-        "end":  "2026-12-21T01:02:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T01:02:00.0000000",
-        "title":  "America\u0027s Funniest Home Videos",
-        "desc":  "Baseball mishaps; a mischievous sea lion leaping onto a fisherman\u0027s boat to snatch some fish; delightful feline antics.",
-        "end":  "2026-12-21T01:33:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T01:33:00.0000000",
-        "title":  "Father of the Bride",
-        "desc":  "George Banks (Steve Martin) and his wife, Nina (Diane Keaton), are the proud parents of Annie (Kimberly Williams), but when she returns from studying abroad and announces that she\u0027s engaged, their whole world turns upside down, especially that of overprotective George. From meeting the in-laws to wedding plans with an over-the-top consultant (Martin Short) and his flamboyant assistant (B.D. Wong),",
-        "end":  "2026-12-21T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T04:00:00.0000000",
-        "title":  "Eyewitness News at 11",
-        "desc":  "Breaking news.",
-        "end":  "2026-12-21T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T05:00:00.0000000",
-        "title":  "The Rookie",
-        "desc":  "Documentary filmmakers interview the LAPD on a complicated missing person\u0027s case connected to John.",
-        "end":  "2026-12-21T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T06:00:00.0000000",
-        "title":  "The Rookie",
-        "desc":  "The team has mixed feelings when a familiar face returns hoping to prove himself; an influencer gets his fans to come after Wesley; Tim supports Lucy as she prepares for the sergeant\u0027s exam.",
-        "end":  "2026-12-21T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T07:00:00.0000000",
-        "title":  "Murdoch Mysteries",
-        "desc":  "Murdoch investigates the murder of a slum landlord found in Santa\u0027s toy sack at a department store Christmas parade.",
-        "end":  "2026-12-21T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T08:00:00.0000000",
-        "title":  "This Week With George Stephanopoulos",
-        "desc":  "Anchor George Stephanopoulos and co-anchors Martha Raddatz and Jonathan Karl interview top newsmakers and officials, with reporting from across the country and roundtable debates over the hottest political issues.",
-        "end":  "2026-12-21T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-21T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-21T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-21T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
-        "end":  "2026-12-21T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T14:00:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Live\u0027s \"Christmas in New York\" holiday show; Holly Robinson Peete and Rodney Peete; a gift-wrapping couples challenge; the Blue Man Group performs; Kelli O\u0027Hara performs; Santa Claus visits the show.",
-        "end":  "2026-12-21T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T15:00:00.0000000",
-        "title":  "Eyewitness News Mornings at 10",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-21T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T16:00:00.0000000",
-        "title":  "The View",
-        "desc":  "Created in 1997 by veteran journalist Barbara Walters, \"The View\" is a daytime talk show hosted by women -- including Whoopi Goldberg, Joy Behar, Sunny Hostin, Sara Haines, Alyssa Farah Griffin and Ana Navarro -- and each offers her take on the day\u0027s news during the opening \"Hot Topics\" segment. Later, the ladies welcome various celebrities, who join them in a chat or perform for the audience. The",
-        "end":  "2026-12-21T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T17:00:00.0000000",
-        "title":  "Eyewitness News at Noon",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-21T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T18:00:00.0000000",
-        "title":  "GMA3",
-        "desc":  "News, lifestyle and entertainment.",
-        "end":  "2026-12-21T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T19:00:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Actors Meagan Good, Morris Chestnut and Mckinley Freeman (\"Reasonable Doubt\"); Jessie James Decker, Sydney Rae Bass and Karen Parker share the story behind their family cookbook; author and co-host of \"Conan O\u0027Brien Needs a Friend\" Sona Movsesian.",
-        "end":  "2026-12-21T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T20:00:00.0000000",
-        "title":  "General Hospital",
-        "desc":  "The ongoing lives of the diverse and evolving citizens of the fictional town of Port Charles in upstate New York.",
-        "end":  "2026-12-21T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T21:00:00.0000000",
-        "title":  "Eyewitness News First at 4",
-        "desc":  "Local and regional news coverage.",
-        "end":  "2026-12-21T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T22:00:00.0000000",
-        "title":  "Eyewitness News at 5",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-21T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T23:00:00.0000000",
-        "title":  "Eyewitness News at 6",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-21T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-21T23:30:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-22T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-23T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-21T00:00:00.0000000",
         "title":  "America\u0027s Funniest Home Videos",
         "desc":  "Santa mishaps; sledding wipeouts; gift goofs; nine of the season\u0027s best compete for the $100,000 grand prize.",
@@ -483,7 +177,127 @@
         "start":  "2026-12-22T05:52:00.0000000",
         "title":  "Nightline",
         "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-22T06:21:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T06:21:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-22T06:51:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T06:51:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Live\u0027s \"Christmas in New York\" holiday show; Holly Robinson Peete and Rodney Peete; a gift-wrapping couples challenge; the Blue Man Group performs; Kelli O\u0027Hara performs; Santa Claus visits the show.",
+        "end":  "2026-12-22T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T07:36:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-22T08:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T08:06:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Actors Meagan Good, Morris Chestnut and Mckinley Freeman (\"Reasonable Doubt\"); Jessie James Decker, Sydney Rae Bass and Karen Parker share the story behind their family cookbook; author and co-host of \"Conan O\u0027Brien Needs a Friend\" Sona Movsesian.",
+        "end":  "2026-12-22T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T09:00:00.0000000",
+        "title":  "Good Morning America First Look",
+        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
+        "end":  "2026-12-22T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T09:30:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-22T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-22T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T12:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Natalie Grant performs; chef Joe Isidori; author Dan Harris; Countdown to Christmas: Subscriptions with Lori Bergamotto.",
+        "end":  "2026-12-22T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T14:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Allison Janney; Wynonna Judd; Quinta Brunson; Noah Centineo.",
+        "end":  "2026-12-22T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T15:00:00.0000000",
+        "title":  "Eyewitness News Mornings at 10",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-22T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T16:00:00.0000000",
+        "title":  "The View",
+        "desc":  "Actress Glenn Close; actor Joe Locke.",
+        "end":  "2026-12-22T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T17:00:00.0000000",
+        "title":  "Eyewitness News at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-22T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T18:00:00.0000000",
+        "title":  "GMA3",
+        "desc":  "Natalie Grant performs; Christmas Sweets with chef Joe Isidori; author Dan Harris; Countdown to Christmas with Lori Bergamotto.",
+        "end":  "2026-12-22T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T19:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Actor Danny Pintauro; Buffie \"The Body\" Lewis; Colin Rocker; psychotherapist Gina Moffa.",
+        "end":  "2026-12-22T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T20:00:00.0000000",
+        "title":  "General Hospital",
+        "desc":  "Tracy hosts a tense Christmas party at the mansion; Britt\u0027s romantic plans go awry; Anna makes an observation; Willow makes an admission to Tristan; Scout and Rocco share a tender moment.",
+        "end":  "2026-12-22T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T21:00:00.0000000",
+        "title":  "Eyewitness News First at 4",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-22T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T22:00:00.0000000",
+        "title":  "Eyewitness News at 5",
+        "desc":  "Local and regional news.",
+        "end":  "2026-12-22T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T23:00:00.0000000",
+        "title":  "Eyewitness News at 6",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-22T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T23:30:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
         "end":  "2026-12-23T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-24T00:00:00.0000000"
     },
     {
         "start":  "2026-12-22T00:00:00.0000000",
@@ -525,6 +339,216 @@
         "start":  "2026-12-22T05:52:00.0000000",
         "title":  "Nightline",
         "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-22T06:21:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T06:21:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
+        "end":  "2026-12-22T06:51:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T06:51:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Live\u0027s \"Christmas in New York\" holiday show; Holly Robinson Peete and Rodney Peete; a gift-wrapping couples challenge; the Blue Man Group performs; Kelli O\u0027Hara performs; Santa Claus visits the show.",
+        "end":  "2026-12-22T07:36:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T07:36:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-22T08:06:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T08:06:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Actors Meagan Good, Morris Chestnut and Mckinley Freeman (\"Reasonable Doubt\"); Jessie James Decker, Sydney Rae Bass and Karen Parker share the story behind their family cookbook; author and co-host of \"Conan O\u0027Brien Needs a Friend\" Sona Movsesian.",
+        "end":  "2026-12-22T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T09:00:00.0000000",
+        "title":  "Good Morning America First Look",
+        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
+        "end":  "2026-12-22T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T09:30:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-22T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-22T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T12:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Natalie Grant performs; chef Joe Isidori; author Dan Harris; Countdown to Christmas: Subscriptions with Lori Bergamotto.",
+        "end":  "2026-12-22T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T14:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "Allison Janney; Wynonna Judd; Quinta Brunson; Noah Centineo.",
+        "end":  "2026-12-22T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T15:00:00.0000000",
+        "title":  "Eyewitness News Mornings at 10",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-22T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T16:00:00.0000000",
+        "title":  "The View",
+        "desc":  "Actress Glenn Close; actor Joe Locke.",
+        "end":  "2026-12-22T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T17:00:00.0000000",
+        "title":  "Eyewitness News at Noon",
+        "desc":  "Midday news update.",
+        "end":  "2026-12-22T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T18:00:00.0000000",
+        "title":  "GMA3",
+        "desc":  "Natalie Grant performs; Christmas Sweets with chef Joe Isidori; author Dan Harris; Countdown to Christmas with Lori Bergamotto.",
+        "end":  "2026-12-22T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T19:00:00.0000000",
+        "title":  "Tamron Hall",
+        "desc":  "Actor Danny Pintauro; Buffie \"The Body\" Lewis; Colin Rocker; psychotherapist Gina Moffa.",
+        "end":  "2026-12-22T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T20:00:00.0000000",
+        "title":  "General Hospital",
+        "desc":  "Tracy hosts a tense Christmas party at the mansion; Britt\u0027s romantic plans go awry; Anna makes an observation; Willow makes an admission to Tristan; Scout and Rocco share a tender moment.",
+        "end":  "2026-12-22T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T21:00:00.0000000",
+        "title":  "Eyewitness News First at 4",
+        "desc":  "Local and regional news coverage.",
+        "end":  "2026-12-22T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T22:00:00.0000000",
+        "title":  "Eyewitness News at 5",
+        "desc":  "Local and regional news.",
+        "end":  "2026-12-22T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T23:00:00.0000000",
+        "title":  "Eyewitness News at 6",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-22T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-22T23:30:00.0000000",
+        "title":  "ABC World News Tonight With David Muir",
+        "desc":  "Delivering the news that matters most.",
         "end":  "2026-12-23T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-23T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T00:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-23T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T01:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "When a social media stunt turns deadly, Morgan and Karadec head to an influencer content house to track down answers; the LAPD team adjusts to Captain Nick Wagner\u0027s new role; Ava seeks out more information on Roman\u0027s disappearance.",
+        "end":  "2026-12-23T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T02:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "When a priceless painting is stolen in a museum heist, Morgan and Karadec team up with an art-recovery expert to unravel a tangled case and fierce ownership battle; Soto is determined to uncover the secrets hidden inside Roman\u0027s backpack.",
+        "end":  "2026-12-23T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T03:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "Morgan\u0027s suspicions of Rhys grow deeper as the case of the missing Rembrandt artwork continues; Roman\u0027s missing backpack causes problems for all involved.",
+        "end":  "2026-12-23T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T04:00:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-23T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T04:35:00.0000000",
+        "title":  "Jimmy Kimmel Live!",
+        "desc":  "TV host David Letterman; Phoebe Bridgers performs with Punch Brothers; Chrissi Poland sits in with The Cletones.",
+        "end":  "2026-12-23T05:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T05:37:00.0000000",
+        "title":  "Nightline",
+        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-24T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T00:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-23T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T00:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-23T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T01:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "When a social media stunt turns deadly, Morgan and Karadec head to an influencer content house to track down answers; the LAPD team adjusts to Captain Nick Wagner\u0027s new role; Ava seeks out more information on Roman\u0027s disappearance.",
+        "end":  "2026-12-23T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T02:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "When a priceless painting is stolen in a museum heist, Morgan and Karadec team up with an art-recovery expert to unravel a tangled case and fierce ownership battle; Soto is determined to uncover the secrets hidden inside Roman\u0027s backpack.",
+        "end":  "2026-12-23T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T03:00:00.0000000",
+        "title":  "High Potential",
+        "desc":  "Morgan\u0027s suspicions of Rhys grow deeper as the case of the missing Rembrandt artwork continues; Roman\u0027s missing backpack causes problems for all involved.",
+        "end":  "2026-12-23T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T04:00:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-23T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T04:35:00.0000000",
+        "title":  "Jimmy Kimmel Live!",
+        "desc":  "TV host David Letterman; Phoebe Bridgers performs with Punch Brothers; Chrissi Poland sits in with The Cletones.",
+        "end":  "2026-12-23T05:37:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T05:37:00.0000000",
+        "title":  "Nightline",
+        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
+        "end":  "2026-12-24T00:00:00.0000000"
     }
 ]
