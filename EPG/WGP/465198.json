@@ -1,237 +1,159 @@
 [
     {
-        "start":  "2026-12-22T01:00:00.0000000",
-        "title":  "Live: Monday Night Kickoff",
-        "desc":  "The legendary Monday Night Football crew of Joe Buck, Troy Aikman, and Lisa Salters preview the upcoming Monday Night Football action.",
-        "end":  "2026-12-22T01:15:00.0000000"
+        "start":  "2026-12-23T01:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Arizona State Sun Devils take on the Washington Huskies in the Radiance Technologies Independence Bowl. Entering off a 42-21 loss to Arizona, 6-6 Arizona State meets an 8-4 Washington side fresh off beating Oregon 33-27 in Oregon.",
+        "end":  "2026-12-23T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T01:15:00.0000000",
-        "title":  "Live: NFL Football",
-        "desc":  "The Chiefs host the Patriots in NFL regular-season play at Arrowhead Stadium. Kansas City enter at 9-4 after a loss to Cincinnati, while New England at 7-6 dropped a one-point decision to Minnesota in their last outing.",
-        "end":  "2026-12-22T04:15:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T04:15:00.0000000",
-        "title":  "Live: Monday Night Postgame",
-        "desc":  "A recap of the Monday Night Football matchup with highlights, interviews and more.",
-        "end":  "2026-12-22T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T04:30:00.0000000",
-        "title":  "Live: SportsCenter With Scott Van Pelt",
-        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
-        "end":  "2026-12-22T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T05:30:00.0000000",
+        "start":  "2026-12-23T05:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-22T06:30:00.0000000"
+        "end":  "2026-12-23T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T06:30:00.0000000",
+        "start":  "2026-12-23T06:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-22T07:30:00.0000000"
+        "end":  "2026-12-23T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T07:30:00.0000000",
+        "start":  "2026-12-23T07:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-23T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T08:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Miami RedHawks take on the Delaware Fightin\u0027 Blue Hens at Juan Ramon Loubriel Stadium in Bayamon, Puerto Rico. MAC contender Miami brings an 8-4 record against a 6-6 C-USA Delaware squad in the inaugural Puerto Rico Bowl postseason matchup.",
+        "end":  "2026-12-23T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T10:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Georgia Southern Eagles (9-4) play the Toledo Rockets (11-2) at Acrisure Bounce House in the StaffDNA Cure Bowl. This marks the first meeting between the two programs as Adjatay Dabbs leads Toledo and Max Johnson anchors Georgia Southern.",
+        "end":  "2026-12-23T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T12:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-23T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T13:00:00.0000000",
+        "title":  "Live: Get Up",
+        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
+        "end":  "2026-12-23T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T15:00:00.0000000",
+        "title":  "Live: First Take",
+        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
+        "end":  "2026-12-23T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T17:00:00.0000000",
+        "title":  "Live: The Pat McAfee Show",
+        "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
+        "end":  "2026-12-23T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T19:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Caesars Superdome in New Orleans.",
+        "end":  "2026-12-23T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T22:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Amon G. Carter Stadium in Fort Worth, Texas.",
+        "end":  "2026-12-24T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T02:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "From Ford Center at The Star in Frisco, Texas.",
+        "end":  "2026-12-24T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T05:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-24T06:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T06:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-24T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T07:30:00.0000000",
         "title":  "SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-22T08:00:00.0000000"
+        "end":  "2026-12-24T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T08:00:00.0000000",
+        "start":  "2026-12-24T08:00:00.0000000",
         "title":  "College Football",
-        "desc":  "The Middle Tennessee Blue Raiders and the App State Mountaineers meet for the 2026 Myrtle Beach Bowl at Brooks Stadium. App State fell to South Alabama 20-13 and broke a two-game win streak, while Middle Tennessee aims for three straight wins.",
-        "end":  "2026-12-22T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Texas State Bobcats (7-5) meet the Western Michigan Broncos (8-4) in the Famous Idaho Potato Bowl. Both teams enter this game with three wins in their last four. Western Michigan fell to Miami (OH) 28-24, and Texas State lost to Utah State 37-31.",
-        "end":  "2026-12-22T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T12:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-22T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T13:00:00.0000000",
-        "title":  "Live: Get Up",
-        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-22T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T15:00:00.0000000",
-        "title":  "Live: First Take",
-        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-22T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T17:00:00.0000000",
-        "title":  "Live: The Pat McAfee Show",
-        "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
-        "end":  "2026-12-22T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T18:30:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The Miami RedHawks take on the Delaware Fightin\u0027 Blue Hens at Juan Ramon Loubriel Stadium in Bayamon, Puerto Rico. MAC contender Miami brings an 8-4 record against a 6-6 C-USA Delaware squad in the inaugural Puerto Rico Bowl postseason matchup.",
-        "end":  "2026-12-22T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T22:00:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The Georgia Southern Eagles (9-4) play the Toledo Rockets (11-2) at Acrisure Bounce House in the StaffDNA Cure Bowl. This marks the first meeting between the two programs as Adjatay Dabbs leads Toledo and Max Johnson anchors Georgia Southern.",
-        "end":  "2026-12-23T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T01:30:00.0000000",
-        "title":  "Live: College Football",
         "desc":  "The Arizona State Sun Devils take on the Washington Huskies in the Radiance Technologies Independence Bowl. Entering off a 42-21 loss to Arizona, 6-6 Arizona State meets an 8-4 Washington side fresh off beating Oregon 33-27 in Oregon.",
-        "end":  "2026-12-23T05:00:00.0000000"
+        "end":  "2026-12-24T10:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T05:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T06:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T07:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T08:00:00.0000000",
+        "start":  "2026-12-24T10:00:00.0000000",
         "title":  "College Football",
-        "desc":  "The Miami RedHawks take on the Delaware Fightin\u0027 Blue Hens at Juan Ramon Loubriel Stadium in Bayamon, Puerto Rico. MAC contender Miami brings an 8-4 record against a 6-6 C-USA Delaware squad in the inaugural Puerto Rico Bowl postseason matchup.",
-        "end":  "2026-12-23T10:00:00.0000000"
+        "desc":  "The Louisiana Ragin\u0027 Cajuns (9-3) face the Jacksonville State Gamecocks (10-3) at Caesars Superdome in the AWM New Orleans Bowl. Louisiana has won four straight with Lunch Winfield, while Jacksonville State has won three straight.",
+        "end":  "2026-12-24T12:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Georgia Southern Eagles (9-4) play the Toledo Rockets (11-2) at Acrisure Bounce House in the StaffDNA Cure Bowl. This marks the first meeting between the two programs as Adjatay Dabbs leads Toledo and Max Johnson anchors Georgia Southern.",
-        "end":  "2026-12-23T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T12:00:00.0000000",
+        "start":  "2026-12-24T12:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T13:00:00.0000000"
+        "end":  "2026-12-24T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T13:00:00.0000000",
+        "start":  "2026-12-24T13:00:00.0000000",
         "title":  "Live: Get Up",
         "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-23T15:00:00.0000000"
+        "end":  "2026-12-24T15:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T15:00:00.0000000",
+        "start":  "2026-12-24T15:00:00.0000000",
         "title":  "Live: First Take",
         "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-23T17:00:00.0000000"
+        "end":  "2026-12-24T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T17:00:00.0000000",
+        "start":  "2026-12-24T17:00:00.0000000",
         "title":  "Live: The Pat McAfee Show",
         "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
-        "end":  "2026-12-23T19:00:00.0000000"
+        "end":  "2026-12-24T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T19:00:00.0000000",
+        "start":  "2026-12-24T19:00:00.0000000",
+        "title":  "Live: Big Day With Peter Schrager",
+        "desc":  "Peter Schrager\u0027s daily show will feature rotating panelists focusing heavily on the NFL while also providing coverage of other major sports stories.",
+        "end":  "2026-12-24T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T19:30:00.0000000",
         "title":  "Live: College Football",
-        "desc":  "From Caesars Superdome in New Orleans.",
-        "end":  "2026-12-23T22:30:00.0000000"
+        "desc":  "The Wyoming Cowboys (7-5) face the Tulane Green Wave (6-6) at University Stadium in the Isleta New Mexico Bowl. Wyoming enters on a two-game skid after a 17-10 loss to UConn, while Tulane enters after a 34-24 road loss to South Florida.",
+        "end":  "2026-12-24T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T22:30:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "From Amon G. Carter Stadium in Fort Worth, Texas.",
-        "end":  "2026-12-24T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T01:30:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The Arizona State Sun Devils take on the Washington Huskies in the Radiance Technologies Independence Bowl. Entering off a 42-21 loss to Arizona, 6-6 Arizona State meets an 8-4 Washington side fresh off beating Oregon 33-27 in Oregon.",
-        "end":  "2026-12-23T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T05:00:00.0000000",
+        "start":  "2026-12-24T23:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T06:00:00.0000000"
+        "end":  "2026-12-25T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T06:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T07:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T08:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Miami RedHawks take on the Delaware Fightin\u0027 Blue Hens at Juan Ramon Loubriel Stadium in Bayamon, Puerto Rico. MAC contender Miami brings an 8-4 record against a 6-6 C-USA Delaware squad in the inaugural Puerto Rico Bowl postseason matchup.",
-        "end":  "2026-12-23T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Georgia Southern Eagles (9-4) play the Toledo Rockets (11-2) at Acrisure Bounce House in the StaffDNA Cure Bowl. This marks the first meeting between the two programs as Adjatay Dabbs leads Toledo and Max Johnson anchors Georgia Southern.",
-        "end":  "2026-12-23T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T12:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-23T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T13:00:00.0000000",
-        "title":  "Live: Get Up",
-        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-23T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T15:00:00.0000000",
-        "title":  "Live: First Take",
-        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-23T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T17:00:00.0000000",
-        "title":  "Live: The Pat McAfee Show",
-        "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
-        "end":  "2026-12-23T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T19:00:00.0000000",
+        "start":  "2026-12-25T00:00:00.0000000",
         "title":  "Live: College Football",
-        "desc":  "From Caesars Superdome in New Orleans.",
-        "end":  "2026-12-23T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T22:30:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "From Amon G. Carter Stadium in Fort Worth, Texas.",
-        "end":  "2026-12-24T00:00:00.0000000"
+        "desc":  "The UNLV Rebels and the San Diego State Aztecs football teams face off in the Sheraton HawaiÊ»i Bowl at Clarence T.C. Ching Athletics Complex. UNLV enters this game with three straight wins, while San Diego State aims to break a two-game skid.",
+        "end":  "2026-12-26T00:00:00.0000000"
     },
     {
         "start":  "2026-12-24T02:00:00.0000000",
@@ -243,18 +165,120 @@
         "start":  "2026-12-24T05:30:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-25T00:00:00.0000000"
+        "end":  "2026-12-24T06:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T02:00:00.0000000",
+        "start":  "2026-12-24T06:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-24T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T07:30:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-24T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T08:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Arizona State Sun Devils take on the Washington Huskies in the Radiance Technologies Independence Bowl. Entering off a 42-21 loss to Arizona, 6-6 Arizona State meets an 8-4 Washington side fresh off beating Oregon 33-27 in Oregon.",
+        "end":  "2026-12-24T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T10:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Louisiana Ragin\u0027 Cajuns (9-3) face the Jacksonville State Gamecocks (10-3) at Caesars Superdome in the AWM New Orleans Bowl. Louisiana has won four straight with Lunch Winfield, while Jacksonville State has won three straight.",
+        "end":  "2026-12-24T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T12:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-24T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T13:00:00.0000000",
+        "title":  "Live: Get Up",
+        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
+        "end":  "2026-12-24T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T15:00:00.0000000",
+        "title":  "Live: First Take",
+        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
+        "end":  "2026-12-24T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T17:00:00.0000000",
+        "title":  "Live: The Pat McAfee Show",
+        "desc":  "Pat McAfee brings his humor and candor; he and his cast of characters unpack the day\u0027s top stories and interview the biggest names in sports.",
+        "end":  "2026-12-24T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T19:00:00.0000000",
+        "title":  "Live: Big Day With Peter Schrager",
+        "desc":  "Peter Schrager\u0027s daily show will feature rotating panelists focusing heavily on the NFL while also providing coverage of other major sports stories.",
+        "end":  "2026-12-24T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T19:30:00.0000000",
         "title":  "Live: College Football",
-        "desc":  "From Ford Center at The Star in Frisco, Texas.",
-        "end":  "2026-12-24T05:30:00.0000000"
+        "desc":  "The Wyoming Cowboys (7-5) face the Tulane Green Wave (6-6) at University Stadium in the Isleta New Mexico Bowl. Wyoming enters on a two-game skid after a 17-10 loss to UConn, while Tulane enters after a 34-24 road loss to South Florida.",
+        "end":  "2026-12-24T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T05:30:00.0000000",
+        "start":  "2026-12-24T23:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
         "end":  "2026-12-25T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The UNLV Rebels and the San Diego State Aztecs football teams face off in the Sheraton HawaiÊ»i Bowl at Clarence T.C. Ching Athletics Complex. UNLV enters this game with three straight wins, while San Diego State aims to break a two-game skid.",
+        "end":  "2026-12-25T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-25T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T04:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-25T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T05:30:00.0000000",
+        "title":  "Live: SportsCenter Special",
+        "desc":  "Presenting the news, current affairs and game analysis from the world of sports, complete with exclusive interviews.",
+        "end":  "2026-12-26T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The UNLV Rebels and the San Diego State Aztecs football teams face off in the Sheraton HawaiÊ»i Bowl at Clarence T.C. Ching Athletics Complex. UNLV enters this game with three straight wins, while San Diego State aims to break a two-game skid.",
+        "end":  "2026-12-25T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-25T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T04:30:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-25T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T05:30:00.0000000",
+        "title":  "Live: SportsCenter Special",
+        "desc":  "Presenting the news, current affairs and game analysis from the world of sports, complete with exclusive interviews.",
+        "end":  "2026-12-26T00:00:00.0000000"
     }
 ]

@@ -1,267 +1,201 @@
 [
     {
-        "start":  "2026-12-22T00:00:00.0000000",
+        "start":  "2026-12-23T00:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The No. 5 Indiana Hoosiers host the No. 4 Ohio State Buckeyes for a top-five Big Ten conference showdown. The Hoosiers and Buckeyes are both 3-0 in league play. Indiana relies on Josh Hoover to lead the team, while Julian Sayin leads Ohio State.",
+        "end":  "2026-12-23T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T01:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
+        "end":  "2026-12-23T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T02:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "From Galaxy Stadium in Lubbock, Texas.",
+        "end":  "2026-12-23T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T05:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
+        "end":  "2026-12-23T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T08:00:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
+        "end":  "2026-12-23T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T11:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
+        "end":  "2026-12-23T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T13:00:00.0000000",
+        "title":  "Bassmaster Elite Series",
+        "desc":  "Coverage of professional bass fishing tournaments.",
+        "end":  "2026-12-23T15:45:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T15:45:00.0000000",
+        "title":  "Live: Saudi Super Cup Soccer",
+        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
+        "end":  "2026-12-23T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T18:00:00.0000000",
+        "title":  "Professional Triathletes Organisation",
+        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
+        "end":  "2026-12-23T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T18:30:00.0000000",
+        "title":  "Professional Triathletes Organisation",
+        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
+        "end":  "2026-12-23T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T19:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Creighton Bluejays (10-3) visit the Xavier Musketeers (9-4) at Cintas Center in Cincinnati. Creighton seeks a fourth straight win and beat Villanova 86-77, while Xavier aims to rebound from a 75-53 loss to Marquette in its previous matchup.",
+        "end":  "2026-12-23T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T21:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
+        "end":  "2026-12-23T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-23T23:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
+        "end":  "2026-12-24T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T00:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "From Alliant Energy Center in Madison, Wisc.",
+        "end":  "2026-12-24T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T01:00:00.0000000",
+        "title":  "AMA National Arenacross Championship",
+        "desc":  "From Alliant Energy Center in Madison, Wisc.",
+        "end":  "2026-12-24T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T03:00:00.0000000",
+        "title":  "Women\u0027s Football Weekly",
+        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
+        "end":  "2026-12-24T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T03:30:00.0000000",
+        "title":  "UEFA Nations League Magazine",
+        "desc":  "The official magazine show highlighting matches, star players, team previews and exclusive interviews surrounding the UEFA Nations League.",
+        "end":  "2026-12-24T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T04:30:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "From LaVell Edwards Stadium in Provo.",
+        "end":  "2026-12-24T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T07:30:00.0000000",
+        "title":  "College Football",
+        "desc":  "No. 7 Indiana visits Nebraska in a Week 6 Big Ten game. Indiana beat Rutgers, 47-15, in Week 5 for its fifth straight win, while Nebraska beat Maryland, 48-23. Josh Hoover leads Indiana, while Nebraska is paced by quarterback Anthony Colandrea.",
+        "end":  "2026-12-24T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T08:30:00.0000000",
+        "title":  "Greatest Games: College Football",
+        "desc":  "Oklahoma quarterback John Mateer erased a 10-0 halftime deficit to tie the game early in the fourth quarter, but Michigan cornerback Jyaire Hill snagged a pivotal interception to set up Jordan Marshall\u0027s go-ahead touchdown.",
+        "end":  "2026-12-24T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T09:30:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
+        "end":  "2026-12-24T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T11:00:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
+        "end":  "2026-12-24T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T12:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Marquette Golden Eagles (9-4) and the Butler Bulldogs (8-5) men\u0027s basketball teams face off at Hinkle Fieldhouse in Indianapolis. Marquette enters this game riding a five-game win streak, while Butler aims for three straight wins.",
+        "end":  "2026-12-24T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T14:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The No. 14 St. John\u0027s Red Storm (11-2) and the Seton Hall Pirates (12-1) men\u0027s basketball teams tip off at Prudential Center. St. John\u0027s defeated DePaul 72-61 with Ruben Prey\u0027s 20 points, while Seton Hall aims for a 10th straight win.",
+        "end":  "2026-12-24T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T16:00:00.0000000",
+        "title":  "Stihl Timbersports",
+        "desc":  "From Budapest, Hungary - The best in the world compete across 4 disciplines to see which athlete and country will be crowned champion.",
+        "end":  "2026-12-24T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T16:30:00.0000000",
         "title":  "Stihl Timbersports",
         "desc":  "From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.",
-        "end":  "2026-12-22T00:30:00.0000000"
+        "end":  "2026-12-24T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T00:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Decision time for Loose Cannon Andy Taylor: lock up a small profit, or put it all on the line? As this cash game nears its end, \u0027Suga\u0027 Sean is determined to get out of the hole, while Jason Koon and Matt Berkey compete to be the biggest winner.",
-        "end":  "2026-12-22T01:30:00.0000000"
+        "start":  "2026-12-24T17:00:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-24T21:30:00.0000000"
     },
     {
-        "start":  "2026-12-22T01:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Comedian Tony Hinchcliffe headlines in Vegas, playing poker with stars and a new Loose Cannon.",
-        "end":  "2026-12-22T02:30:00.0000000"
+        "start":  "2026-12-24T21:30:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Joel Klatt analyzes top college football topics, using his field experience and film study.",
+        "end":  "2026-12-24T22:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T02:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Tony Hinchcliffe and Doug Polk\u0027s rivalry heats up in Vegas poker, with others joining the fray.",
-        "end":  "2026-12-22T03:30:00.0000000"
+        "start":  "2026-12-24T22:00:00.0000000",
+        "title":  "The Clay Travis Show",
+        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
+        "end":  "2026-12-24T22:30:00.0000000"
     },
     {
-        "start":  "2026-12-22T03:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "The Loose Cannon has tripled his stack, facing top pros and comedian Tony Hinchcliffe in 100 hands of high stakes Hold\u0027em.",
-        "end":  "2026-12-22T04:30:00.0000000"
+        "start":  "2026-12-24T22:30:00.0000000",
+        "title":  "Major League Table Tennis",
+        "desc":  "Coverage of the American professional table tennis league.",
+        "end":  "2026-12-24T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-22T04:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "Tony Hinchcliffe gets starstruck by Antonio Esfandiari, as The Magician finds himself in a head-to-head battle against Doug Polk for table dominance; the pressure is on Loose Cannon Scott to lock down his profit, and on Etay to get out of the hole.",
-        "end":  "2026-12-22T05:30:00.0000000"
+        "start":  "2026-12-24T23:00:00.0000000",
+        "title":  "Major League Table Tennis",
+        "desc":  "Coverage of the American professional table tennis league.",
+        "end":  "2026-12-24T23:30:00.0000000"
     },
     {
-        "start":  "2026-12-22T05:30:00.0000000",
-        "title":  "Pokerstars Big Game on Tour",
-        "desc":  "It\u0027s the final session of this high-stakes cash game in Las Vegas; will Loose Cannon Scott Gaughan be returning to Canada with a six-figure profit? Can Doug Polk and Esther Taylor get out of the red? Is comedian Tony Hinchcliffe going to make quads again?",
-        "end":  "2026-12-22T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T06:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Ja\u0027Marr Chase joins Julian Edelman and talks about the great season the Bengals are having; then Julian and Jack preview Thursday Night Football.",
-        "end":  "2026-12-22T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T07:00:00.0000000",
-        "title":  "Greatest Races: NASCAR",
-        "desc":  "The 2011 Daytona 500 saw rookie Trevor Bayne, just one day after his 20th birthday, stun the motorsport world by winning in only his second career start.",
-        "end":  "2026-12-22T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T10:00:00.0000000",
-        "title":  "We\u0027ve Lost Dale Earnhardt: 25 Years Later",
-        "desc":  "In the 25 years since the death of Dale Earnhardt, much about NASCAR has changed... and much has stayed the same. Earnhardt\u0027s friends, competitors, and fans, as well as current drivers, reflect on the Intimidator\u0027s life, legacy, and lasting impact.",
-        "end":  "2026-12-22T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T11:00:00.0000000",
-        "title":  "IndyCar Racing",
-        "desc":  "The 2026 NTT IndyCar Series season begins with the Firestone Grand Prix of St. Petersburg. Defending race winner Alex Palou leads a 27-car field through the 1.8-mile, 14-turn street circuit in pursuit of the first win of the year.",
-        "end":  "2026-12-22T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T13:00:00.0000000",
-        "title":  "The 110th Running of the Indianapolis 500",
-        "desc":  "The IndyCar Series runs its crown jewel event, the 110th Indianapolis 500.",
-        "end":  "2026-12-22T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T16:00:00.0000000",
-        "title":  "IndyCar Racing",
-        "desc":  "The inaugural Freedom 250 Grand Prix of Washington, D.C., begins at National Mall Street Circuit. Ãlex Palou, Pato O\u0027Ward, Will Power and 22 drivers take on the 1.7-mile layout down Constitution Avenue and around the National Mall.",
-        "end":  "2026-12-22T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T18:00:00.0000000",
-        "title":  "IndyCar Racing",
-        "desc":  "The Mission Grand Prix of Monterey takes place at WeatherTech Raceway Laguna Seca. This race marks the grand finale of the 2026 NTT INDYCAR SERIES season. The course\u0027s Corkscrew turn is known for its blind crest and six-story drop across 450 feet.",
-        "end":  "2026-12-22T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T20:00:00.0000000",
-        "title":  "All In: Indycar",
-        "desc":  "After capturing his 5th NTT IndyCar Series Championship in Milwaukee, the final race of the season at Laguna Seca has turned into a celebration of Alex Palou\u0027s dominance. All eyes turn to the Battle for P2, where the next challenger hopes to emerge.",
-        "end":  "2026-12-22T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T20:30:00.0000000",
-        "title":  "The Gronk \u0026 Jules Show",
-        "desc":  "Ja\u0027Marr Chase joins Julian Edelman and talks about the great season the Bengals are having; then Julian and Jack preview Thursday Night Football.",
-        "end":  "2026-12-22T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-22T21:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The No. 14 UCLA Bruins meet the No. 11 Indiana Hoosiers in the Big Ten Championship Game. Both 10-2 squads clash at Lucas Oil Stadium in Indianapolis for the conference crown and an automatic berth in the College Football Playoff.",
-        "end":  "2026-12-23T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T00:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The No. 5 Indiana Hoosiers host the No. 4 Ohio State Buckeyes for a top-five Big Ten conference showdown. The Hoosiers and Buckeyes are both 3-0 in league play. Indiana relies on Josh Hoover to lead the team, while Julian Sayin leads Ohio State.",
-        "end":  "2026-12-23T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T01:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T02:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "From Galaxy Stadium in Lubbock, Texas.",
-        "end":  "2026-12-23T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T05:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T08:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T11:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
-        "end":  "2026-12-23T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T13:00:00.0000000",
-        "title":  "Bassmaster Elite Series",
-        "desc":  "Coverage of professional bass fishing tournaments.",
-        "end":  "2026-12-23T15:45:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T15:45:00.0000000",
-        "title":  "Live: Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-23T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T18:00:00.0000000",
-        "title":  "Professional Triathletes Organisation",
-        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
-        "end":  "2026-12-23T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T18:30:00.0000000",
-        "title":  "Professional Triathletes Organisation",
-        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
-        "end":  "2026-12-23T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T19:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Creighton Bluejays (10-3) visit the Xavier Musketeers (9-4) at Cintas Center in Cincinnati. Creighton seeks a fourth straight win and beat Villanova 86-77, while Xavier aims to rebound from a 75-53 loss to Marquette in its previous matchup.",
-        "end":  "2026-12-23T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T21:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
-        "end":  "2026-12-23T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T23:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-24T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T00:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
+        "start":  "2026-12-24T23:30:00.0000000",
+        "title":  "NHRA in 30",
+        "desc":  "In the fastest motorsport on earth, things don\u0027t always go as planned; relive the explosive moments from the 2024 season that grabbed our attention and our hearts, and see how They Walked Away.",
         "end":  "2026-12-25T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T00:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The No. 5 Indiana Hoosiers host the No. 4 Ohio State Buckeyes for a top-five Big Ten conference showdown. The Hoosiers and Buckeyes are both 3-0 in league play. Indiana relies on Josh Hoover to lead the team, while Julian Sayin leads Ohio State.",
-        "end":  "2026-12-23T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T01:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T02:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "From Galaxy Stadium in Lubbock, Texas.",
-        "end":  "2026-12-23T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T05:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T08:00:00.0000000",
-        "title":  "Greatest Games: College Football",
-        "desc":  "The Arenacross Championship hosts 300 competitors vying for the National Title across the U.S.",
-        "end":  "2026-12-23T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T11:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
-        "end":  "2026-12-23T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T13:00:00.0000000",
-        "title":  "Bassmaster Elite Series",
-        "desc":  "Coverage of professional bass fishing tournaments.",
-        "end":  "2026-12-23T15:45:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T15:45:00.0000000",
-        "title":  "Live: Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-23T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T18:00:00.0000000",
-        "title":  "Professional Triathletes Organisation",
-        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
-        "end":  "2026-12-23T18:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T18:30:00.0000000",
-        "title":  "Professional Triathletes Organisation",
-        "desc":  "Professional triathletes strive to reach the highest levels of the sport while inspiring all triathletes, from the experienced age groupers to the newbies.",
-        "end":  "2026-12-23T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T19:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Creighton Bluejays (10-3) visit the Xavier Musketeers (9-4) at Cintas Center in Cincinnati. Creighton seeks a fourth straight win and beat Villanova 86-77, while Xavier aims to rebound from a 75-53 loss to Marquette in its previous matchup.",
-        "end":  "2026-12-23T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T21:00:00.0000000",
-        "title":  "College Basketball",
-        "desc":  "The Villanova Wildcats (8-4) host the Providence Friars (8-5) at Finneran Pavilion. Providence seeks to rebound from an 80-60 loss to Syracuse, while Villanova witnessed its three-game win streak end after an 86-77 loss to Creighton.",
-        "end":  "2026-12-23T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T23:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "Highlights and replays of motorcycle racing action from the National Arenacross Championship series.",
-        "end":  "2026-12-24T00:00:00.0000000"
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we honor the champions of every 2026 Lucas Oil Drag Racing Series category and relive the thrilling performances, unforgettable victories and standout moments from the season\u0027s biggest Sportsman specialty events.",
+        "end":  "2026-12-26T00:00:00.0000000"
     },
     {
         "start":  "2026-12-24T00:00:00.0000000",
@@ -291,36 +225,138 @@
         "start":  "2026-12-24T04:30:00.0000000",
         "title":  "Greatest Games: College Football",
         "desc":  "From LaVell Edwards Stadium in Provo.",
-        "end":  "2026-12-25T00:00:00.0000000"
+        "end":  "2026-12-24T07:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T00:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-24T01:00:00.0000000"
+        "start":  "2026-12-24T07:30:00.0000000",
+        "title":  "College Football",
+        "desc":  "No. 7 Indiana visits Nebraska in a Week 6 Big Ten game. Indiana beat Rutgers, 47-15, in Week 5 for its fifth straight win, while Nebraska beat Maryland, 48-23. Josh Hoover leads Indiana, while Nebraska is paced by quarterback Anthony Colandrea.",
+        "end":  "2026-12-24T08:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T01:00:00.0000000",
-        "title":  "AMA National Arenacross Championship",
-        "desc":  "From Alliant Energy Center in Madison, Wisc.",
-        "end":  "2026-12-24T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T03:00:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-24T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T03:30:00.0000000",
-        "title":  "UEFA Nations League Magazine",
-        "desc":  "The official magazine show highlighting matches, star players, team previews and exclusive interviews surrounding the UEFA Nations League.",
-        "end":  "2026-12-24T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T04:30:00.0000000",
+        "start":  "2026-12-24T08:30:00.0000000",
         "title":  "Greatest Games: College Football",
-        "desc":  "From LaVell Edwards Stadium in Provo.",
+        "desc":  "Oklahoma quarterback John Mateer erased a 10-0 halftime deficit to tie the game early in the fourth quarter, but Michigan cornerback Jyaire Hill snagged a pivotal interception to set up Jordan Marshall\u0027s go-ahead touchdown.",
+        "end":  "2026-12-24T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T09:30:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 1/2. A storied history, a bitter rivalry with Ohio State and Jim Harbaugh\u0027s half-century with Michigan football all collide in 2023, as the program chases a return to the top of the college football world amid scrutiny.",
+        "end":  "2026-12-24T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T11:00:00.0000000",
+        "title":  "The Team: Michigan Football",
+        "desc":  "Part 2/2. Coaching turnover in the 1990s puts Michigan\u0027s team-first culture and Those Who Stay Will Be Champions tradition to the test, sparking a national title run that shapes a generation of players including Tom Brady and Charles Woodson.",
+        "end":  "2026-12-24T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T12:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Marquette Golden Eagles (9-4) and the Butler Bulldogs (8-5) men\u0027s basketball teams face off at Hinkle Fieldhouse in Indianapolis. Marquette enters this game riding a five-game win streak, while Butler aims for three straight wins.",
+        "end":  "2026-12-24T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T14:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The No. 14 St. John\u0027s Red Storm (11-2) and the Seton Hall Pirates (12-1) men\u0027s basketball teams tip off at Prudential Center. St. John\u0027s defeated DePaul 72-61 with Ruben Prey\u0027s 20 points, while Seton Hall aims for a 10th straight win.",
+        "end":  "2026-12-24T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T16:00:00.0000000",
+        "title":  "Stihl Timbersports",
+        "desc":  "From Budapest, Hungary - The best in the world compete across 4 disciplines to see which athlete and country will be crowned champion.",
+        "end":  "2026-12-24T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T16:30:00.0000000",
+        "title":  "Stihl Timbersports",
+        "desc":  "From Budapest, Hungary - The world is the stage for athletes to compete head-to-head - who will rise to the top in the Ultimate Test in Lumberjack Competition.",
+        "end":  "2026-12-24T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T17:00:00.0000000",
+        "title":  "Live: Horse Racing",
+        "desc":  "The best racehorses square off in the premier races from across the country.",
+        "end":  "2026-12-24T21:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T21:30:00.0000000",
+        "title":  "The Joel Klatt Show: A College Football Podcast",
+        "desc":  "Joel Klatt analyzes top college football topics, using his field experience and film study.",
+        "end":  "2026-12-24T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T22:00:00.0000000",
+        "title":  "The Clay Travis Show",
+        "desc":  "A no-holds-barred program where Travis delivers his unfiltered take on the most talked-about headlines in sports and more.",
+        "end":  "2026-12-24T22:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T22:30:00.0000000",
+        "title":  "Major League Table Tennis",
+        "desc":  "Coverage of the American professional table tennis league.",
+        "end":  "2026-12-24T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T23:00:00.0000000",
+        "title":  "Major League Table Tennis",
+        "desc":  "Coverage of the American professional table tennis league.",
+        "end":  "2026-12-24T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T23:30:00.0000000",
+        "title":  "NHRA in 30",
+        "desc":  "In the fastest motorsport on earth, things don\u0027t always go as planned; relive the explosive moments from the 2024 season that grabbed our attention and our hearts, and see how They Walked Away.",
         "end":  "2026-12-25T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we honor the champions of every 2026 Lucas Oil Drag Racing Series category and relive the thrilling performances, unforgettable victories and standout moments from the season\u0027s biggest Sportsman specialty events.",
+        "end":  "2026-12-25T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T01:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Marquette Golden Eagles (9-4) and the Butler Bulldogs (8-5) men\u0027s basketball teams face off at Hinkle Fieldhouse in Indianapolis. Marquette enters this game riding a five-game win streak, while Butler aims for three straight wins.",
+        "end":  "2026-12-25T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The No. 14 St. John\u0027s Red Storm (11-2) and the Seton Hall Pirates (12-1) men\u0027s basketball teams tip off at Prudential Center. St. John\u0027s defeated DePaul 72-61 with Ruben Prey\u0027s 20 points, while Seton Hall aims for a 10th straight win.",
+        "end":  "2026-12-25T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T05:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "Wild World of Western Sports heads to Paris, France for the World Reining Horse Continental Championships of Europe.",
+        "end":  "2026-12-26T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "NHRA Sportsman Series",
+        "desc":  "Join NHRA as we honor the champions of every 2026 Lucas Oil Drag Racing Series category and relive the thrilling performances, unforgettable victories and standout moments from the season\u0027s biggest Sportsman specialty events.",
+        "end":  "2026-12-25T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T01:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The Marquette Golden Eagles (9-4) and the Butler Bulldogs (8-5) men\u0027s basketball teams face off at Hinkle Fieldhouse in Indianapolis. Marquette enters this game riding a five-game win streak, while Butler aims for three straight wins.",
+        "end":  "2026-12-25T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T03:00:00.0000000",
+        "title":  "College Basketball",
+        "desc":  "The No. 14 St. John\u0027s Red Storm (11-2) and the Seton Hall Pirates (12-1) men\u0027s basketball teams tip off at Prudential Center. St. John\u0027s defeated DePaul 72-61 with Ruben Prey\u0027s 20 points, while Seton Hall aims for a 10th straight win.",
+        "end":  "2026-12-25T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T05:00:00.0000000",
+        "title":  "Wild World of Western Sports",
+        "desc":  "Wild World of Western Sports heads to Paris, France for the World Reining Horse Continental Championships of Europe.",
+        "end":  "2026-12-26T00:00:00.0000000"
     }
 ]
