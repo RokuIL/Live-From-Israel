@@ -1,237 +1,177 @@
 [
     {
-        "start":  "2026-12-23T01:00:00.0000000",
+        "start":  "2026-12-24T01:00:00.0000000",
+        "title":  "2026 FIFA U-17 Women\u0027s World Cup",
+        "desc":  "Final.",
+        "end":  "2026-12-24T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T03:00:00.0000000",
+        "title":  "2026 FIFA U-20 Women\u0027s World Cup",
+        "desc":  "Final.",
+        "end":  "2026-12-24T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T05:00:00.0000000",
+        "title":  "The Best of CONCACAF Nations League 2024-25",
+        "desc":  "Highlights from the year in CONCACAF Nations League soccer.",
+        "end":  "2026-12-24T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T05:30:00.0000000",
+        "title":  "Women\u0027s Football Weekly",
+        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
+        "end":  "2026-12-24T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T06:00:00.0000000",
+        "title":  "Saudi Super Cup Soccer",
+        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
+        "end":  "2026-12-24T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T08:00:00.0000000",
+        "title":  "Italian Serie B Soccer",
+        "desc":  "From Renzo Barbera Stadium in Palermo, Palermo, Italy.",
+        "end":  "2026-12-24T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T10:00:00.0000000",
+        "title":  "Italian Serie B Soccer",
+        "desc":  "From Stadio Ciro Vigorito in Benevento, Italy.",
+        "end":  "2026-12-24T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T12:00:00.0000000",
+        "title":  "Italian Serie B Soccer",
+        "desc":  "From Marcantonio Bentegodi Stadium in Verona, Veneto, Italy.",
+        "end":  "2026-12-24T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T14:00:00.0000000",
+        "title":  "Saudi Super Cup Soccer",
+        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
+        "end":  "2026-12-24T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T16:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina faces Cabo Verde in a Round of 32 match of the FIFA World Cup at Miami Stadium. Cabo Verde finished second in Group H after a 0-0 draw with Saudi Arabia. Argentina ranked first following a 3-1 win over Jordan in their final Group J match.",
+        "end":  "2026-12-24T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T18:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina plays Egypt in a Round of 16 match of the FIFA World Cup at Atlanta Stadium. Argentina beat Cabo Verde 3-2 behind Lionel Messi\u0027s 20th World Cup goal, while Egypt defeated Australia 4-2 on penalties, sealed by Hossam Abdelmaguid.",
+        "end":  "2026-12-24T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T20:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina plays Spain in the Final match of the FIFA World Cup at New York New Jersey Stadium. Spain secured a 2-0 shutout over France to advance to the finals. Lionel Messi assisted the winning goal in Argentina\u0027s 2-1 victory over England.",
+        "end":  "2026-12-24T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-24T22:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Mexico faces England in a Round of 16 match of the FIFA World Cup at Mexico City Stadium. Mexico defeated Ecuador 2-0 with goals scored by Raul Jimenez and Julian Quinones. England won against Congo DR 2-1 with both goals scored by Harry Kane.",
+        "end":  "2026-12-25T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T00:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Brazil and Japan meet in a Round of 32 game of the FIFA World Cup at Houston Stadium. Brazil ranked first after winning against Scotland 3-0 in the final Group C matchup. Japan ranked second in Group F after a 1-1 draw against Sweden.",
+        "end":  "2026-12-25T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T02:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Brazil takes on Norway at New York New Jersey Stadium in the World Cup Round of 16. Brazil secured a thrilling 2-1 win over Japan on Gabriel Martinelli\u0027s 96th-minute goal. Erling Haaland\u0027s 86th-minute strike led Norway past Cote d\u0027Ivoire 2-1.",
+        "end":  "2026-12-25T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T04:00:00.0000000",
+        "title":  "Women\u0027s Football Weekly",
+        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
+        "end":  "2026-12-25T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T04:30:00.0000000",
+        "title":  "The Best of CONCACAF Nations League 2024-25",
+        "desc":  "Highlights from the year in CONCACAF Nations League soccer.",
+        "end":  "2026-12-25T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T05:00:00.0000000",
+        "title":  "Summer of \u002794",
+        "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
+        "end":  "2026-12-25T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T07:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "The United States and Paraguay compete in the first match of Group D in the FIFA World Cup. Weston McKennie leads the United States squad while Paraguay features midfielder Diego Gomez. The United States plays at home in Los Angeles.",
+        "end":  "2026-12-25T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T09:00:00.0000000",
         "title":  "FIFA World Cup 2026",
         "desc":  "The United States faces Australia in a Group D match of the FIFA World Cup at Seattle Stadium. The U.S. comes off a 4-1 win against Paraguay where Folarin Balogun scored twice, while Australia enters after a 2-0 win behind a Nestory Irankunda strike.",
-        "end":  "2026-12-23T03:00:00.0000000"
+        "end":  "2026-12-25T11:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T03:00:00.0000000",
+        "start":  "2026-12-25T11:00:00.0000000",
         "title":  "FIFA World Cup 2026",
         "desc":  "USA meets Bosnia and Herzegovina in a Round of 32 game of the FIFA World Cup in San Francisco. USA finished first despite a 2-3 loss to TÃ¼rkiye in the final Group D match. Bosnia and Herzegovina ranked third in Group B after a 3-1 win over Qatar.",
-        "end":  "2026-12-23T05:00:00.0000000"
+        "end":  "2026-12-25T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T05:00:00.0000000",
+        "start":  "2026-12-25T13:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "A record 48 teams traveled to Qatar to take part in the 2025 Under-17 World Cup, with the expanded field affording more nations the chance to showcase their future stars.",
+        "end":  "2026-12-25T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T14:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The Round of 32 at the 2025 Under-17 World Cup was filled with surprises, including Argentina and holders Germany bidding farewell to the tournament.",
+        "end":  "2026-12-25T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T15:00:00.0000000",
         "title":  "FIFA World Cup 2026",
-        "desc":  "Mexico and South Africa compete in the first match of Group A in the FIFA World Cup. Mexico forward Julian Quinones scored 33 goals for Al Qadsiah. Oswin Appollis scored nine goals for the Orlando Pirates during the regular club season.",
-        "end":  "2026-12-23T07:00:00.0000000"
+        "desc":  "Argentina plays Switzerland in a Quarterfinals match of the FIFA World Cup at Kansas City Stadium. Argentina beat Egypt 3-2, with Lionel Messi scoring his eighth goal of the tournament. Switzerland beat Colombia 4-3 in a penalty shootout.",
+        "end":  "2026-12-25T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T07:00:00.0000000",
+        "start":  "2026-12-25T17:00:00.0000000",
         "title":  "FIFA World Cup 2026",
-        "desc":  "Mexico faces Korea Republic in a Group A match of the FIFA World Cup at Guadalajara Stadium. Mexico won 2-0 over South Africa featuring the season\u0027s first goalscorer Julian Quinones, while Korea beat Czechia 2-1 behind Hwang In-beom.",
-        "end":  "2026-12-23T09:00:00.0000000"
+        "desc":  "Argentina meets England in a semi-final match of the FIFA World Cup at Atlanta Stadium. Argentina overcame Switzerland 3-1; Lautaro MartÃ­nez scored the final goal to seal the win. Jude Bellingham scored a brace in England\u0027s 2-1 victory over Norway.",
+        "end":  "2026-12-25T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T09:00:00.0000000",
+        "start":  "2026-12-25T19:00:00.0000000",
         "title":  "FIFA World Cup 2026",
-        "desc":  "Czechia faces Mexico in a Group A match of the FIFA World Cup at Mexico City Stadium. Czechia comes off a 1-1 draw against South Africa where Michal Sadilek scored, while Mexico enters after a 1-0 win over South Korea where Luis Romo scored.",
-        "end":  "2026-12-23T11:00:00.0000000"
+        "desc":  "France faces Spain in a semi-final match of the FIFA World Cup at Dallas Stadium. France beat Morocco 2-0 behind Kylian Mbappe\u0027s opener, marking his eighth World Cup goal. Spain defeated Belgium 2-1 after Mikel Merino scored in the 88th minute.",
+        "end":  "2026-12-25T21:00:00.0000000"
     },
     {
-        "start":  "2026-12-23T11:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Prince Mohamed bin Fahd Stadium in Ad Dammam, Ash Sharqiyah, Saudi Arabia.",
-        "end":  "2026-12-23T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T13:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From King Saud University Stadium, in Saudi Arabia.",
-        "end":  "2026-12-23T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T15:00:00.0000000",
-        "title":  "Summer of \u002794",
-        "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
-        "end":  "2026-12-23T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T17:00:00.0000000",
-        "title":  "2026 FIFA U-17 World Cup",
-        "desc":  "From Ahmad Bin Ali Stadium in Doha, Qatar.",
-        "end":  "2026-12-23T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T19:00:00.0000000",
-        "title":  "Saudi League Soccer",
-        "desc":  "From Prince Faisal bin Fahd Stadium, in Saudi Arabia.",
-        "end":  "2026-12-23T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T21:00:00.0000000",
-        "title":  "Saudi League Soccer",
-        "desc":  "Alinma Stadium.",
-        "end":  "2026-12-23T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-23T23:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-24T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T01:00:00.0000000",
-        "title":  "2026 FIFA U-17 Women\u0027s World Cup",
-        "desc":  "Final.",
-        "end":  "2026-12-24T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T03:00:00.0000000",
-        "title":  "2026 FIFA U-20 Women\u0027s World Cup",
-        "desc":  "Final.",
-        "end":  "2026-12-24T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T05:00:00.0000000",
-        "title":  "The Best of CONCACAF Nations League 2024-25",
-        "desc":  "Highlights from the year in CONCACAF Nations League soccer.",
-        "end":  "2026-12-24T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T05:30:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-24T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T06:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-24T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T08:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Renzo Barbera Stadium in Palermo, Palermo, Italy.",
-        "end":  "2026-12-24T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T10:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Stadio Ciro Vigorito in Benevento, Italy.",
-        "end":  "2026-12-24T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T12:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Marcantonio Bentegodi Stadium in Verona, Veneto, Italy.",
-        "end":  "2026-12-24T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T14:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-24T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T16:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina faces Cabo Verde in a Round of 32 match of the FIFA World Cup at Miami Stadium. Cabo Verde finished second in Group H after a 0-0 draw with Saudi Arabia. Argentina ranked first following a 3-1 win over Jordan in their final Group J match.",
-        "end":  "2026-12-24T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T18:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina plays Egypt in a Round of 16 match of the FIFA World Cup at Atlanta Stadium. Argentina beat Cabo Verde 3-2 behind Lionel Messi\u0027s 20th World Cup goal, while Egypt defeated Australia 4-2 on penalties, sealed by Hossam Abdelmaguid.",
-        "end":  "2026-12-24T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T20:00:00.0000000",
+        "start":  "2026-12-25T21:00:00.0000000",
         "title":  "FIFA World Cup 2026",
         "desc":  "Argentina plays Spain in the Final match of the FIFA World Cup at New York New Jersey Stadium. Spain secured a 2-0 shutout over France to advance to the finals. Lionel Messi assisted the winning goal in Argentina\u0027s 2-1 victory over England.",
-        "end":  "2026-12-24T22:00:00.0000000"
+        "end":  "2026-12-25T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T22:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Mexico faces England in a Round of 16 match of the FIFA World Cup at Mexico City Stadium. Mexico defeated Ecuador 2-0 with goals scored by Raul Jimenez and Julian Quinones. England won against Congo DR 2-1 with both goals scored by Harry Kane.",
-        "end":  "2026-12-25T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T00:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Brazil and Japan meet in a Round of 32 game of the FIFA World Cup at Houston Stadium. Brazil ranked first after winning against Scotland 3-0 in the final Group C matchup. Japan ranked second in Group F after a 1-1 draw against Sweden.",
+        "start":  "2026-12-25T23:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "A record 48 teams traveled to Qatar to take part in the 2025 Under-17 World Cup, with the expanded field affording more nations the chance to showcase their future stars.",
         "end":  "2026-12-26T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T01:00:00.0000000",
-        "title":  "2026 FIFA U-17 Women\u0027s World Cup",
-        "desc":  "Final.",
-        "end":  "2026-12-24T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T03:00:00.0000000",
-        "title":  "2026 FIFA U-20 Women\u0027s World Cup",
-        "desc":  "Final.",
-        "end":  "2026-12-24T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T05:00:00.0000000",
-        "title":  "The Best of CONCACAF Nations League 2024-25",
-        "desc":  "Highlights from the year in CONCACAF Nations League soccer.",
-        "end":  "2026-12-24T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T05:30:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-24T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T06:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-24T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T08:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Renzo Barbera Stadium in Palermo, Palermo, Italy.",
-        "end":  "2026-12-24T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T10:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Stadio Ciro Vigorito in Benevento, Italy.",
-        "end":  "2026-12-24T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T12:00:00.0000000",
-        "title":  "Italian Serie B Soccer",
-        "desc":  "From Marcantonio Bentegodi Stadium in Verona, Veneto, Italy.",
-        "end":  "2026-12-24T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T14:00:00.0000000",
-        "title":  "Saudi Super Cup Soccer",
-        "desc":  "From Jaber Al-Ahmad International Stadium in Kuwait City.",
-        "end":  "2026-12-24T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T16:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina faces Cabo Verde in a Round of 32 match of the FIFA World Cup at Miami Stadium. Cabo Verde finished second in Group H after a 0-0 draw with Saudi Arabia. Argentina ranked first following a 3-1 win over Jordan in their final Group J match.",
-        "end":  "2026-12-24T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T18:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina plays Egypt in a Round of 16 match of the FIFA World Cup at Atlanta Stadium. Argentina beat Cabo Verde 3-2 behind Lionel Messi\u0027s 20th World Cup goal, while Egypt defeated Australia 4-2 on penalties, sealed by Hossam Abdelmaguid.",
-        "end":  "2026-12-24T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T20:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Argentina plays Spain in the Final match of the FIFA World Cup at New York New Jersey Stadium. Spain secured a 2-0 shutout over France to advance to the finals. Lionel Messi assisted the winning goal in Argentina\u0027s 2-1 victory over England.",
-        "end":  "2026-12-24T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T22:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Mexico faces England in a Round of 16 match of the FIFA World Cup at Mexico City Stadium. Mexico defeated Ecuador 2-0 with goals scored by Raul Jimenez and Julian Quinones. England won against Congo DR 2-1 with both goals scored by Harry Kane.",
-        "end":  "2026-12-25T00:00:00.0000000"
+        "start":  "2026-12-26T00:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The Round of 32 at the 2025 Under-17 World Cup was filled with surprises, including Argentina and holders Germany bidding farewell to the tournament.",
+        "end":  "2026-12-27T00:00:00.0000000"
     },
     {
         "start":  "2026-12-25T00:00:00.0000000",
@@ -261,36 +201,126 @@
         "start":  "2026-12-25T05:00:00.0000000",
         "title":  "Summer of \u002794",
         "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
+        "end":  "2026-12-25T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T07:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "The United States and Paraguay compete in the first match of Group D in the FIFA World Cup. Weston McKennie leads the United States squad while Paraguay features midfielder Diego Gomez. The United States plays at home in Los Angeles.",
+        "end":  "2026-12-25T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T09:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "The United States faces Australia in a Group D match of the FIFA World Cup at Seattle Stadium. The U.S. comes off a 4-1 win against Paraguay where Folarin Balogun scored twice, while Australia enters after a 2-0 win behind a Nestory Irankunda strike.",
+        "end":  "2026-12-25T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T11:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "USA meets Bosnia and Herzegovina in a Round of 32 game of the FIFA World Cup in San Francisco. USA finished first despite a 2-3 loss to TÃ¼rkiye in the final Group D match. Bosnia and Herzegovina ranked third in Group B after a 3-1 win over Qatar.",
+        "end":  "2026-12-25T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T13:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "A record 48 teams traveled to Qatar to take part in the 2025 Under-17 World Cup, with the expanded field affording more nations the chance to showcase their future stars.",
+        "end":  "2026-12-25T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T14:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The Round of 32 at the 2025 Under-17 World Cup was filled with surprises, including Argentina and holders Germany bidding farewell to the tournament.",
+        "end":  "2026-12-25T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T15:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina plays Switzerland in a Quarterfinals match of the FIFA World Cup at Kansas City Stadium. Argentina beat Egypt 3-2, with Lionel Messi scoring his eighth goal of the tournament. Switzerland beat Colombia 4-3 in a penalty shootout.",
+        "end":  "2026-12-25T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T17:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina meets England in a semi-final match of the FIFA World Cup at Atlanta Stadium. Argentina overcame Switzerland 3-1; Lautaro MartÃ­nez scored the final goal to seal the win. Jude Bellingham scored a brace in England\u0027s 2-1 victory over Norway.",
+        "end":  "2026-12-25T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T19:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "France faces Spain in a semi-final match of the FIFA World Cup at Dallas Stadium. France beat Morocco 2-0 behind Kylian Mbappe\u0027s opener, marking his eighth World Cup goal. Spain defeated Belgium 2-1 after Mikel Merino scored in the 88th minute.",
+        "end":  "2026-12-25T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T21:00:00.0000000",
+        "title":  "FIFA World Cup 2026",
+        "desc":  "Argentina plays Spain in the Final match of the FIFA World Cup at New York New Jersey Stadium. Spain secured a 2-0 shutout over France to advance to the finals. Lionel Messi assisted the winning goal in Argentina\u0027s 2-1 victory over England.",
+        "end":  "2026-12-25T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T23:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "A record 48 teams traveled to Qatar to take part in the 2025 Under-17 World Cup, with the expanded field affording more nations the chance to showcase their future stars.",
         "end":  "2026-12-26T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T00:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Brazil and Japan meet in a Round of 32 game of the FIFA World Cup at Houston Stadium. Brazil ranked first after winning against Scotland 3-0 in the final Group C matchup. Japan ranked second in Group F after a 1-1 draw against Sweden.",
-        "end":  "2026-12-25T02:00:00.0000000"
+        "start":  "2026-12-26T00:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The Round of 32 at the 2025 Under-17 World Cup was filled with surprises, including Argentina and holders Germany bidding farewell to the tournament.",
+        "end":  "2026-12-26T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T02:00:00.0000000",
-        "title":  "FIFA World Cup 2026",
-        "desc":  "Brazil takes on Norway at New York New Jersey Stadium in the World Cup Round of 16. Brazil secured a thrilling 2-1 win over Japan on Gabriel Martinelli\u0027s 96th-minute goal. Erling Haaland\u0027s 86th-minute strike led Norway past Cote d\u0027Ivoire 2-1.",
-        "end":  "2026-12-25T04:00:00.0000000"
+        "start":  "2026-12-26T01:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The knockout rounds at the 2025 Under-17 World Cup provided no shortage of drama with teams like Japan and Mexico forging a bond that will last a lifetime.",
+        "end":  "2026-12-26T02:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T04:00:00.0000000",
-        "title":  "Women\u0027s Football Weekly",
-        "desc":  "Highlights and all the action from the top division of women\u0027s football leagues in Italy, Germany and the Netherlands.",
-        "end":  "2026-12-25T04:30:00.0000000"
+        "start":  "2026-12-26T02:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "Italy, Austria, Brazil and Portugal all overcame obstacles to reach the semifinals of the 2025 Under-17 World Cup; and in the end, the Portuguese were the last ones standing.",
+        "end":  "2026-12-26T03:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T04:30:00.0000000",
-        "title":  "The Best of CONCACAF Nations League 2024-25",
-        "desc":  "Highlights from the year in CONCACAF Nations League soccer.",
-        "end":  "2026-12-25T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T05:00:00.0000000",
+        "start":  "2026-12-26T03:00:00.0000000",
         "title":  "Summer of \u002794",
         "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
-        "end":  "2026-12-26T00:00:00.0000000"
+        "end":  "2026-12-26T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T05:00:00.0000000",
+        "title":  "Real Kashmir FC",
+        "desc":  "Davie Robertson, former Aberdeen, Rangers and Leeds United stalwart, is a long way from home; he\u0027s the new manager of Real Kashmir FC, and he\u0027s left behind his wife and a luxury lifestyle he earned from football, to live in a shared house in India.",
+        "end":  "2026-12-27T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T00:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The Round of 32 at the 2025 Under-17 World Cup was filled with surprises, including Argentina and holders Germany bidding farewell to the tournament.",
+        "end":  "2026-12-26T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T01:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "The knockout rounds at the 2025 Under-17 World Cup provided no shortage of drama with teams like Japan and Mexico forging a bond that will last a lifetime.",
+        "end":  "2026-12-26T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T02:00:00.0000000",
+        "title":  "FIFA U-17 World Cup Qatar 2025",
+        "desc":  "Italy, Austria, Brazil and Portugal all overcame obstacles to reach the semifinals of the 2025 Under-17 World Cup; and in the end, the Portuguese were the last ones standing.",
+        "end":  "2026-12-26T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T03:00:00.0000000",
+        "title":  "Summer of \u002794",
+        "desc":  "Chronicling the rise of the U.S. Men\u0027s National Soccer Team\u0027s ahead of the 1994 FIFA World Cup.",
+        "end":  "2026-12-26T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T05:00:00.0000000",
+        "title":  "Real Kashmir FC",
+        "desc":  "Davie Robertson, former Aberdeen, Rangers and Leeds United stalwart, is a long way from home; he\u0027s the new manager of Real Kashmir FC, and he\u0027s left behind his wife and a luxury lifestyle he earned from football, to live in a shared house in India.",
+        "end":  "2026-12-27T00:00:00.0000000"
     }
 ]
