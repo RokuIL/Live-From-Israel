@@ -1,440 +1,668 @@
 [
     {
-        "start":  "2026-12-24T00:00:00.0000000",
+        "start":  "2026-12-25T00:00:00.0000000",
         "title":  "Jeopardy!",
         "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-24T00:30:00.0000000"
+        "end":  "2026-12-25T00:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T00:30:00.0000000",
+        "start":  "2026-12-25T00:30:00.0000000",
         "title":  "Wheel of Fortune",
         "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-24T01:00:00.0000000"
+        "end":  "2026-12-25T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T01:00:00.0000000",
-        "title":  "Shifting Gears",
-        "desc":  "Matt\u0027s plan to prove he\u0027s the better driving teacher hits a snag when he learns his license is expired; Riley\u0027s two worlds collide as she struggles to keep both her business and family afloat.",
-        "end":  "2026-12-24T01:30:00.0000000"
+        "start":  "2026-12-25T01:00:00.0000000",
+        "title":  "Mickey\u0027s Home Alone",
+        "desc":  "Mickey\u0027s Christmas plans change when Minnie gifts Ice Palace tickets; left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them.",
+        "end":  "2026-12-25T01:36:00.0000000"
     },
     {
-        "start":  "2026-12-24T01:30:00.0000000",
-        "title":  "Shifting Gears",
-        "desc":  "This holiday season, the Parkers discover that romance isn\u0027t always a smooth ride as Matt and Eve are on thin ice; Gabe enlists Riley to help Amelie impress his mom; Carter seeks help with his promposal.",
-        "end":  "2026-12-24T02:00:00.0000000"
+        "start":  "2026-12-25T01:36:00.0000000",
+        "title":  "Home Alone",
+        "desc":  "When bratty 8-year-old Kevin McCallister acts out the night before a family trip to Paris, his mother makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men plan to rob the McCallister residence, and that he alon",
+        "end":  "2026-12-25T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T02:00:00.0000000",
-        "title":  "The Santa Clause",
-        "desc":  "Divorced dad Scott (Tim Allen) has custody of his son (Eric Lloyd) on Christmas Eve. After he accidentally kills a man in a Santa suit, they are magically transported to the North Pole, where an elf explains that Scott must take Santa\u0027s place before the next Christmas arrives. Scott thinks he\u0027s dreaming, but over the next several months he gains weight and grows an inexplicably white beard. Maybe ",
-        "end":  "2026-12-24T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T04:00:00.0000000",
+        "start":  "2026-12-25T04:00:00.0000000",
         "title":  "Eyewitness News at 11",
         "desc":  "Breaking news.",
-        "end":  "2026-12-24T04:35:00.0000000"
+        "end":  "2026-12-25T04:35:00.0000000"
     },
     {
-        "start":  "2026-12-24T04:35:00.0000000",
+        "start":  "2026-12-25T04:35:00.0000000",
         "title":  "Jimmy Kimmel Live!",
-        "desc":  "Actor Mark Wahlberg; actor Lamorne Morris; Chrissi Poland sits in with The Cletones.",
-        "end":  "2026-12-24T05:37:00.0000000"
+        "desc":  "Actress Florence Pugh; actor Yahya Abdul-Mateen II; Lizzy McAlpine performs; Lucy Woodward sits in with The Cletones.",
+        "end":  "2026-12-25T05:37:00.0000000"
     },
     {
-        "start":  "2026-12-24T05:37:00.0000000",
+        "start":  "2026-12-25T05:37:00.0000000",
         "title":  "Nightline",
         "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
-        "end":  "2026-12-24T06:06:00.0000000"
+        "end":  "2026-12-25T06:06:00.0000000"
     },
     {
-        "start":  "2026-12-24T06:06:00.0000000",
+        "start":  "2026-12-25T06:06:00.0000000",
         "title":  "ABC World News Tonight With David Muir",
         "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-24T06:36:00.0000000"
+        "end":  "2026-12-25T06:36:00.0000000"
     },
     {
-        "start":  "2026-12-24T06:36:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Salma Hayek Pinault; Andy Cohen; Hoon Lee; Andrea Arden tells how to socialize a dog.",
-        "end":  "2026-12-24T07:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T07:36:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-24T08:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T08:06:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "Ina Garten (cookbook \"Simply Ina\").",
-        "end":  "2026-12-24T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-24T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-24T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-24T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Brian Stokes Mitchell performs; actress Emmy Rossum; actress Zazie Beetz; Christmas Cookies with chef Christina Tosi; Countdown to Christmas: Lori\u0027s Workshop with Lori Bergamotto.",
-        "end":  "2026-12-24T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T14:00:00.0000000",
+        "start":  "2026-12-25T06:36:00.0000000",
         "title":  "Live with Kelly and Mark",
         "desc":  "Sylvester Stallone; Liev Schreiber; Anna Camp; Lauren Alaina performs.",
-        "end":  "2026-12-24T15:00:00.0000000"
+        "end":  "2026-12-25T07:36:00.0000000"
     },
     {
-        "start":  "2026-12-24T15:00:00.0000000",
-        "title":  "Eyewitness News Mornings at 10",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-24T16:00:00.0000000"
+        "start":  "2026-12-25T07:36:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-25T08:06:00.0000000"
     },
     {
-        "start":  "2026-12-24T16:00:00.0000000",
-        "title":  "The View",
-        "desc":  "Celebrating Whoopi\u0027s birthday; Whoopi\u0027s Favorite Things.",
-        "end":  "2026-12-24T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T17:00:00.0000000",
-        "title":  "Eyewitness News at Noon",
-        "desc":  "Midday news update.",
-        "end":  "2026-12-24T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T18:00:00.0000000",
-        "title":  "GMA3",
-        "desc":  "Singer and actor Brian Stokes Mitchell; Christmas Cookies with chef Christina Tosi; Countdown to Christmas with Lori Bergamotto.",
-        "end":  "2026-12-24T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-24T19:00:00.0000000",
+        "start":  "2026-12-25T08:06:00.0000000",
         "title":  "Tamron Hall",
         "desc":  "A five-year-old music prodigy; a three-year-old basketball phenom; a young brother-and-sister cooking duo; a seven-year-old lyra hoop dancer.",
-        "end":  "2026-12-24T20:00:00.0000000"
+        "end":  "2026-12-25T09:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T20:00:00.0000000",
-        "title":  "General Hospital",
-        "desc":  "Valentin accepts his fate; Brennan bargains with Willow; Dante defends \"Nathan\"; Tracy and Michael see eye-to-eye; Cullum gets new intel.",
-        "end":  "2026-12-24T21:00:00.0000000"
+        "start":  "2026-12-25T09:00:00.0000000",
+        "title":  "Good Morning America First Look",
+        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
+        "end":  "2026-12-25T09:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T21:00:00.0000000",
-        "title":  "Eyewitness News First at 4",
-        "desc":  "Local and regional news coverage.",
-        "end":  "2026-12-24T22:00:00.0000000"
+        "start":  "2026-12-25T09:30:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-25T11:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T22:00:00.0000000",
+        "start":  "2026-12-25T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-25T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T12:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Football analyst Mike Tannenbaum; NBA Players Giving Back with Will Reeve; Christmas Presents Action Plan with Becky Worley.",
+        "end":  "2026-12-25T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T14:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "John Stamos stops by; The Radio City Rockettes perform; TV personality Steve Patterson; Train performs.",
+        "end":  "2026-12-25T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T15:00:00.0000000",
+        "title":  "Disney Parks Magical Christmas Day Parade",
+        "desc":  "Disney\u0027s annual celebration returns with magical star-studded performances from Walt Disney World Resort in Florida and Disneyland Resort in California.",
+        "end":  "2026-12-25T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T17:00:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Knicks host the Spurs in NBA regular-season play at Madison Square Garden. Months after the Knicks beat the Spurs in the NBA Championship, the two sides meet again on Christmas Day at MSG.",
+        "end":  "2026-12-25T19:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T19:30:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Celtics host the Heat in NBA regular-season play at TD Garden. Boston have won four straight meetings against Miami, including a 147-129 victory in April, as the Heat arrive on Christmas Day looking to end the run.",
+        "end":  "2026-12-25T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-25T22:00:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Lakers host the 76ers in NBA regular-season play at Crypto.com Arena. Los Angeles have won four of the last five meetings between these sides, including a 119-115 decision at this venue in February.",
+        "end":  "2026-12-26T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T00:30:00.0000000",
+        "title":  "Live: Inside the NBA",
+        "desc":  "This Emmy Award-winning studio show, which airs following NBA telecasts on ESPN, is hosted by Ernie Johnson, with analysis from Hall of Famer Charles Barkley and NBA champions Kenny Smith and Shaquille O\u0027Neal. It\u0027s a mix of highlights, interviews and hijinks, notably the verbal sparring sessions between the outspoken Barkley and his straight man, Smith. The show also welcomes various guest analyst",
+        "end":  "2026-12-26T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T01:00:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Timberwolves host the Thunder in NBA regular-season play at Target Center. The top-ranked Thunder visit a Minnesota side that beat them, 113-106, in Oklahoma City last month.",
+        "end":  "2026-12-26T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T03:30:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Golden State Warriors host the Denver Nuggets in NBA regular-season play at Chase Center. Golden State have won their last two meetings with Denver, including a 142-117 victory at Chase Center on Dec. 10.",
+        "end":  "2026-12-26T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T06:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "John Stamos stops by; The Radio City Rockettes perform; TV personality Steve Patterson; Train performs.",
+        "end":  "2026-12-26T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T07:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T07:30:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T08:00:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-26T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T08:30:00.0000000",
+        "title":  "Beautiful Homes \u0026 Great Estates",
+        "desc":  "Malibu\u0027s Villa Esmeralda estate features coastal scenic views and meticulously curated architecture.",
+        "end":  "2026-12-26T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T09:00:00.0000000",
+        "title":  "Wildlife Nation With Jeff Corwin",
+        "desc":  "Combatting invasive species with a specially trained detection dog; the Miccosukee Tribe\u0027s wildlife experts uncover challenges in the lives of alligators; a nocturnal encounter with a hammerhead shark.",
+        "end":  "2026-12-26T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T09:30:00.0000000",
+        "title":  "Sports Stars of Tomorrow",
+        "desc":  "Profiles of the top rookie, college and high-school talent in sports; athletes share their experiences, advice and personal impressions of the road to stardom.",
+        "end":  "2026-12-26T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T10:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T10:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-26T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-26T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
+        "end":  "2026-12-26T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T14:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-26T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T15:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Football analyst Roddy Jones; travel expert Katy Nastro; financial expert Nicole Lapin.",
+        "end":  "2026-12-26T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T16:00:00.0000000",
+        "title":  "Jeff Corwin: Southern Wild",
+        "desc":  "Jeff celebrates the veterinarians, conservationists, teachers and students working to protect North Carolina\u0027s wildlife; returning the tangerine darter to the Swannanoa River; conservationists in training at the Elk Valley Preserve; the May Wildlife Rehabilitation Center.",
+        "end":  "2026-12-26T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T16:30:00.0000000",
+        "title":  "The Champion\u0027s Edge with Bonnie Bernstein",
+        "desc":  "UNC field hockey coach Erin Matson; marketing executive Vanessa Wallace; Olympian-turned sports medicine specialist Dr. Seun Adigun; entrepreneur and cancer thriver Elissa Kalver.",
+        "end":  "2026-12-26T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T17:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Northwestern Wildcats and the Virginia Cavaliers football teams meet in the Bad Boy Mowers Pinstripe Bowl at Yankee Stadium. Virginia enters riding a three-game win streak, while Northwestern defeated Illinois 31-17 and snapped a four-game skid.",
+        "end":  "2026-12-26T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T20:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Illinois Fighting Illini (6-6) face the North Carolina Tar Heels (6-6) at Bank of America Stadium in the Duke\u0027s Mayo Bowl. Illinois enters on a three-game skid with Aidan Laughery, while North Carolina beat NC State 35-6 behind Travis Burgess.",
+        "end":  "2026-12-27T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T00:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-28T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T00:30:00.0000000",
+        "title":  "Live: Inside the NBA",
+        "desc":  "This Emmy Award-winning studio show, which airs following NBA telecasts on ESPN, is hosted by Ernie Johnson, with analysis from Hall of Famer Charles Barkley and NBA champions Kenny Smith and Shaquille O\u0027Neal. It\u0027s a mix of highlights, interviews and hijinks, notably the verbal sparring sessions between the outspoken Barkley and his straight man, Smith. The show also welcomes various guest analyst",
+        "end":  "2026-12-26T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T01:00:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Timberwolves host the Thunder in NBA regular-season play at Target Center. The top-ranked Thunder visit a Minnesota side that beat them, 113-106, in Oklahoma City last month.",
+        "end":  "2026-12-26T03:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T03:30:00.0000000",
+        "title":  "Live: NBA Basketball",
+        "desc":  "The Golden State Warriors host the Denver Nuggets in NBA regular-season play at Chase Center. Golden State have won their last two meetings with Denver, including a 142-117 victory at Chase Center on Dec. 10.",
+        "end":  "2026-12-26T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T06:00:00.0000000",
+        "title":  "Live with Kelly and Mark",
+        "desc":  "John Stamos stops by; The Radio City Rockettes perform; TV personality Steve Patterson; Train performs.",
+        "end":  "2026-12-26T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T07:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T07:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T07:30:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T08:00:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-26T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T08:30:00.0000000",
+        "title":  "Beautiful Homes \u0026 Great Estates",
+        "desc":  "Malibu\u0027s Villa Esmeralda estate features coastal scenic views and meticulously curated architecture.",
+        "end":  "2026-12-26T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T09:00:00.0000000",
+        "title":  "Wildlife Nation With Jeff Corwin",
+        "desc":  "Combatting invasive species with a specially trained detection dog; the Miccosukee Tribe\u0027s wildlife experts uncover challenges in the lives of alligators; a nocturnal encounter with a hammerhead shark.",
+        "end":  "2026-12-26T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T09:30:00.0000000",
+        "title":  "Sports Stars of Tomorrow",
+        "desc":  "Profiles of the top rookie, college and high-school talent in sports; athletes share their experiences, advice and personal impressions of the road to stardom.",
+        "end":  "2026-12-26T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T10:00:00.0000000",
+        "title":  "Jeopardy!",
+        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
+        "end":  "2026-12-26T10:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T10:30:00.0000000",
+        "title":  "Wheel of Fortune",
+        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
+        "end":  "2026-12-26T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T11:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-26T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Early morning news and entertainment program that covers important issues with key figures from around the world and a wide spectrum of topics, including medicine, finance, consumer issues, computer technology, education and gardening.",
+        "end":  "2026-12-26T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T14:00:00.0000000",
+        "title":  "Eyewitness News This Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-26T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T15:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Football analyst Roddy Jones; travel expert Katy Nastro; financial expert Nicole Lapin.",
+        "end":  "2026-12-26T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T16:00:00.0000000",
+        "title":  "Jeff Corwin: Southern Wild",
+        "desc":  "Jeff celebrates the veterinarians, conservationists, teachers and students working to protect North Carolina\u0027s wildlife; returning the tangerine darter to the Swannanoa River; conservationists in training at the Elk Valley Preserve; the May Wildlife Rehabilitation Center.",
+        "end":  "2026-12-26T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T16:30:00.0000000",
+        "title":  "The Champion\u0027s Edge with Bonnie Bernstein",
+        "desc":  "UNC field hockey coach Erin Matson; marketing executive Vanessa Wallace; Olympian-turned sports medicine specialist Dr. Seun Adigun; entrepreneur and cancer thriver Elissa Kalver.",
+        "end":  "2026-12-26T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T17:00:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Northwestern Wildcats and the Virginia Cavaliers football teams meet in the Bad Boy Mowers Pinstripe Bowl at Yankee Stadium. Virginia enters riding a three-game win streak, while Northwestern defeated Illinois 31-17 and snapped a four-game skid.",
+        "end":  "2026-12-26T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-26T20:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Illinois Fighting Illini (6-6) face the North Carolina Tar Heels (6-6) at Bank of America Stadium in the Duke\u0027s Mayo Bowl. Illinois enters on a three-game skid with Aidan Laughery, while North Carolina beat NC State 35-6 behind Travis Burgess.",
+        "end":  "2026-12-27T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T00:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-27T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T00:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Minnesota Golden Gophers (6-6) face the UCF Knights (6-6) at Mountain America Stadium in the Cactus Bowl. Minnesota enters after a 28-5 road loss to Wisconsin, while UCF enters with Alonza Barnett III after a 47-28 road loss to Colorado.",
+        "end":  "2026-12-27T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T04:00:00.0000000",
+        "title":  "Eyewitness News at 11",
+        "desc":  "Breaking news.",
+        "end":  "2026-12-27T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T05:00:00.0000000",
+        "title":  "9-1-1",
+        "desc":  "Following an earthquake, the 118 races to the scene of several unusual fires and must figure out their cause before anyone else is hurt.",
+        "end":  "2026-12-27T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T06:00:00.0000000",
+        "title":  "9-1-1",
+        "desc":  "The 118, still reeling from their recent loss, is dispatched to a mass casualty event after a high-rise apartment building collapses; Athena and Chimney have to work together to save a familiar face.",
+        "end":  "2026-12-27T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T07:00:00.0000000",
+        "title":  "Fast: Home Rescue",
+        "desc":  "Tre and Cierra Boston rescue a house in Trumann, Arkansas after it was badly damaged by an EF2 Tornado; with only five days to pull it off, they transform the property into a homesteaders ranch themed home.",
+        "end":  "2026-12-27T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T08:00:00.0000000",
+        "title":  "Beautiful Homes \u0026 Great Estates",
+        "desc":  "Malibu\u0027s Villa Esmeralda estate features coastal scenic views and meticulously curated architecture.",
+        "end":  "2026-12-27T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T08:30:00.0000000",
+        "title":  "The American Athlete",
+        "desc":  "WSL surfer Kirra Pinkerton; Olympic dressage rider Sabine Schut-Kery; water polo player Chase Dodd.",
+        "end":  "2026-12-27T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T09:00:00.0000000",
+        "title":  "She\u0027s in the Game",
+        "desc":  "Meet the next generation of superstar female athletes around the country as we go behind the scenes to shine the light on them and their interests off the field, along with catching up with the female legends who paved the way for all this growth.",
+        "end":  "2026-12-27T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T09:30:00.0000000",
+        "title":  "Small Town Big Deal",
+        "desc":  "Comic Jeff Foxworthy\u0027s antics and his messages from the heart; Jann and Rodney talk about the real meaning of Christmas.",
+        "end":  "2026-12-27T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T10:00:00.0000000",
+        "title":  "Gospel Superfest Holiday Jam",
+        "desc":  "Host Clifton Davis welcomes performers Mary Mary, the Mighty Clouds of Joy, Dorothy Norwood and others.",
+        "end":  "2026-12-27T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T11:00:00.0000000",
+        "title":  "Eyewitness News Sunday Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-27T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Football analyst Herm Edwards.",
+        "end":  "2026-12-27T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T14:00:00.0000000",
+        "title":  "Eyewitness News Sunday Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-27T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T15:00:00.0000000",
+        "title":  "This Week With George Stephanopoulos",
+        "desc":  "Nobel laureate Geoffrey Hinton; consumer and environmental activist Erin Brockovich; Sen. Bernie Sanders (I-Vt.); cybersecurity expert Nicole Perlroth.",
+        "end":  "2026-12-27T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T16:00:00.0000000",
+        "title":  "Hearts of Heroes",
+        "desc":  "With only minutes to locate an unconscious man trapped inside a raging house fire, first responders face a race against time; as a tornado strikes, firefighters must overcome the devastation of their own station to lend aid to a community.",
+        "end":  "2026-12-27T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T16:30:00.0000000",
+        "title":  "Home for Good",
+        "desc":  "Art and the team work to say thank you to two Marine Corps veterans by providing them with valuable spaces in their home to unwind and decompress.",
+        "end":  "2026-12-27T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T17:00:00.0000000",
+        "title":  "2026 AKC National Championship Dog Show",
+        "desc":  "Witness the year\u0027s premier canine event as the AKC National Championship Dog Show brings together the world\u0027s finest dogs. Stunning breeds, expert judges and the quest for the coveted title of National Champion.",
+        "end":  "2026-12-27T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T20:00:00.0000000",
+        "title":  "Live: TGL Golf",
+        "desc":  "TGL presented by SoFi is a golf league developed by Tiger Woods and Rory McIlroy incorporating the latest in technology. Teams of top players from the PGA TOUR compete from inside the SoFi Center in Florida.",
+        "end":  "2026-12-27T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T22:00:00.0000000",
         "title":  "Eyewitness News at 5",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-24T23:00:00.0000000"
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-27T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-24T23:00:00.0000000",
+        "start":  "2026-12-27T23:00:00.0000000",
         "title":  "Eyewitness News at 6",
         "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-24T23:30:00.0000000"
+        "end":  "2026-12-27T23:30:00.0000000"
     },
     {
-        "start":  "2026-12-24T23:30:00.0000000",
+        "start":  "2026-12-27T23:30:00.0000000",
         "title":  "ABC World News Tonight With David Muir",
         "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-25T00:00:00.0000000"
+        "end":  "2026-12-28T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-25T00:30:00.0000000"
+        "start":  "2026-12-28T00:00:00.0000000",
+        "title":  "America\u0027s Champion Dogs",
+        "desc":  "Jesse Palmer hosts a behind-the-scenes look at the American Kennel Club National Championship as seven extraordinary dogs compete for Best in Show, offering a glimpse into the personalities, heartwarming stories and unforgettable moments behind America\u0027s top show dogs.",
+        "end":  "2026-12-29T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T00:30:00.0000000",
-        "title":  "Wheel of Fortune",
-        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-25T01:00:00.0000000"
+        "start":  "2026-12-27T00:00:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "All the latest news and analysis from the world of college football.",
+        "end":  "2026-12-27T00:30:00.0000000"
     },
     {
-        "start":  "2026-12-25T01:00:00.0000000",
-        "title":  "Mickey\u0027s Home Alone",
-        "desc":  "Mickey\u0027s Christmas plans change when Minnie gifts Ice Palace tickets; left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them.",
-        "end":  "2026-12-25T01:36:00.0000000"
+        "start":  "2026-12-27T00:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Minnesota Golden Gophers (6-6) face the UCF Knights (6-6) at Mountain America Stadium in the Cactus Bowl. Minnesota enters after a 28-5 road loss to Wisconsin, while UCF enters with Alonza Barnett III after a 47-28 road loss to Colorado.",
+        "end":  "2026-12-27T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T01:36:00.0000000",
-        "title":  "Home Alone",
-        "desc":  "When bratty 8-year-old Kevin McCallister acts out the night before a family trip to Paris, his mother makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men plan to rob the McCallister residence, and that he alon",
-        "end":  "2026-12-25T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T04:00:00.0000000",
+        "start":  "2026-12-27T04:00:00.0000000",
         "title":  "Eyewitness News at 11",
         "desc":  "Breaking news.",
-        "end":  "2026-12-25T04:35:00.0000000"
+        "end":  "2026-12-27T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T04:35:00.0000000",
-        "title":  "Jimmy Kimmel Live!",
-        "desc":  "Actress Florence Pugh; actor Yahya Abdul-Mateen II; Lizzy McAlpine performs; Lucy Woodward sits in with The Cletones.",
-        "end":  "2026-12-25T05:37:00.0000000"
+        "start":  "2026-12-27T05:00:00.0000000",
+        "title":  "9-1-1",
+        "desc":  "Following an earthquake, the 118 races to the scene of several unusual fires and must figure out their cause before anyone else is hurt.",
+        "end":  "2026-12-27T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T05:37:00.0000000",
-        "title":  "Nightline",
-        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
-        "end":  "2026-12-25T06:06:00.0000000"
+        "start":  "2026-12-27T06:00:00.0000000",
+        "title":  "9-1-1",
+        "desc":  "The 118, still reeling from their recent loss, is dispatched to a mass casualty event after a high-rise apartment building collapses; Athena and Chimney have to work together to save a familiar face.",
+        "end":  "2026-12-27T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T06:06:00.0000000",
+        "start":  "2026-12-27T07:00:00.0000000",
+        "title":  "Fast: Home Rescue",
+        "desc":  "Tre and Cierra Boston rescue a house in Trumann, Arkansas after it was badly damaged by an EF2 Tornado; with only five days to pull it off, they transform the property into a homesteaders ranch themed home.",
+        "end":  "2026-12-27T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T08:00:00.0000000",
+        "title":  "Beautiful Homes \u0026 Great Estates",
+        "desc":  "Malibu\u0027s Villa Esmeralda estate features coastal scenic views and meticulously curated architecture.",
+        "end":  "2026-12-27T08:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T08:30:00.0000000",
+        "title":  "The American Athlete",
+        "desc":  "WSL surfer Kirra Pinkerton; Olympic dressage rider Sabine Schut-Kery; water polo player Chase Dodd.",
+        "end":  "2026-12-27T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T09:00:00.0000000",
+        "title":  "She\u0027s in the Game",
+        "desc":  "Meet the next generation of superstar female athletes around the country as we go behind the scenes to shine the light on them and their interests off the field, along with catching up with the female legends who paved the way for all this growth.",
+        "end":  "2026-12-27T09:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T09:30:00.0000000",
+        "title":  "Small Town Big Deal",
+        "desc":  "Comic Jeff Foxworthy\u0027s antics and his messages from the heart; Jann and Rodney talk about the real meaning of Christmas.",
+        "end":  "2026-12-27T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T10:00:00.0000000",
+        "title":  "Gospel Superfest Holiday Jam",
+        "desc":  "Host Clifton Davis welcomes performers Mary Mary, the Mighty Clouds of Joy, Dorothy Norwood and others.",
+        "end":  "2026-12-27T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T11:00:00.0000000",
+        "title":  "Eyewitness News Sunday Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-27T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T13:00:00.0000000",
+        "title":  "Good Morning America",
+        "desc":  "Football analyst Herm Edwards.",
+        "end":  "2026-12-27T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T14:00:00.0000000",
+        "title":  "Eyewitness News Sunday Morning",
+        "desc":  "News coverage to start the day.",
+        "end":  "2026-12-27T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T15:00:00.0000000",
+        "title":  "This Week With George Stephanopoulos",
+        "desc":  "Nobel laureate Geoffrey Hinton; consumer and environmental activist Erin Brockovich; Sen. Bernie Sanders (I-Vt.); cybersecurity expert Nicole Perlroth.",
+        "end":  "2026-12-27T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T16:00:00.0000000",
+        "title":  "Hearts of Heroes",
+        "desc":  "With only minutes to locate an unconscious man trapped inside a raging house fire, first responders face a race against time; as a tornado strikes, firefighters must overcome the devastation of their own station to lend aid to a community.",
+        "end":  "2026-12-27T16:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T16:30:00.0000000",
+        "title":  "Home for Good",
+        "desc":  "Art and the team work to say thank you to two Marine Corps veterans by providing them with valuable spaces in their home to unwind and decompress.",
+        "end":  "2026-12-27T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T17:00:00.0000000",
+        "title":  "2026 AKC National Championship Dog Show",
+        "desc":  "Witness the year\u0027s premier canine event as the AKC National Championship Dog Show brings together the world\u0027s finest dogs. Stunning breeds, expert judges and the quest for the coveted title of National Champion.",
+        "end":  "2026-12-27T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T20:00:00.0000000",
+        "title":  "Live: TGL Golf",
+        "desc":  "TGL presented by SoFi is a golf league developed by Tiger Woods and Rory McIlroy incorporating the latest in technology. Teams of top players from the PGA TOUR compete from inside the SoFi Center in Florida.",
+        "end":  "2026-12-27T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T22:00:00.0000000",
+        "title":  "Eyewitness News at 5",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-27T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T23:00:00.0000000",
+        "title":  "Eyewitness News at 6",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2026-12-27T23:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-27T23:30:00.0000000",
         "title":  "ABC World News Tonight With David Muir",
         "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-25T06:36:00.0000000"
+        "end":  "2026-12-28T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T06:36:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Sylvester Stallone; Liev Schreiber; Anna Camp; Lauren Alaina performs.",
-        "end":  "2026-12-25T07:36:00.0000000"
+        "start":  "2026-12-28T00:00:00.0000000",
+        "title":  "America\u0027s Champion Dogs",
+        "desc":  "Jesse Palmer hosts a behind-the-scenes look at the American Kennel Club National Championship as seven extraordinary dogs compete for Best in Show, offering a glimpse into the personalities, heartwarming stories and unforgettable moments behind America\u0027s top show dogs.",
+        "end":  "2026-12-28T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T07:36:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-25T08:06:00.0000000"
+        "start":  "2026-12-28T01:00:00.0000000",
+        "title":  "America\u0027s Funniest Home Videos",
+        "desc":  "Influencers encounter hilarious mishaps, including a makeup tutorial vlogger who accidentally swallows a bug mid-sentence; birthday blunders; a man and his dogs narrowly dodge a bear on the chase.",
+        "end":  "2026-12-28T01:32:00.0000000"
     },
     {
-        "start":  "2026-12-25T08:06:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "A five-year-old music prodigy; a three-year-old basketball phenom; a young brother-and-sister cooking duo; a seven-year-old lyra hoop dancer.",
-        "end":  "2026-12-25T09:00:00.0000000"
+        "start":  "2026-12-28T01:32:00.0000000",
+        "title":  "Mufasa: The Lion King",
+        "desc":  "Lost and alone, orphaned cub Mufasa meets a sympathetic lion named Taka, the heir to a royal bloodline. The chance meeting sets in motion an expansive journey of an extraordinary group of misfits searching for their destinies.",
+        "end":  "2026-12-28T04:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-25T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-25T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-25T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Football analyst Mike Tannenbaum; NBA Players Giving Back with Will Reeve; Christmas Presents Action Plan with Becky Worley.",
-        "end":  "2026-12-25T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T14:00:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "John Stamos stops by; The Radio City Rockettes perform; TV personality Steve Patterson; Train performs.",
-        "end":  "2026-12-25T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T15:00:00.0000000",
-        "title":  "Disney Parks Magical Christmas Day Parade",
-        "desc":  "Disney\u0027s annual celebration returns with magical star-studded performances from Walt Disney World Resort in Florida and Disneyland Resort in California.",
-        "end":  "2026-12-25T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T17:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Knicks host the Spurs in NBA regular-season play at Madison Square Garden. Months after the Knicks beat the Spurs in the NBA Championship, the two sides meet again on Christmas Day at MSG.",
-        "end":  "2026-12-25T19:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T19:30:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Celtics host the Heat in NBA regular-season play at TD Garden. Boston have won four straight meetings against Miami, including a 147-129 victory in April, as the Heat arrive on Christmas Day looking to end the run.",
-        "end":  "2026-12-25T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T22:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Lakers host the 76ers in NBA regular-season play at Crypto.com Arena. Los Angeles have won four of the last five meetings between these sides, including a 119-115 decision at this venue in February.",
-        "end":  "2026-12-26T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T00:00:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-25T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T00:30:00.0000000",
-        "title":  "Wheel of Fortune",
-        "desc":  "In a classic game-show version of \"Hangman,\" contestants solve word puzzles for cash and prizes.",
-        "end":  "2026-12-25T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T01:00:00.0000000",
-        "title":  "Mickey\u0027s Home Alone",
-        "desc":  "Mickey\u0027s Christmas plans change when Minnie gifts Ice Palace tickets; left behind in the rush, Mickey and Pluto defend their home from a raccoon and weasel eyeing their holiday feast, while Minnie races back to reunite with them.",
-        "end":  "2026-12-25T01:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T01:36:00.0000000",
-        "title":  "Home Alone",
-        "desc":  "When bratty 8-year-old Kevin McCallister acts out the night before a family trip to Paris, his mother makes him sleep in the attic. After the McCallisters mistakenly leave for the airport without Kevin, he awakens to an empty house and assumes his wish to have no family has come true. But his excitement sours when he realizes that two con men plan to rob the McCallister residence, and that he alon",
-        "end":  "2026-12-25T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T04:00:00.0000000",
+        "start":  "2026-12-28T04:00:00.0000000",
         "title":  "Eyewitness News at 11",
         "desc":  "Breaking news.",
-        "end":  "2026-12-25T04:35:00.0000000"
+        "end":  "2026-12-28T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-25T04:35:00.0000000",
-        "title":  "Jimmy Kimmel Live!",
-        "desc":  "Actress Florence Pugh; actor Yahya Abdul-Mateen II; Lizzy McAlpine performs; Lucy Woodward sits in with The Cletones.",
-        "end":  "2026-12-25T05:37:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T05:37:00.0000000",
-        "title":  "Nightline",
-        "desc":  "In-depth reporting on one or more of the major stories in the news, with occasional segments on pop culture; journalists Juju Chang and Byron Pitts share hosting duties for this late-night program.",
-        "end":  "2026-12-25T06:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T06:06:00.0000000",
-        "title":  "ABC World News Tonight With David Muir",
-        "desc":  "Delivering the news that matters most.",
-        "end":  "2026-12-25T06:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T06:36:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "Sylvester Stallone; Liev Schreiber; Anna Camp; Lauren Alaina performs.",
-        "end":  "2026-12-25T07:36:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T07:36:00.0000000",
-        "title":  "Jeopardy!",
-        "desc":  "The Emmy-winning quiz show features a unique answer-and-question format.",
-        "end":  "2026-12-25T08:06:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T08:06:00.0000000",
-        "title":  "Tamron Hall",
-        "desc":  "A five-year-old music prodigy; a three-year-old basketball phenom; a young brother-and-sister cooking duo; a seven-year-old lyra hoop dancer.",
-        "end":  "2026-12-25T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T09:00:00.0000000",
-        "title":  "Good Morning America First Look",
-        "desc":  "ABC\u0027s \"Good Morning America First Look\" brings one overnight breaking news, weather, politics, and the stories and video people will be talking about in the day ahead.",
-        "end":  "2026-12-25T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T09:30:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-25T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T11:00:00.0000000",
-        "title":  "Eyewitness News This Morning",
-        "desc":  "News coverage to start the day.",
-        "end":  "2026-12-25T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T12:00:00.0000000",
-        "title":  "Good Morning America",
-        "desc":  "Football analyst Mike Tannenbaum; NBA Players Giving Back with Will Reeve; Christmas Presents Action Plan with Becky Worley.",
-        "end":  "2026-12-25T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T14:00:00.0000000",
-        "title":  "Live with Kelly and Mark",
-        "desc":  "John Stamos stops by; The Radio City Rockettes perform; TV personality Steve Patterson; Train performs.",
-        "end":  "2026-12-25T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T15:00:00.0000000",
-        "title":  "Disney Parks Magical Christmas Day Parade",
-        "desc":  "Disney\u0027s annual celebration returns with magical star-studded performances from Walt Disney World Resort in Florida and Disneyland Resort in California.",
-        "end":  "2026-12-25T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T17:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Knicks host the Spurs in NBA regular-season play at Madison Square Garden. Months after the Knicks beat the Spurs in the NBA Championship, the two sides meet again on Christmas Day at MSG.",
-        "end":  "2026-12-25T19:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T19:30:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Celtics host the Heat in NBA regular-season play at TD Garden. Boston have won four straight meetings against Miami, including a 147-129 victory in April, as the Heat arrive on Christmas Day looking to end the run.",
-        "end":  "2026-12-25T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-25T22:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Lakers host the 76ers in NBA regular-season play at Crypto.com Arena. Los Angeles have won four of the last five meetings between these sides, including a 119-115 decision at this venue in February.",
-        "end":  "2026-12-26T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T00:30:00.0000000",
-        "title":  "Live: Inside the NBA",
-        "desc":  "This Emmy Award-winning studio show, which airs following NBA telecasts on ESPN, is hosted by Ernie Johnson, with analysis from Hall of Famer Charles Barkley and NBA champions Kenny Smith and Shaquille O\u0027Neal. It\u0027s a mix of highlights, interviews and hijinks, notably the verbal sparring sessions between the outspoken Barkley and his straight man, Smith. The show also welcomes various guest analyst",
-        "end":  "2026-12-26T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T01:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Timberwolves host the Thunder in NBA regular-season play at Target Center. The top-ranked Thunder visit a Minnesota side that beat them, 113-106, in Oklahoma City last month.",
-        "end":  "2026-12-26T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T03:30:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Golden State Warriors host the Denver Nuggets in NBA regular-season play at Chase Center. Golden State have won their last two meetings with Denver, including a 142-117 victory at Chase Center on Dec. 10.",
-        "end":  "2026-12-27T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T00:30:00.0000000",
-        "title":  "Live: Inside the NBA",
-        "desc":  "This Emmy Award-winning studio show, which airs following NBA telecasts on ESPN, is hosted by Ernie Johnson, with analysis from Hall of Famer Charles Barkley and NBA champions Kenny Smith and Shaquille O\u0027Neal. It\u0027s a mix of highlights, interviews and hijinks, notably the verbal sparring sessions between the outspoken Barkley and his straight man, Smith. The show also welcomes various guest analyst",
-        "end":  "2026-12-26T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T01:00:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Timberwolves host the Thunder in NBA regular-season play at Target Center. The top-ranked Thunder visit a Minnesota side that beat them, 113-106, in Oklahoma City last month.",
-        "end":  "2026-12-26T03:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T03:30:00.0000000",
-        "title":  "Live: NBA Basketball",
-        "desc":  "The Golden State Warriors host the Denver Nuggets in NBA regular-season play at Chase Center. Golden State have won their last two meetings with Denver, including a 142-117 victory at Chase Center on Dec. 10.",
-        "end":  "2026-12-27T00:00:00.0000000"
+        "start":  "2026-12-28T05:00:00.0000000",
+        "title":  "The Rookie",
+        "desc":  "The team helps skip tracer Randy when his new love interest is kidnapped; Angela and Nyla enlist their moms to help catch a con artist; Wesley is threatened to drop a case.",
+        "end":  "2026-12-29T00:00:00.0000000"
     }
 ]
