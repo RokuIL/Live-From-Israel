@@ -1,353 +1,5 @@
 [
     {
-        "start":  "2026-12-26T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2026-12-26T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T00:30:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2026-12-26T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T01:00:00.0000000",
-        "title":  "Sheriff Country",
-        "desc":  "A father and son flee a secluded ranch run by one of Edgewater\u0027s most powerful families; Mickey investigates disturbing allegations of abuse and uncovers dangerous secrets, which leads to a tense standoff and confrontation.",
-        "end":  "2026-12-26T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T02:00:00.0000000",
-        "title":  "Sheriff Country",
-        "desc":  "With Travis\u0027 life on the line and the sheriff\u0027s office under attack, Mickey must do whatever it takes to protect her people.",
-        "end":  "2026-12-26T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T03:00:00.0000000",
-        "title":  "Boston Blue",
-        "desc":  "When a Brooklyn homicide leads to a dangerous cross-city case, Danny and Lena reunite with Danny\u0027s former NYPD partner Maria Baez to uncover the truth and protect a vulnerable victim; the team confronts difficult family dynamics.",
-        "end":  "2026-12-26T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T04:00:00.0000000",
-        "title":  "CBS News New York 11pm",
-        "desc":  "Local news coverage.",
-        "end":  "2026-12-26T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T04:35:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Julia Jasunas, Drew Thomas, Rajiv Satyal and John Roy.",
-        "end":  "2026-12-26T05:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T05:05:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "April Macie; Trae Crowder; Shapel Lacey; Joe Wong.",
-        "end":  "2026-12-26T05:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T05:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Gary Owen; Byron Allen; Caroline Rhea; Tommy Davidson.",
-        "end":  "2026-12-26T06:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T06:05:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Adam Carolla; Byron Allen; Natasha Leggero; Jay Mohr.",
-        "end":  "2026-12-26T06:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T06:35:00.0000000",
-        "title":  "Better Together: Celebrate the Season",
-        "desc":  "",
-        "end":  "2026-12-26T07:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T07:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Billy Gardell; Byron Allen; Caroline Rhea; Jimmie Walker.",
-        "end":  "2026-12-26T08:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T08:05:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-26T08:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T08:35:00.0000000",
-        "title":  "Missing",
-        "desc":  "Missing persons cases come from all over the United States.",
-        "end":  "2026-12-26T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T09:00:00.0000000",
-        "title":  "Pets.TV",
-        "desc":  "Celebrating people\u0027s love for their pets which is tailor-made for these pet owners; pet news, care, health and lifestyles are among the topics covered.",
-        "end":  "2026-12-26T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T09:30:00.0000000",
-        "title":  "Real Green",
-        "desc":  "Oysters helping the environment; restoring coral reefs; recycling plastic wraps.",
-        "end":  "2026-12-26T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T10:00:00.0000000",
-        "title":  "Judge Judy",
-        "desc":  "An accident involving an uninsured motorcyclist leads to a dispute; a car accident after a Bible-study class.",
-        "end":  "2026-12-26T10:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T10:30:00.0000000",
-        "title":  "Game Time With Boomer Esiason",
-        "desc":  "Greatest return specialist of all time Devin Hester.",
-        "end":  "2026-12-26T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T11:00:00.0000000",
-        "title":  "Lucky Dog: Paws With Purpose",
-        "desc":  "Brandon continues to work with Spencer to find military families who are looking to adopt and then match them with the perfect dogs for their needs.",
-        "end":  "2026-12-26T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T11:30:00.0000000",
-        "title":  "Lucky Dog: Down Under",
-        "desc":  "A woman is hoping a dog will help ease her anxiety, but doesn\u0027t know if Archie, a 2-year-old vizsla with his own anxiety, is the right match; the staff of a senior living community believe a Maltese mix could brighten the lives of their residents.",
-        "end":  "2026-12-26T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T12:00:00.0000000",
-        "title":  "CBS Saturday Morning",
-        "desc":  "Each Saturday morning, Adriana Diaz and Kelly O\u0027Grady report on the week\u0027s top stories; the broadcast, known for its signature segments The Dish and Saturday Sessions, offers insightful conversations with artists, authors, chefs and musicians.",
-        "end":  "2026-12-26T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T14:00:00.0000000",
-        "title":  "CBS News New York Saturday 9am",
-        "desc":  "Weekend news coverage.",
-        "end":  "2026-12-26T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T15:00:00.0000000",
-        "title":  "CBS News New York Saturday 10am",
-        "desc":  "Weekend news coverage.",
-        "end":  "2026-12-26T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T16:00:00.0000000",
-        "title":  "CBS News New York Saturday 11am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-26T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T16:30:00.0000000",
-        "title":  "The Point",
-        "desc":  "",
-        "end":  "2026-12-26T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T17:00:00.0000000",
-        "title":  "Hope in the Wild",
-        "desc":  "As Hope and her team prepare for the annual open house, rehabbed patients are ready for release; a new marine mammal unit is ready for use; a swarm of bees must be contained.",
-        "end":  "2026-12-26T17:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T17:30:00.0000000",
-        "title":  "The Visioneers With Zay Harding",
-        "desc":  "Lady Bird Johnson\u0027s wildflower legacy; the science of extracting natural colors from butterfly wings; rehabilitated marine mammals are released back into the wild.",
-        "end":  "2026-12-26T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T18:00:00.0000000",
-        "title":  "2026 Walter Payton NFL Man of the Year Special",
-        "desc":  "Highlighting the off-field efforts of several nominees for the award.",
-        "end":  "2026-12-26T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T19:00:00.0000000",
-        "title":  "The Champions: A World Bass Championship",
-        "desc":  "Watch world-class bass fishermen battle for the championship.",
-        "end":  "2026-12-26T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T20:00:00.0000000",
-        "title":  "The Musial Awards",
-        "desc":  "Celebrating the year\u0027s greatest moments of sportsmanship and those in sports who embody class and character. Honorees come together for an inspiring celebration of sportsmanship in America.",
-        "end":  "2026-12-26T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T21:00:00.0000000",
-        "title":  "2026 Rogue Invitational",
-        "desc":  "Action from the CrossFit and strongman competitions that make up the Rogue Invitational. From Oct. 23-25, 2026 in Aberdeen, Scotland.",
-        "end":  "2026-12-26T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T22:00:00.0000000",
-        "title":  "Better Together: Celebrate the Season",
-        "desc":  "",
-        "end":  "2026-12-26T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T23:00:00.0000000",
-        "title":  "CBS News New York",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-26T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-26T23:30:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2026-12-27T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T00:00:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2026-12-27T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T01:00:00.0000000",
-        "title":  "Family Film and TV Awards",
-        "desc":  "Julie Chen Moonves hosts as fan-favorite stars gather to celebrate outstanding achievements in film and television that bring generations together; scheduled performers include Jordin Sparks, Debbie Gibson and Emily Ann Roberts.",
-        "end":  "2026-12-27T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T02:00:00.0000000",
-        "title":  "Voices of Hope",
-        "desc":  "Kevin Frazier and Nischelle Turner host The Tabernacle Choir\u0027s historic benefit concert, filmed live at the Hollywood Bowl, celebrating 100 years since the world-renowned choir first sang at this iconic venue back in 1926; guest performances by Donny Osmond, David Foster, Katharine McPhee and more.",
-        "end":  "2026-12-27T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T03:00:00.0000000",
-        "title":  "48 Hours",
-        "desc":  "Decades after 16-year-old Molly Bish vanished, her sister turns to TikTok for answers.",
-        "end":  "2026-12-27T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T04:00:00.0000000",
-        "title":  "CBS News New York at 11P",
-        "desc":  "Jessica Moore hosts.",
-        "end":  "2026-12-27T04:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T04:35:00.0000000",
-        "title":  "Official Jets Podcast",
-        "desc":  "Eric Allen and Bart Scott deliver exclusive insight, analysis and perspectives on the New York Jets.",
-        "end":  "2026-12-27T05:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T05:05:00.0000000",
-        "title":  "Blue Bloods",
-        "desc":  "Things get personal for Danny when the drug cartel hit man responsible for torching his house resurfaces; an attack on an officer in the line of duty directly impacts a member of Frank\u0027s team; Eddie reluctantly introduces Jamie to her mother.",
-        "end":  "2026-12-27T06:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T06:05:00.0000000",
-        "title":  "Blue Bloods",
-        "desc":  "Erin and Frank clash over new legislation from the district attorney\u0027s office that undermines Frank\u0027s policies; Erin is at odds with Governor Mendez over questionable sex-trafficking laws; Danny risks his badge to protect a friend from losing his.",
-        "end":  "2026-12-27T07:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T07:05:00.0000000",
-        "title":  "The Equalizer",
-        "desc":  "In the aftermath of her abduction, the walls between McCall\u0027s family and vigilante life continue to crumble as those closest to her must come together for the first time to save her.",
-        "end":  "2026-12-27T08:05:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T08:05:00.0000000",
-        "title":  "In Touch With Dr. Charles Stanley",
-        "desc":  "Charles Stanley, pastor of the First Baptist Church in Atlanta, shares his insights on Christian faith and enlightens viewers with spiritual motivation.",
-        "end":  "2026-12-27T08:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T08:35:00.0000000",
-        "title":  "InvestigateTV+ Weekend",
-        "desc":  "An in-depth look at topics from politics to personal finance, featuring watchdog reports about government corruption and failures, consumer alerts and health care issues.",
-        "end":  "2026-12-27T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T09:00:00.0000000",
-        "title":  "Made in Hollywood",
-        "desc":  "Stay up-to-date with the latest releases in theaters and on DVD with this syndicated series that features interviews with all the big-name stars and a behind-the-screen segment filled with inside information.",
-        "end":  "2026-12-27T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T09:30:00.0000000",
-        "title":  "Inside Edition Weekend",
-        "desc":  "A news magazine show covering entertainment news and celebrity reports; investigative reports dig into top stories and human interest headlines.",
-        "end":  "2026-12-27T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T10:00:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2026-12-27T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T11:00:00.0000000",
-        "title":  "The Visioneers With Zay Harding",
-        "desc":  "Lady Bird Johnson\u0027s wildflower legacy; the science of extracting natural colors from butterfly wings; rehabilitated marine mammals are released back into the wild.",
-        "end":  "2026-12-27T11:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T11:30:00.0000000",
-        "title":  "CBS News New York Sunday 6am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-27T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T12:00:00.0000000",
-        "title":  "CBS News New York Sunday 7am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-27T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T13:00:00.0000000",
-        "title":  "CBS News New York Sunday 8am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2026-12-27T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T14:00:00.0000000",
-        "title":  "CBS News Sunday Morning",
-        "desc":  "Good news from 2026; public lands; the lives of some of the people lost in the past year; the life and legacy of sculptor Edmonia Lewis; Josh Seftel\u0027s mom, Pat, gets a new hairstyle; notable moments in music, movies, books, TV and streaming from 2026.",
-        "end":  "2026-12-27T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T15:30:00.0000000",
-        "title":  "Face the Nation",
-        "desc":  "Margaret Brennan hosts news interviews with distinguished national and foreign figures, offering insight and analysis on the top issues of the day.",
-        "end":  "2026-12-27T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T16:30:00.0000000",
-        "title":  "Jets Gameday",
-        "desc":  "Caroline Hendershot and Quincy Enunwa preview the matchup with expert analysis, key storylines and everything you need to know before kickoff.",
-        "end":  "2026-12-27T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T17:00:00.0000000",
-        "title":  "Live: The NFL Today",
-        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Russell Wilson and Kyle Long.",
-        "end":  "2026-12-27T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T18:00:00.0000000",
-        "title":  "Live: NFL Football",
-        "desc":  "The Jets host the Patriots in NFL regular-season play at MetLife Stadium. At 5-9, New York has dropped four straight to New England, which arrives at 8-6 after beating Kansas City on the road.",
-        "end":  "2026-12-27T21:25:00.0000000"
-    },
-    {
-        "start":  "2026-12-27T21:25:00.0000000",
-        "title":  "Live: NFL Football",
-        "desc":  "The San Francisco 49ers visit the Kansas City Chiefs at Arrowhead Stadium for a Week 16 NFL regular-season game. Kansas City has won all five of their recent meetings with San Francisco, including a 28-18 decision last October.",
-        "end":  "2026-12-28T00:00:00.0000000"
-    },
-    {
         "start":  "2026-12-27T00:00:00.0000000",
         "title":  "Entertainment Tonight",
         "desc":  "News and features about performers, productions and the milieu.",
@@ -868,6 +520,60 @@
         "title":  "CBS Evening News",
         "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
         "end":  "2026-12-29T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T00:00:00.0000000",
+        "title":  "Inside Edition",
+        "desc":  "\"Inside Edition\" looks at the year\u0027s most shocking moments caught on tape.",
+        "end":  "2026-12-29T00:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T00:30:00.0000000",
+        "title":  "Entertainment Tonight",
+        "desc":  "News and features about performers, productions and the milieu.",
+        "end":  "2026-12-29T01:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T01:00:00.0000000",
+        "title":  "CBS Presents Remembering Clint Eastwood: An Entertainment Tonight Special",
+        "desc":  "A tribute to Hollywood legend Clint Eastwood, who passed away on Dec. 22 at the age of 96; featuring reflections from the \"ET\" archives by the co-stars and friends who knew him best, including Tom Hanks, Kevin Bacon and Hilary Swank, along with memories from his family;.Nischelle Turner hosts.",
+        "end":  "2026-12-29T02:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T02:00:00.0000000",
+        "title":  "FBI",
+        "desc":  "Following the assassination of a major corporate executive, the team races to find leaders of a dormant terrorist organization that has re-emerged; OA is temporarily reassigned after refusing to follow orders but is paired up with a familiar face.",
+        "end":  "2026-12-29T03:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T03:00:00.0000000",
+        "title":  "Harlan Coben\u0027s Final Twist",
+        "desc":  "Singer Egypt Covington is found bound and shot in her home; police suspect someone she trusted, and two men close to her fall under suspicion; as years go by without arrests, her family fights for answers, until a new investigation upends everything.",
+        "end":  "2026-12-29T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T04:00:00.0000000",
+        "title":  "CBS News New York 11pm",
+        "desc":  "Local news coverage.",
+        "end":  "2026-12-29T04:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T04:35:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Carlos Alazraqui; Nate Bargatze; John Henton; Esther Povitsky.",
+        "end":  "2026-12-29T05:05:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T05:05:00.0000000",
+        "title":  "Comics Unleashed With Byron Allen",
+        "desc":  "Tommy Davidson; Ryan Sickler; Jen Kober; Alfred Robles.",
+        "end":  "2026-12-29T05:35:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T05:35:00.0000000",
+        "title":  "Funny You Should Ask",
+        "desc":  "Jamie Kennedy; Sheryl Underwood; Gary Owen; Byron Allen; Caroline Rhea; Tommy Davidson.",
+        "end":  "2026-12-30T00:00:00.0000000"
     },
     {
         "start":  "2026-12-29T00:00:00.0000000",
