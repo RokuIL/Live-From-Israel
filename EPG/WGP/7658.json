@@ -1,74 +1,410 @@
 [
     {
-        "start":  "2026-12-28T00:00:00.0000000",
-        "title":  "Canadian Tire Senators Hockey: Senators vs. Islanders",
-        "desc":  "",
-        "end":  "2026-12-28T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T02:30:00.0000000",
+        "start":  "2026-12-29T01:30:00.0000000",
         "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-28T03:30:00.0000000"
+        "end":  "2026-12-29T02:30:00.0000000"
     },
     {
-        "start":  "2026-12-28T03:30:00.0000000",
-        "title":  "NFL Sunday Night Football: Jaguars vs. Cowboys",
+        "start":  "2026-12-29T02:30:00.0000000",
+        "title":  "NFL Monday Night Football: Giants vs. Lions",
         "desc":  "",
-        "end":  "2026-12-28T04:30:00.0000000"
+        "end":  "2026-12-29T04:30:00.0000000"
     },
     {
-        "start":  "2026-12-28T04:30:00.0000000",
+        "start":  "2026-12-29T04:30:00.0000000",
         "title":  "SC with Jay Onrait",
         "desc":  "",
-        "end":  "2026-12-29T00:00:00.0000000"
+        "end":  "2026-12-29T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-28T00:00:00.0000000",
-        "title":  "Canadian Tire Senators Hockey: Senators vs. Islanders",
-        "desc":  "",
-        "end":  "2026-12-28T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T02:30:00.0000000",
+        "start":  "2026-12-29T06:00:00.0000000",
         "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-28T03:30:00.0000000"
+        "end":  "2026-12-29T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-28T03:30:00.0000000",
-        "title":  "NFL Sunday Night Football: Jaguars vs. Cowboys",
-        "desc":  "",
-        "end":  "2026-12-28T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T04:30:00.0000000",
-        "title":  "SC with Jay Onrait",
-        "desc":  "",
-        "end":  "2026-12-29T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T00:00:00.0000000",
-        "title":  "Canadian Tire Senators Hockey: Senators vs. Islanders",
-        "desc":  "",
-        "end":  "2026-12-28T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T02:30:00.0000000",
+        "start":  "2026-12-29T07:00:00.0000000",
         "title":  "SPORTSCENTRE",
         "desc":  "",
-        "end":  "2026-12-28T03:30:00.0000000"
+        "end":  "2026-12-29T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-28T03:30:00.0000000",
-        "title":  "NFL Sunday Night Football: Jaguars vs. Cowboys",
-        "desc":  "",
-        "end":  "2026-12-28T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-28T04:30:00.0000000",
+        "start":  "2026-12-29T08:00:00.0000000",
         "title":  "SC with Jay Onrait",
         "desc":  "",
-        "end":  "2026-12-29T00:00:00.0000000"
+        "end":  "2026-12-29T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T09:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T10:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T11:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T12:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T13:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T14:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T15:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T16:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T17:00:00.0000000",
+        "title":  "2025 STIHL Timbersports: World Championship â€“ Men\u0027s North American Trophy",
+        "desc":  "",
+        "end":  "2026-12-29T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T17:30:00.0000000",
+        "title":  "SC: Top Plays of the Year",
+        "desc":  "",
+        "end":  "2026-12-29T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T18:00:00.0000000",
+        "title":  "SC: Top Games of the Year",
+        "desc":  "",
+        "end":  "2026-12-29T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T18:30:00.0000000",
+        "title":  "SC: November Plays of the Month",
+        "desc":  "",
+        "end":  "2026-12-29T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T19:00:00.0000000",
+        "title":  "Why We Love Sports",
+        "desc":  "",
+        "end":  "2026-12-29T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T20:00:00.0000000",
+        "title":  "SC: Coaches Gone Wild",
+        "desc":  "",
+        "end":  "2026-12-29T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T20:30:00.0000000",
+        "title":  "2027 IIHF World Junior Championship: Finland vs. USA",
+        "desc":  "",
+        "end":  "2026-12-29T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T23:00:00.0000000",
+        "title":  "Why We Love Sports",
+        "desc":  "",
+        "end":  "2026-12-30T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T00:00:00.0000000",
+        "title":  "Canadian Tire Senators Hockey: Stars vs. Senators",
+        "desc":  "",
+        "end":  "2026-12-30T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T02:30:00.0000000",
+        "title":  "2027 IIHF World Junior Championship: Sweden vs. Germany",
+        "desc":  "",
+        "end":  "2026-12-30T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T04:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:00:00.0000000",
+        "title":  "SC: Top 50 Defensive Plays of All-Time",
+        "desc":  "",
+        "end":  "2026-12-30T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:30:00.0000000",
+        "title":  "SC: Top 40 Wild and Wacky Finishes",
+        "desc":  "",
+        "end":  "2026-12-30T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T08:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-31T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T00:00:00.0000000",
+        "title":  "Canadian Tire Senators Hockey: Stars vs. Senators",
+        "desc":  "",
+        "end":  "2026-12-30T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T02:30:00.0000000",
+        "title":  "2027 IIHF World Junior Championship: Sweden vs. Germany",
+        "desc":  "",
+        "end":  "2026-12-30T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T04:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:00:00.0000000",
+        "title":  "SC: Top 50 Defensive Plays of All-Time",
+        "desc":  "",
+        "end":  "2026-12-30T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:30:00.0000000",
+        "title":  "SC: Top 40 Wild and Wacky Finishes",
+        "desc":  "",
+        "end":  "2026-12-30T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T08:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-31T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T01:30:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-29T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T02:30:00.0000000",
+        "title":  "NFL Monday Night Football: Giants vs. Lions",
+        "desc":  "",
+        "end":  "2026-12-29T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T04:30:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-29T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-29T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T08:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T09:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T10:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T11:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T12:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T13:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T14:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T15:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T16:00:00.0000000",
+        "title":  "SC with Jay Onrait",
+        "desc":  "",
+        "end":  "2026-12-29T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T17:00:00.0000000",
+        "title":  "2025 STIHL Timbersports: World Championship â€“ Men\u0027s North American Trophy",
+        "desc":  "",
+        "end":  "2026-12-29T17:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T17:30:00.0000000",
+        "title":  "SC: Top Plays of the Year",
+        "desc":  "",
+        "end":  "2026-12-29T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T18:00:00.0000000",
+        "title":  "SC: Top Games of the Year",
+        "desc":  "",
+        "end":  "2026-12-29T18:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T18:30:00.0000000",
+        "title":  "SC: November Plays of the Month",
+        "desc":  "",
+        "end":  "2026-12-29T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T19:00:00.0000000",
+        "title":  "Why We Love Sports",
+        "desc":  "",
+        "end":  "2026-12-29T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T20:00:00.0000000",
+        "title":  "SC: Coaches Gone Wild",
+        "desc":  "",
+        "end":  "2026-12-29T20:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T20:30:00.0000000",
+        "title":  "2027 IIHF World Junior Championship: Finland vs. USA",
+        "desc":  "",
+        "end":  "2026-12-29T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-29T23:00:00.0000000",
+        "title":  "Why We Love Sports",
+        "desc":  "",
+        "end":  "2026-12-30T00:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T00:00:00.0000000",
+        "title":  "Canadian Tire Senators Hockey: Stars vs. Senators",
+        "desc":  "",
+        "end":  "2026-12-30T02:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T02:30:00.0000000",
+        "title":  "2027 IIHF World Junior Championship: Sweden vs. Germany",
+        "desc":  "",
+        "end":  "2026-12-30T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T04:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T05:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:00:00.0000000",
+        "title":  "SC: Top 50 Defensive Plays of All-Time",
+        "desc":  "",
+        "end":  "2026-12-30T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T05:30:00.0000000",
+        "title":  "SC: Top 40 Wild and Wacky Finishes",
+        "desc":  "",
+        "end":  "2026-12-30T06:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T06:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T07:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T07:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-30T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-30T08:00:00.0000000",
+        "title":  "SPORTSCENTRE",
+        "desc":  "",
+        "end":  "2026-12-31T00:00:00.0000000"
     }
 ]
