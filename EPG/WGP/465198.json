@@ -1,266 +1,194 @@
 [
     {
-        "start":  "2026-12-30T02:00:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "REAIR - The best teams in college football compete to showcase talent and athleticism in the bowl games.",
-        "end":  "2026-12-30T05:30:00.0000000"
+        "start":  "2026-12-31T00:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The No. 6 Duke Blue Devils play against the Georgia Tech Yellow Jackets at McCamish Pavilion in Atlanta. Entering at 11-2 on an eight-game win streak, Duke meets an 8-6 Georgia Tech team fresh off beating Longwood 84-74 on December 22 in ACC play.",
+        "end":  "2026-12-31T02:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T05:30:00.0000000",
+        "start":  "2026-12-31T02:30:00.0000000",
+        "title":  "Live: College Basketball",
+        "desc":  "The East Carolina Pirates (5-8) visit the Memphis Tigers (8-5) in an American Conference basketball game at FedExForum. East Carolina looks to break a three-game skid, while Memphis snapped a three-game losing streak and defeated Little Rock 102-67.",
+        "end":  "2026-12-31T04:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T04:30:00.0000000",
+        "title":  "Live: SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2026-12-31T05:30:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T05:30:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-30T06:30:00.0000000"
+        "end":  "2026-12-31T06:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T06:30:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-30T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T07:30:00.0000000",
+        "start":  "2026-12-31T06:30:00.0000000",
         "title":  "SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-30T08:00:00.0000000"
+        "end":  "2026-12-31T07:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T08:00:00.0000000",
+        "start":  "2026-12-31T07:30:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2026-12-31T08:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T08:00:00.0000000",
         "title":  "College Football",
-        "desc":  "The East Carolina Pirates play against the South Carolina Gamecocks at Protective Stadium in the Birmingham Bowl. East Carolina enters at 7-5 after a loss to Florida Atlantic, while 6-6 South Carolina seeks to snap a three-game skid in Alabama.",
-        "end":  "2026-12-30T10:00:00.0000000"
+        "desc":  "The Oregon Ducks (8-4) face the Houston Cougars (9-3) in the Valero Alamo Bowl at the Alamodome in San Antonio. Oregon seeks to rebound from a 33-27 loss to Washington, while Houston aims for a third straight win after beating Baylor 30-27.",
+        "end":  "2026-12-31T10:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T10:00:00.0000000",
+        "start":  "2026-12-31T10:00:00.0000000",
         "title":  "College Football",
-        "desc":  "The Oklahoma State Cowboys play against the Clemson Tigers at Camping World Stadium in the Pop-Tarts Bowl. Both teams enter at 8-4 on two-game win streaks as the Big 12 and ACC sides meet for the first time in Orlando postseason action.",
-        "end":  "2026-12-30T12:00:00.0000000"
+        "desc":  "The Louisville Cardinals play against the No. 23 Auburn Tigers at EverBank Stadium in the TaxSlayer Gator Bowl. Both teams enter at 8-4, as Auburn carries a four-game win streak after beating Alabama 30-23 against a Louisville squad.",
+        "end":  "2026-12-31T12:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T12:00:00.0000000",
+        "start":  "2026-12-31T12:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-30T13:00:00.0000000"
+        "end":  "2026-12-31T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T13:00:00.0000000",
+        "start":  "2026-12-31T13:00:00.0000000",
         "title":  "Live: Get Up",
         "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-30T15:00:00.0000000"
+        "end":  "2026-12-31T15:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T15:00:00.0000000",
+        "start":  "2026-12-31T15:00:00.0000000",
         "title":  "Live: First Take",
         "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-30T16:30:00.0000000"
+        "end":  "2026-12-31T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T16:30:00.0000000",
+        "start":  "2026-12-31T17:00:00.0000000",
         "title":  "Live: College Football",
-        "desc":  "The Louisville Cardinals play against the No. 23 Auburn Tigers at EverBank Stadium in the TaxSlayer Gator Bowl. Both teams enter at 8-4, as Auburn carries a four-game win streak after beating Alabama 30-23 against a Louisville squad.",
-        "end":  "2026-12-30T20:00:00.0000000"
+        "desc":  "The No. 19 Florida Gators (8-4) face the Nebraska Cornhuskers (7-5) in the ReliaQuest Bowl at Raymond James Stadium. Florida ended its regular season on a three-game win streak. Nebraska dropped its last regular-season game to Iowa 31-7.",
+        "end":  "2026-12-31T20:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T20:00:00.0000000",
+        "start":  "2026-12-31T20:30:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
+        "end":  "2026-12-31T20:45:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T20:45:00.0000000",
         "title":  "Live: College Football",
+        "desc":  "The No. 12 USC Trojans (9-3) face the No. 21 Ole Miss Rebels (8-4) in the Las Vegas Bowl at Allegiant Stadium. This is the first football meeting between the programs, with both teams closing their regular season on a two-game win streak.",
+        "end":  "2027-01-01T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T00:15:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
+        "end":  "2027-01-01T00:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T00:30:00.0000000",
+        "title":  "Live: College Football",
+        "desc":  "The Baylor Bears (6-6) and the Missouri Tigers (7-5) meet in the Kinder\u0027s Texas Bowl at Reliant Stadium. Baylor seeks to snap a three-game skid after a 30-27 loss to Houston, while Missouri looks to rebound from a 34-31 loss to Oklahoma.",
+        "end":  "2027-01-01T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T04:00:00.0000000",
+        "title":  "Live: SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T05:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T05:00:00.0000000",
+        "title":  "Live: SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T06:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T06:00:00.0000000",
+        "title":  "SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T07:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:00:00.0000000",
+        "title":  "SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T08:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:00:00.0000000",
+        "title":  "College Football",
         "desc":  "The Penn State Nittany Lions play against the Kentucky Wildcats at Nissan Stadium in the Music City Bowl. Entering at 7-5 for its Music City Bowl debut, Penn State meets an 8-4 Kentucky team with the all-time series tied evenly at 3-3 in Nashville.",
-        "end":  "2026-12-30T23:30:00.0000000"
+        "end":  "2027-01-01T10:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T23:30:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T00:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T00:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The No. 6 Duke Blue Devils play against the Georgia Tech Yellow Jackets at McCamish Pavilion in Atlanta. Entering at 11-2 on an eight-game win streak, Duke meets an 8-6 Georgia Tech team fresh off beating Longwood 84-74 on December 22 in ACC play.",
-        "end":  "2026-12-31T02:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T02:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The East Carolina Pirates (5-8) visit the Memphis Tigers (8-5) in an American Conference basketball game at FedExForum. East Carolina looks to break a three-game skid, while Memphis snapped a three-game losing streak and defeated Little Rock 102-67.",
-        "end":  "2026-12-31T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:30:00.0000000",
-        "title":  "Live: SportsCenter With Scott Van Pelt",
-        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
-        "end":  "2026-12-31T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T05:30:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T06:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T06:30:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:30:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T08:00:00.0000000",
+        "start":  "2027-01-01T10:00:00.0000000",
         "title":  "College Football",
-        "desc":  "The Oregon Ducks (8-4) face the Houston Cougars (9-3) in the Valero Alamo Bowl at the Alamodome in San Antonio. Oregon seeks to rebound from a 33-27 loss to Washington, while Houston aims for a third straight win after beating Baylor 30-27.",
-        "end":  "2026-12-31T10:00:00.0000000"
+        "desc":  "The No. 19 Florida Gators (8-4) face the Nebraska Cornhuskers (7-5) in the ReliaQuest Bowl at Raymond James Stadium. Florida ended its regular season on a three-game win streak. Nebraska dropped its last regular-season game to Iowa 31-7.",
+        "end":  "2027-01-01T12:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Louisville Cardinals play against the No. 23 Auburn Tigers at EverBank Stadium in the TaxSlayer Gator Bowl. Both teams enter at 8-4, as Auburn carries a four-game win streak after beating Alabama 30-23 against a Louisville squad.",
-        "end":  "2026-12-31T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T12:00:00.0000000",
+        "start":  "2027-01-01T12:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T13:00:00.0000000"
+        "end":  "2027-01-01T13:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T13:00:00.0000000",
+        "start":  "2027-01-01T13:00:00.0000000",
         "title":  "Live: Get Up",
         "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-31T15:00:00.0000000"
+        "end":  "2027-01-01T14:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T15:00:00.0000000",
-        "title":  "Live: First Take",
-        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-31T17:00:00.0000000"
+        "start":  "2027-01-01T14:00:00.0000000",
+        "title":  "Live: College GameDay",
+        "desc":  "Originating from the site of one of the day\u0027s best matchups, with a sea of fans cheering wildly in the background, host Rece Davis and analysts Lee Corso, Kirk Herbstreit and Desmond Howard talk college football for three hours, reporting on the top teams, games, players and storylines. David Pollack and Maria Taylor contribute reports, interviews and features. Davis replaced longtime host Chris F",
+        "end":  "2027-01-01T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T17:00:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The No. 19 Florida Gators (8-4) face the Nebraska Cornhuskers (7-5) in the ReliaQuest Bowl at Raymond James Stadium. Florida ended its regular season on a three-game win streak. Nebraska dropped its last regular-season game to Iowa 31-7.",
-        "end":  "2026-12-31T20:30:00.0000000"
+        "start":  "2027-01-01T17:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "ESPN\u0027s flagship program provides sports news, highlights and analysis.",
+        "end":  "2027-01-01T17:30:00.0000000"
     },
     {
-        "start":  "2026-12-31T20:30:00.0000000",
-        "title":  "Live: College Football Scoreboard",
-        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
-        "end":  "2026-12-31T20:45:00.0000000"
+        "start":  "2027-01-01T17:30:00.0000000",
+        "title":  "Bad Beats",
+        "desc":  "A look at the moments that drove sports bettors wild during recent games.",
+        "end":  "2027-01-01T18:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T20:45:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The No. 12 USC Trojans (9-3) face the No. 21 Ole Miss Rebels (8-4) in the Las Vegas Bowl at Allegiant Stadium. This is the first football meeting between the programs, with both teams closing their regular season on a two-game win streak.",
-        "end":  "2027-01-01T00:00:00.0000000"
+        "start":  "2027-01-01T18:00:00.0000000",
+        "title":  "2026 Best of SportsCenter Featured",
+        "desc":  "Highlighting the top profiles of 2026.",
+        "end":  "2027-01-01T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T00:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The No. 6 Duke Blue Devils play against the Georgia Tech Yellow Jackets at McCamish Pavilion in Atlanta. Entering at 11-2 on an eight-game win streak, Duke meets an 8-6 Georgia Tech team fresh off beating Longwood 84-74 on December 22 in ACC play.",
-        "end":  "2026-12-31T02:30:00.0000000"
+        "start":  "2027-01-01T19:00:00.0000000",
+        "title":  "2027 Pro Bowl Selection Show",
+        "desc":  "The announcement of the AFC and NFC all-star squads; player interviews; analysis of selections.",
+        "end":  "2027-01-01T20:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T02:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "The East Carolina Pirates (5-8) visit the Memphis Tigers (8-5) in an American Conference basketball game at FedExForum. East Carolina looks to break a three-game skid, while Memphis snapped a three-game losing streak and defeated Little Rock 102-67.",
-        "end":  "2026-12-31T04:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:30:00.0000000",
-        "title":  "Live: SportsCenter With Scott Van Pelt",
-        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
-        "end":  "2026-12-31T05:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T05:30:00.0000000",
+        "start":  "2027-01-01T20:00:00.0000000",
         "title":  "Live: SportsCenter",
         "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T06:30:00.0000000"
+        "end":  "2027-01-01T21:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T06:30:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T07:30:00.0000000"
+        "start":  "2027-01-01T21:00:00.0000000",
+        "title":  "Live: College Football Playoff Kickoff",
+        "desc":  "Preview the day\u0027s college football conference championships and their ramifications for the CFP.",
+        "end":  "2027-01-01T21:10:00.0000000"
     },
     {
-        "start":  "2026-12-31T07:30:00.0000000",
-        "title":  "SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T08:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Oregon Ducks (8-4) face the Houston Cougars (9-3) in the Valero Alamo Bowl at the Alamodome in San Antonio. Oregon seeks to rebound from a 33-27 loss to Washington, while Houston aims for a third straight win after beating Baylor 30-27.",
-        "end":  "2026-12-31T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T10:00:00.0000000",
-        "title":  "College Football",
-        "desc":  "The Louisville Cardinals play against the No. 23 Auburn Tigers at EverBank Stadium in the TaxSlayer Gator Bowl. Both teams enter at 8-4, as Auburn carries a four-game win streak after beating Alabama 30-23 against a Louisville squad.",
-        "end":  "2026-12-31T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T12:00:00.0000000",
-        "title":  "Live: SportsCenter",
-        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
-        "end":  "2026-12-31T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T13:00:00.0000000",
-        "title":  "Live: Get Up",
-        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
-        "end":  "2026-12-31T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T15:00:00.0000000",
-        "title":  "Live: First Take",
-        "desc":  "Stephen A. Smith hosts this weekday morning sports debate show. Smith provides his expert takes on the day\u0027s trending sports topics and under-the-radar news. They\u0027re regularly joined by veteran analysts and the top guests in sports and entertainment.",
-        "end":  "2026-12-31T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T17:00:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The No. 19 Florida Gators (8-4) face the Nebraska Cornhuskers (7-5) in the ReliaQuest Bowl at Raymond James Stadium. Florida ended its regular season on a three-game win streak. Nebraska dropped its last regular-season game to Iowa 31-7.",
-        "end":  "2026-12-31T20:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T20:30:00.0000000",
-        "title":  "Live: College Football Scoreboard",
-        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
-        "end":  "2026-12-31T20:45:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T20:45:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The No. 12 USC Trojans (9-3) face the No. 21 Ole Miss Rebels (8-4) in the Las Vegas Bowl at Allegiant Stadium. This is the first football meeting between the programs, with both teams closing their regular season on a two-game win streak.",
-        "end":  "2027-01-01T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:15:00.0000000",
-        "title":  "Live: College Football Scoreboard",
-        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
-        "end":  "2027-01-01T00:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:30:00.0000000",
-        "title":  "Live: College Football",
-        "desc":  "The Baylor Bears (6-6) and the Missouri Tigers (7-5) meet in the Kinder\u0027s Texas Bowl at Reliant Stadium. Baylor seeks to snap a three-game skid after a 30-27 loss to Houston, while Missouri looks to rebound from a 34-31 loss to Oklahoma.",
-        "end":  "2027-01-01T04:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T04:00:00.0000000",
-        "title":  "Live: SportsCenter With Scott Van Pelt",
-        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
-        "end":  "2027-01-01T05:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T05:00:00.0000000",
-        "title":  "Live: SportsCenter With Scott Van Pelt",
-        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "start":  "2027-01-01T21:10:00.0000000",
+        "title":  "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+        "desc":  "The No. 1 Georgia Bulldogs (12-1) face the No. 8 BYU Cougars (11-2) in the Peach Bowl, a College Football Playoff quarterfinal, in Atlanta. BYU beat Indiana 31-21 in its most recent postseason clash. Georgia relies on Gunner Stockton.",
         "end":  "2027-01-02T00:00:00.0000000"
     },
     {
@@ -285,6 +213,162 @@
         "start":  "2027-01-01T05:00:00.0000000",
         "title":  "Live: SportsCenter With Scott Van Pelt",
         "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T06:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T06:00:00.0000000",
+        "title":  "SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T07:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:00:00.0000000",
+        "title":  "SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-01T08:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The Penn State Nittany Lions play against the Kentucky Wildcats at Nissan Stadium in the Music City Bowl. Entering at 7-5 for its Music City Bowl debut, Penn State meets an 8-4 Kentucky team with the all-time series tied evenly at 3-3 in Nashville.",
+        "end":  "2027-01-01T10:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T10:00:00.0000000",
+        "title":  "College Football",
+        "desc":  "The No. 19 Florida Gators (8-4) face the Nebraska Cornhuskers (7-5) in the ReliaQuest Bowl at Raymond James Stadium. Florida ended its regular season on a three-game win streak. Nebraska dropped its last regular-season game to Iowa 31-7.",
+        "end":  "2027-01-01T12:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T12:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2027-01-01T13:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T13:00:00.0000000",
+        "title":  "Live: Get Up",
+        "desc":  "ESPN\u0027s morning show features host Mike Greenberg with a rotating and diverse group of analysts opining about and analyzing the latest news from the world of sports. The two-hour, personality-driven show originates from Hudson Square in Lower Manhattan, a modern media hub for ESPN and The Walt Disney Company\u0027s New York-based teams. Greenberg, aka \"Greeny,\" is formerly one-half of ESPN Radio\u0027s longt",
+        "end":  "2027-01-01T14:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T14:00:00.0000000",
+        "title":  "Live: College GameDay",
+        "desc":  "Originating from the site of one of the day\u0027s best matchups, with a sea of fans cheering wildly in the background, host Rece Davis and analysts Lee Corso, Kirk Herbstreit and Desmond Howard talk college football for three hours, reporting on the top teams, games, players and storylines. David Pollack and Maria Taylor contribute reports, interviews and features. Davis replaced longtime host Chris F",
+        "end":  "2027-01-01T17:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T17:00:00.0000000",
+        "title":  "SportsCenter",
+        "desc":  "ESPN\u0027s flagship program provides sports news, highlights and analysis.",
+        "end":  "2027-01-01T17:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T17:30:00.0000000",
+        "title":  "Bad Beats",
+        "desc":  "A look at the moments that drove sports bettors wild during recent games.",
+        "end":  "2027-01-01T18:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T18:00:00.0000000",
+        "title":  "2026 Best of SportsCenter Featured",
+        "desc":  "Highlighting the top profiles of 2026.",
+        "end":  "2027-01-01T19:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T19:00:00.0000000",
+        "title":  "2027 Pro Bowl Selection Show",
+        "desc":  "The announcement of the AFC and NFC all-star squads; player interviews; analysis of selections.",
+        "end":  "2027-01-01T20:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T20:00:00.0000000",
+        "title":  "Live: SportsCenter",
+        "desc":  "The latest news, highlights and inside information from every corner of the sports world is presented each day on \"SportsCenter,\" ESPN\u0027s first-ever program when the network debuted in September of 1979. The flagship series airs an evening edition and a brand new midnight show each weekday before the stage is cleared for a live \"SportsCenter\" morning block that emphasizes fast-paced, highlights-dri",
+        "end":  "2027-01-01T21:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T21:00:00.0000000",
+        "title":  "Live: College Football Playoff Kickoff",
+        "desc":  "Preview the day\u0027s college football conference championships and their ramifications for the CFP.",
+        "end":  "2027-01-01T21:10:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T21:10:00.0000000",
+        "title":  "Live: CFP Quarterfinal at the Chick-fil-A Peach Bowl",
+        "desc":  "The No. 1 Georgia Bulldogs (12-1) face the No. 8 BYU Cougars (11-2) in the Peach Bowl, a College Football Playoff quarterfinal, in Atlanta. BYU beat Indiana 31-21 in its most recent postseason clash. Georgia relies on Gunner Stockton.",
         "end":  "2027-01-02T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T00:40:00.0000000",
+        "title":  "Live: College Football Playoff Postgame",
+        "desc":  "Highlights, news and analysis on bowl game action.",
+        "end":  "2027-01-02T00:50:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T00:50:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
+        "end":  "2027-01-02T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T01:00:00.0000000",
+        "title":  "Live: College Football Playoff Kickoff",
+        "desc":  "Preview the day\u0027s college football conference championships and their ramifications for the CFP.",
+        "end":  "2027-01-02T01:10:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T01:10:00.0000000",
+        "title":  "Live: CFP Quarterfinal at the Rose Bowl",
+        "desc":  "The No. 5 Texas Longhorns (11-3) play the No. 4 Wake Forest Demon Deacons (12-1) in the Rose Bowl, a College Football Playoff quarterfinal, in Pasadena. Texas beat Boise State 44-18 in its last postseason game, while Wake Forest relies on Gio Lopez.",
+        "end":  "2027-01-02T04:40:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T04:40:00.0000000",
+        "title":  "Live: College Football Playoff Postgame",
+        "desc":  "Highlights, news and analysis on bowl game action.",
+        "end":  "2027-01-02T04:50:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T04:50:00.0000000",
+        "title":  "Live: SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-03T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T00:40:00.0000000",
+        "title":  "Live: College Football Playoff Postgame",
+        "desc":  "Highlights, news and analysis on bowl game action.",
+        "end":  "2027-01-02T00:50:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T00:50:00.0000000",
+        "title":  "Live: College Football Scoreboard",
+        "desc":  "Presenting up-to-the-minute scores and highlights during the college football season.",
+        "end":  "2027-01-02T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T01:00:00.0000000",
+        "title":  "Live: College Football Playoff Kickoff",
+        "desc":  "Preview the day\u0027s college football conference championships and their ramifications for the CFP.",
+        "end":  "2027-01-02T01:10:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T01:10:00.0000000",
+        "title":  "Live: CFP Quarterfinal at the Rose Bowl",
+        "desc":  "The No. 5 Texas Longhorns (11-3) play the No. 4 Wake Forest Demon Deacons (12-1) in the Rose Bowl, a College Football Playoff quarterfinal, in Pasadena. Texas beat Boise State 44-18 in its last postseason game, while Wake Forest relies on Gio Lopez.",
+        "end":  "2027-01-02T04:40:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T04:40:00.0000000",
+        "title":  "Live: College Football Playoff Postgame",
+        "desc":  "Highlights, news and analysis on bowl game action.",
+        "end":  "2027-01-02T04:50:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T04:50:00.0000000",
+        "title":  "Live: SportsCenter With Scott Van Pelt",
+        "desc":  "SVP\u0027s up at midnight and bringing his unique perspective on games people play to \"SportsCenter\" viewers. The hourlong, late-night show is driven by the host\u0027s self-deprecating wit and passion for sports, with featured elements, including Van Pelt\u0027s nightly \"1 Big Thing\" commentary and a weekly look back at the moments that drove bettors wild in \"Bad Beats.\" The show also delivers what \"SportsCente",
+        "end":  "2027-01-03T00:00:00.0000000"
     }
 ]

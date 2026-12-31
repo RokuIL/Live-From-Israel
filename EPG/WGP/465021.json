@@ -1,483 +1,357 @@
 [
     {
-        "start":  "2026-12-30T00:00:00.0000000",
+        "start":  "2026-12-31T00:00:00.0000000",
         "title":  "Live: Erin Burnett OutFront",
         "desc":  "Erin Burnett stays ahead of the headlines, delivering a show that\u0027s in-depth and informative with compelling interviews, lively debates and analysis of situations.",
-        "end":  "2026-12-30T01:00:00.0000000"
+        "end":  "2026-12-31T01:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T01:00:00.0000000",
-        "title":  "Live: Anderson Cooper 360",
-        "desc":  "Anderson Cooper goes beyond the headlines with in-depth reporting and investigations; Anderson keeps his commitment to holding those in power accountable; joining him are guests that frequently include political and legal analysts.",
-        "end":  "2026-12-30T02:00:00.0000000"
+        "start":  "2026-12-31T01:00:00.0000000",
+        "title":  "10 Years of New Year\u0027s Eve Live",
+        "desc":  "From Anderson\u0027s biggest giggles to Andy\u0027s wildest rants, Anderson Cooper and Andy Cohen look back on 10 years of New Year\u0027s Eve, celebrating the unscripted moments and unmistakable chemistry behind a beloved tradition.",
+        "end":  "2026-12-31T02:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T02:00:00.0000000",
-        "title":  "Live: The Source With Kaitlan Collins",
-        "desc":  "Kaitlan Collins is chasing the facts, asking the tough questions and connecting with her sources.",
-        "end":  "2026-12-30T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T03:00:00.0000000",
+        "start":  "2026-12-31T02:00:00.0000000",
         "title":  "Live: CNN NewsNight With Abby Phillip",
         "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
-        "end":  "2026-12-30T04:00:00.0000000"
+        "end":  "2026-12-31T03:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T04:00:00.0000000",
+        "start":  "2026-12-31T03:00:00.0000000",
+        "title":  "Live: CNN NewsNight With Abby Phillip",
+        "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
+        "end":  "2026-12-31T04:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T04:00:00.0000000",
         "title":  "Live: The Story Is With Elex Michaelson",
         "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-30T05:00:00.0000000"
+        "end":  "2026-12-31T05:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T05:00:00.0000000",
+        "start":  "2026-12-31T05:00:00.0000000",
         "title":  "Live: The Story Is With Elex Michaelson",
         "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-30T06:00:00.0000000"
+        "end":  "2026-12-31T06:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T06:00:00.0000000",
+        "start":  "2026-12-31T06:00:00.0000000",
         "title":  "Live: The Story Is With Elex Michaelson",
         "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-30T07:00:00.0000000"
+        "end":  "2026-12-31T07:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T07:00:00.0000000",
-        "title":  "Live: CNN Newsroom",
+        "start":  "2026-12-31T07:00:00.0000000",
+        "title":  "CNN Newsroom",
         "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-30T08:00:00.0000000"
+        "end":  "2026-12-31T07:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T08:00:00.0000000",
-        "title":  "Live: CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-30T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T09:00:00.0000000",
-        "title":  "Live: CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-30T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T10:00:00.0000000",
-        "title":  "Live: CNN Headline Express",
-        "desc":  "Brad Smith brings you the biggest headlines and most buzzworthy stories.",
-        "end":  "2026-12-30T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T11:00:00.0000000",
-        "title":  "Live: CNN This Morning",
-        "desc":  "Stories from across the world and conversations with Audie Cornish.",
-        "end":  "2026-12-30T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T12:00:00.0000000",
-        "title":  "Live: CNN News Central",
-        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
-        "end":  "2026-12-30T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T13:00:00.0000000",
-        "title":  "Live: CNN News Central",
-        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
-        "end":  "2026-12-30T13:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T13:30:00.0000000",
-        "title":  "Live: World Sport",
-        "desc":  "Up-to-the-minute sports news, highlights, analysis and interviews with the biggest names in global sport.",
-        "end":  "2026-12-30T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T14:00:00.0000000",
-        "title":  "Live: Connect the World",
-        "desc":  "A journey across the continents.",
-        "end":  "2026-12-30T14:45:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T14:45:00.0000000",
-        "title":  "Live: World Sport",
-        "desc":  "Up-to-the-minute sports news, highlights, analysis and interviews with the biggest names in global sport.",
-        "end":  "2026-12-30T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T15:00:00.0000000",
-        "title":  "Live: Connect the World",
-        "desc":  "A journey across the continents.",
-        "end":  "2026-12-30T15:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T15:30:00.0000000",
+        "start":  "2026-12-31T07:30:00.0000000",
         "title":  "Quest\u0027s World of Wonder",
         "desc":  "Richard shakes off the winter doldrums with a trip to Seville, Spain. He goes sweet on sour oranges in search of his favorite marmalade, and learns that a long-standing Seville tradition requires dressing the part. Richard takes in one of the most Instagrammable landmarks only to discover many people miss the hidden treasure buried below, and he learns the secret to buying some of the best sweets ",
-        "end":  "2026-12-30T16:00:00.0000000"
+        "end":  "2026-12-31T08:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T16:00:00.0000000",
+        "start":  "2026-12-31T08:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2026-12-31T09:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T09:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2026-12-31T10:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T10:00:00.0000000",
+        "title":  "Live: K-Everything",
+        "desc":  "K-barbecue might have put Korean food on the map, but it\u0027s just one part of the country\u0027s richly diverse cuisine; top chefs are digging into Korea\u0027s history to make the most of what\u0027s available and transforming fine dining across the world; Daniel Dae Kim explores the meteoric rise of Korean food.",
+        "end":  "2026-12-31T11:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T11:00:00.0000000",
+        "title":  "Live: CNN This Morning",
+        "desc":  "Stories from across the world and conversations with Audie Cornish.",
+        "end":  "2026-12-31T12:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T12:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T13:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T13:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T14:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T14:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T15:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T15:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T16:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T16:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T17:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T17:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T18:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T18:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T19:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T19:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T20:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T20:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T21:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T21:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T22:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T22:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2026-12-31T23:00:00.0000000"
+    },
+    {
+        "start":  "2026-12-31T23:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2027-01-01T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T00:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live Around the World",
+        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "end":  "2027-01-01T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T01:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
+        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
+        "end":  "2027-01-01T02:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T02:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
+        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
+        "end":  "2027-01-01T03:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T03:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
+        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
+        "end":  "2027-01-01T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T04:00:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
+        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
+        "end":  "2027-01-01T04:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T04:30:00.0000000",
+        "title":  "Live: World Sport",
+        "desc":  "Up-to-the-minute sports news, highlights, analysis and interviews with the biggest names in global sport.",
+        "end":  "2027-01-01T05:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T05:00:00.0000000",
+        "title":  "The Story Is With Elex Michaelson",
+        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
+        "end":  "2027-01-01T05:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T05:30:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live",
+        "desc":  "Sara Sidner and Cari Champion continue CNN\u0027s New Year\u0027s Eve Live celebration live from Austin, Texas with special guests and performances from around the country.",
+        "end":  "2027-01-01T07:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:05:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T07:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:30:00.0000000",
+        "title":  "Quest\u0027s World of Wonder",
+        "desc":  "Richard explores Sydney\u0027s most iconic locations through a mix of physical challenge, cultural discovery, food, and local character. From panoramic landmarks and rich First Nations storytelling to Australia\u0027s celebrated culinary traditions and the laid-back coastal lifestyle, he immerses himself in the spirit of the city and the people who shape it.",
+        "end":  "2027-01-01T08:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T08:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:30:00.0000000",
+        "title":  "Innovate",
+        "desc":  "South African designers explore carbon-negative building systems while also building opportunity; a U.S. pioneer in earth-friendly packaging relies on the magic of mushrooms to create a better bacon while a startup in Japan turns that same tech into biodegradable leather; a Japanese entrepreneur takes vertical farming to new heights by growing the perfect strawberry.",
+        "end":  "2027-01-01T09:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T09:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T10:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T10:00:00.0000000",
+        "title":  "K-Everything",
+        "desc":  "Many people want the polished appearance of K-pop idols; Daniel Dae Kim realizes how modernization and political changes root appearance-consciousness in Korean society.",
+        "end":  "2027-01-01T11:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T11:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T12:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T12:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T13:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T13:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T13:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T13:30:00.0000000",
+        "title":  "World Sport Special",
+        "desc":  "In 2026, the International Tennis Hall of Fame inducted one of the greatest players in the sport\u0027s history, Roger Federer. The Swiss legend spoke about the honor in a wide-ranging interview with Don Riddell as the likes of Federer and the current crop of tennis superstars continue to entertain, both on and off the court.",
+        "end":  "2027-01-01T14:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T14:00:00.0000000",
+        "title":  "Live: Connect the World",
+        "desc":  "A journey across the continents.",
+        "end":  "2027-01-01T14:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T14:30:00.0000000",
+        "title":  "Tech for Good",
+        "desc":  "They feed us, sustain us, and produce the oxygen we breathe. From farms to forests, agriculture is the foundation of life itself. Meet the young innovators developing technology to make the agriculture industry smarter, greener, and more resilient. From robot harvesters to self-burying seeds, we dive into the future of farming and reforestation - designed, coded, and cultivated by the next generat",
+        "end":  "2027-01-01T15:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T15:00:00.0000000",
+        "title":  "Live: The Situation Room",
+        "desc":  "Wolf Blitzer and Pamela Brown are in the command center for breaking news, politics and extraordinary reports from around the world.",
+        "end":  "2027-01-01T16:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T16:00:00.0000000",
         "title":  "Live: One World With Zain Asher",
         "desc":  "A fresh and inclusive take on the top stories from Africa, Europe and beyond, giving every continent an equal voice.",
-        "end":  "2026-12-30T17:00:00.0000000"
+        "end":  "2027-01-01T16:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T17:00:00.0000000",
-        "title":  "Live: One World With Zain Asher",
-        "desc":  "A fresh and inclusive take on the top stories from Africa, Europe and beyond, giving every continent an equal voice.",
-        "end":  "2026-12-30T17:45:00.0000000"
+        "start":  "2027-01-01T16:30:00.0000000",
+        "title":  "The Link",
+        "desc":  "Taking a look at how a continent-wide educational ecosystem is creating a pipeline to the continent\u0027s tech talent, exploring how emerging technology is revolutionizing access for the deaf and hard of hearing population in Kenya, and seeing the innovations and platforms powering the scaling of training for surgeons and medical professionals.",
+        "end":  "2027-01-01T17:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T17:45:00.0000000",
-        "title":  "Marketplace Africa",
-        "desc":  "Businesses across the continent are looking to bridge the gap when it comes to healthcare access.We take a look at how companies like Zuri Health in East Africa and MDaaS in West Africa are building healthcare systems that they say are accessible and low-cost.Also: Founded as a small family business in the 1960s, Chandaria Group has since grown to become East and Central Africa\u0027s largest tissue an",
-        "end":  "2026-12-30T18:00:00.0000000"
+        "start":  "2027-01-01T17:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "As artificial intelligence becomes more ingrained in everyday life and public alarm grows, John Berman explores the tension between the technology\u0027s extraordinary promises and the risks of it advancing faster than our ability to control it.",
+        "end":  "2027-01-01T18:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T18:00:00.0000000",
+        "start":  "2027-01-01T18:00:00.0000000",
         "title":  "Amanpour",
         "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
-        "end":  "2026-12-30T19:00:00.0000000"
+        "end":  "2027-01-01T19:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T19:00:00.0000000",
+        "start":  "2027-01-01T19:00:00.0000000",
         "title":  "Live: Isa Soares Tonight",
         "desc":  "Isa Soares brings together CNN\u0027s world-class journalists with top newsmakers and experts to help viewers navigate the complex events shaping our present and our future.",
-        "end":  "2026-12-30T20:00:00.0000000"
+        "end":  "2027-01-01T19:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T20:00:00.0000000",
-        "title":  "Live: What We Know With Max Foster",
-        "desc":  "Max Foster has a definitive roundup of the day\u0027s top stories, giving you the urgent need-to-know context; a deeper dive into the questions sparking debate around the world.",
-        "end":  "2026-12-30T21:00:00.0000000"
+        "start":  "2027-01-01T19:30:00.0000000",
+        "title":  "Seasons",
+        "desc":  "In a world shaped by algorithms, mass production and endless choice, what is good taste, and where do you find it? Laura Jackson meets people in the business of taste-making and explores the trend of pushing back against our overloaded cultural landscape.",
+        "end":  "2027-01-01T20:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T21:00:00.0000000",
+        "start":  "2027-01-01T20:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "Nick Paton Walsh explores the doomsday prepper movement, a once fringe subculture now embraced by 20 million Americans; drawing on his experience covering conflict, he tests his survival skills with those preparing for disaster.",
+        "end":  "2027-01-01T21:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T21:00:00.0000000",
         "title":  "Live: Quest Means Business",
         "desc":  "Richard Quest offers a dynamic look at the day\u0027s global business stories.",
-        "end":  "2026-12-30T22:00:00.0000000"
+        "end":  "2027-01-01T21:30:00.0000000"
     },
     {
-        "start":  "2026-12-30T22:00:00.0000000",
-        "title":  "The Lead With Jake Tapper",
-        "desc":  "Jake Tapper covers all the day\u0027s top stories around the country and the globe, from politics to money and sports to popular culture.",
-        "end":  "2026-12-30T22:30:00.0000000"
+        "start":  "2027-01-01T21:30:00.0000000",
+        "title":  "Answering Tomorrow",
+        "desc":  "Lifespans are increasing at an unprecedented pace; it\u0027s no longer enough to ask if people are going to live to 150 but whether the world is prepared to; from quantum machines and genome projects in Abu Dhabi, to Japan\u0027s \u0027blue-zones\u0027, CNN\u0027s Hanako Montgomery explores the question of longevity, and how different places around the world are preparing for people to live longer.",
+        "end":  "2027-01-01T22:00:00.0000000"
     },
     {
-        "start":  "2026-12-30T22:30:00.0000000",
-        "title":  "Live: World Sport",
-        "desc":  "Up-to-the-minute sports news, highlights, analysis and interviews with the biggest names in global sport.",
-        "end":  "2026-12-30T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-30T23:00:00.0000000",
+        "start":  "2027-01-01T22:00:00.0000000",
         "title":  "Live: The Lead With Jake Tapper",
         "desc":  "Jake Tapper covers all the day\u0027s top stories around the country and the globe, from politics to money and sports to popular culture.",
-        "end":  "2026-12-31T00:00:00.0000000"
+        "end":  "2027-01-01T22:30:00.0000000"
     },
     {
-        "start":  "2026-12-31T00:00:00.0000000",
-        "title":  "Live: Erin Burnett OutFront",
-        "desc":  "Erin Burnett stays ahead of the headlines, delivering a show that\u0027s in-depth and informative with compelling interviews, lively debates and analysis of situations.",
-        "end":  "2026-12-31T01:00:00.0000000"
+        "start":  "2027-01-01T22:30:00.0000000",
+        "title":  "World Sport Special",
+        "desc":  "It\u0027s been a monumental year in global football, with the North America World Cup taking center stage in the summer, followed by two icons of the game, Lionel Messi and Cristiano Ronaldo, retiring from the international stage. Amanda Davies looks back on a busy period for the planet\u0027s biggest sport, which included big interviews with Kylian MbappÃ© and Harry Kane.",
+        "end":  "2027-01-01T23:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T01:00:00.0000000",
-        "title":  "10 Years of New Year\u0027s Eve Live",
-        "desc":  "From Anderson\u0027s biggest giggles to Andy\u0027s wildest rants, Anderson Cooper and Andy Cohen look back on 10 years of New Year\u0027s Eve, celebrating the unscripted moments and unmistakable chemistry behind a beloved tradition.",
-        "end":  "2026-12-31T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T02:00:00.0000000",
-        "title":  "Live: CNN NewsNight With Abby Phillip",
-        "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
-        "end":  "2026-12-31T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T03:00:00.0000000",
-        "title":  "Live: CNN NewsNight With Abby Phillip",
-        "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
-        "end":  "2026-12-31T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T05:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T06:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:30:00.0000000",
-        "title":  "Quest\u0027s World of Wonder",
-        "desc":  "Richard shakes off the winter doldrums with a trip to Seville, Spain. He goes sweet on sour oranges in search of his favorite marmalade, and learns that a long-standing Seville tradition requires dressing the part. Richard takes in one of the most Instagrammable landmarks only to discover many people miss the hidden treasure buried below, and he learns the secret to buying some of the best sweets ",
-        "end":  "2026-12-31T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T08:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T09:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T10:00:00.0000000",
-        "title":  "Live: K-Everything",
-        "desc":  "K-barbecue might have put Korean food on the map, but it\u0027s just one part of the country\u0027s richly diverse cuisine; top chefs are digging into Korea\u0027s history to make the most of what\u0027s available and transforming fine dining across the world; Daniel Dae Kim explores the meteoric rise of Korean food.",
-        "end":  "2026-12-31T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T11:00:00.0000000",
-        "title":  "Live: CNN This Morning",
-        "desc":  "Stories from across the world and conversations with Audie Cornish.",
-        "end":  "2026-12-31T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T12:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T13:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T14:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T15:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T16:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T17:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T18:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T19:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T20:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T21:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T22:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T23:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2027-01-01T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
+        "start":  "2027-01-01T23:00:00.0000000",
+        "title":  "Live: The Lead With Jake Tapper",
+        "desc":  "Jake Tapper covers all the day\u0027s top stories around the country and the globe, from politics to money and sports to popular culture.",
         "end":  "2027-01-02T00:00:00.0000000"
     },
     {
-        "start":  "2026-12-31T00:00:00.0000000",
-        "title":  "Live: Erin Burnett OutFront",
-        "desc":  "Erin Burnett stays ahead of the headlines, delivering a show that\u0027s in-depth and informative with compelling interviews, lively debates and analysis of situations.",
-        "end":  "2026-12-31T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T01:00:00.0000000",
-        "title":  "10 Years of New Year\u0027s Eve Live",
-        "desc":  "From Anderson\u0027s biggest giggles to Andy\u0027s wildest rants, Anderson Cooper and Andy Cohen look back on 10 years of New Year\u0027s Eve, celebrating the unscripted moments and unmistakable chemistry behind a beloved tradition.",
-        "end":  "2026-12-31T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T02:00:00.0000000",
-        "title":  "Live: CNN NewsNight With Abby Phillip",
-        "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
-        "end":  "2026-12-31T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T03:00:00.0000000",
-        "title":  "Live: CNN NewsNight With Abby Phillip",
-        "desc":  "Abby Phillip leads a roundtable discussion on the day\u0027s biggest stories and issues shaping our world.",
-        "end":  "2026-12-31T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T05:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T05:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T06:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T06:00:00.0000000",
-        "title":  "Live: The Story Is With Elex Michaelson",
-        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2026-12-31T07:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T07:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:30:00.0000000",
-        "title":  "Quest\u0027s World of Wonder",
-        "desc":  "Richard shakes off the winter doldrums with a trip to Seville, Spain. He goes sweet on sour oranges in search of his favorite marmalade, and learns that a long-standing Seville tradition requires dressing the part. Richard takes in one of the most Instagrammable landmarks only to discover many people miss the hidden treasure buried below, and he learns the secret to buying some of the best sweets ",
-        "end":  "2026-12-31T08:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T08:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T09:00:00.0000000",
-        "title":  "CNN Newsroom",
-        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
-        "end":  "2026-12-31T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T10:00:00.0000000",
-        "title":  "Live: K-Everything",
-        "desc":  "K-barbecue might have put Korean food on the map, but it\u0027s just one part of the country\u0027s richly diverse cuisine; top chefs are digging into Korea\u0027s history to make the most of what\u0027s available and transforming fine dining across the world; Daniel Dae Kim explores the meteoric rise of Korean food.",
-        "end":  "2026-12-31T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T11:00:00.0000000",
-        "title":  "Live: CNN This Morning",
-        "desc":  "Stories from across the world and conversations with Audie Cornish.",
-        "end":  "2026-12-31T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T12:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T13:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T13:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T14:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T15:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T16:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T17:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T18:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T19:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T20:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T21:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T22:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2026-12-31T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T23:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2027-01-01T00:00:00.0000000"
+        "start":  "2027-01-02T00:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-03T00:00:00.0000000"
     },
     {
         "start":  "2027-01-01T00:00:00.0000000",
@@ -519,48 +393,234 @@
         "start":  "2027-01-01T05:00:00.0000000",
         "title":  "The Story Is With Elex Michaelson",
         "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
+        "end":  "2027-01-01T05:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T05:30:00.0000000",
+        "title":  "CNN New Year\u0027s Eve Live",
+        "desc":  "Sara Sidner and Cari Champion continue CNN\u0027s New Year\u0027s Eve Live celebration live from Austin, Texas with special guests and performances from around the country.",
+        "end":  "2027-01-01T07:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:05:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T07:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T07:30:00.0000000",
+        "title":  "Quest\u0027s World of Wonder",
+        "desc":  "Richard explores Sydney\u0027s most iconic locations through a mix of physical challenge, cultural discovery, food, and local character. From panoramic landmarks and rich First Nations storytelling to Australia\u0027s celebrated culinary traditions and the laid-back coastal lifestyle, he immerses himself in the spirit of the city and the people who shape it.",
+        "end":  "2027-01-01T08:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T08:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T08:30:00.0000000",
+        "title":  "Innovate",
+        "desc":  "South African designers explore carbon-negative building systems while also building opportunity; a U.S. pioneer in earth-friendly packaging relies on the magic of mushrooms to create a better bacon while a startup in Japan turns that same tech into biodegradable leather; a Japanese entrepreneur takes vertical farming to new heights by growing the perfect strawberry.",
+        "end":  "2027-01-01T09:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T09:00:00.0000000",
+        "title":  "CNN Newsroom",
+        "desc":  "\"CNN Newsroom\" presents the day\u0027s headlines and breaking stories live from CNN headquarters in Atlanta. The rotating cast of anchors and contributors includes Carol Costello, Kyra Phillips, Suzanne Malveaux, Brooke Baldwin, Randi Kaye and Fredricka Whitfield.",
+        "end":  "2027-01-01T10:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T10:00:00.0000000",
+        "title":  "K-Everything",
+        "desc":  "Many people want the polished appearance of K-pop idols; Daniel Dae Kim realizes how modernization and political changes root appearance-consciousness in Korean society.",
+        "end":  "2027-01-01T11:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T11:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T12:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T12:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T13:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T13:00:00.0000000",
+        "title":  "Live: CNN News Central",
+        "desc":  "The latest news from around the world live from CNN\u0027s immersive news hub with John Berman, Kate Bolduan and Sara Sidner.",
+        "end":  "2027-01-01T13:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T13:30:00.0000000",
+        "title":  "World Sport Special",
+        "desc":  "In 2026, the International Tennis Hall of Fame inducted one of the greatest players in the sport\u0027s history, Roger Federer. The Swiss legend spoke about the honor in a wide-ranging interview with Don Riddell as the likes of Federer and the current crop of tennis superstars continue to entertain, both on and off the court.",
+        "end":  "2027-01-01T14:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T14:00:00.0000000",
+        "title":  "Live: Connect the World",
+        "desc":  "A journey across the continents.",
+        "end":  "2027-01-01T14:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T14:30:00.0000000",
+        "title":  "Tech for Good",
+        "desc":  "They feed us, sustain us, and produce the oxygen we breathe. From farms to forests, agriculture is the foundation of life itself. Meet the young innovators developing technology to make the agriculture industry smarter, greener, and more resilient. From robot harvesters to self-burying seeds, we dive into the future of farming and reforestation - designed, coded, and cultivated by the next generat",
+        "end":  "2027-01-01T15:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T15:00:00.0000000",
+        "title":  "Live: The Situation Room",
+        "desc":  "Wolf Blitzer and Pamela Brown are in the command center for breaking news, politics and extraordinary reports from around the world.",
+        "end":  "2027-01-01T16:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T16:00:00.0000000",
+        "title":  "Live: One World With Zain Asher",
+        "desc":  "A fresh and inclusive take on the top stories from Africa, Europe and beyond, giving every continent an equal voice.",
+        "end":  "2027-01-01T16:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T16:30:00.0000000",
+        "title":  "The Link",
+        "desc":  "Taking a look at how a continent-wide educational ecosystem is creating a pipeline to the continent\u0027s tech talent, exploring how emerging technology is revolutionizing access for the deaf and hard of hearing population in Kenya, and seeing the innovations and platforms powering the scaling of training for surgeons and medical professionals.",
+        "end":  "2027-01-01T17:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T17:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "As artificial intelligence becomes more ingrained in everyday life and public alarm grows, John Berman explores the tension between the technology\u0027s extraordinary promises and the risks of it advancing faster than our ability to control it.",
+        "end":  "2027-01-01T18:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T18:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-01T19:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T19:00:00.0000000",
+        "title":  "Live: Isa Soares Tonight",
+        "desc":  "Isa Soares brings together CNN\u0027s world-class journalists with top newsmakers and experts to help viewers navigate the complex events shaping our present and our future.",
+        "end":  "2027-01-01T19:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T19:30:00.0000000",
+        "title":  "Seasons",
+        "desc":  "In a world shaped by algorithms, mass production and endless choice, what is good taste, and where do you find it? Laura Jackson meets people in the business of taste-making and explores the trend of pushing back against our overloaded cultural landscape.",
+        "end":  "2027-01-01T20:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T20:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "Nick Paton Walsh explores the doomsday prepper movement, a once fringe subculture now embraced by 20 million Americans; drawing on his experience covering conflict, he tests his survival skills with those preparing for disaster.",
+        "end":  "2027-01-01T21:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T21:00:00.0000000",
+        "title":  "Live: Quest Means Business",
+        "desc":  "Richard Quest offers a dynamic look at the day\u0027s global business stories.",
+        "end":  "2027-01-01T21:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T21:30:00.0000000",
+        "title":  "Answering Tomorrow",
+        "desc":  "Lifespans are increasing at an unprecedented pace; it\u0027s no longer enough to ask if people are going to live to 150 but whether the world is prepared to; from quantum machines and genome projects in Abu Dhabi, to Japan\u0027s \u0027blue-zones\u0027, CNN\u0027s Hanako Montgomery explores the question of longevity, and how different places around the world are preparing for people to live longer.",
+        "end":  "2027-01-01T22:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T22:00:00.0000000",
+        "title":  "Live: The Lead With Jake Tapper",
+        "desc":  "Jake Tapper covers all the day\u0027s top stories around the country and the globe, from politics to money and sports to popular culture.",
+        "end":  "2027-01-01T22:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T22:30:00.0000000",
+        "title":  "World Sport Special",
+        "desc":  "It\u0027s been a monumental year in global football, with the North America World Cup taking center stage in the summer, followed by two icons of the game, Lionel Messi and Cristiano Ronaldo, retiring from the international stage. Amanda Davies looks back on a busy period for the planet\u0027s biggest sport, which included big interviews with Kylian MbappÃ© and Harry Kane.",
+        "end":  "2027-01-01T23:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-01T23:00:00.0000000",
+        "title":  "Live: The Lead With Jake Tapper",
+        "desc":  "Jake Tapper covers all the day\u0027s top stories around the country and the globe, from politics to money and sports to popular culture.",
         "end":  "2027-01-02T00:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T00:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live Around the World",
-        "desc":  "Watch the clock strike midnight around the world as CNN celebrates New Year\u0027s Eve with performances and celebrations from Hong Kong, to Abu Dhabi, to Paris and London and more.",
-        "end":  "2027-01-01T01:00:00.0000000"
+        "start":  "2027-01-02T00:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-02T01:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T01:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
-        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
-        "end":  "2027-01-01T02:00:00.0000000"
+        "start":  "2027-01-02T01:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "Fifty years after its founding, Bill Weir takes viewers inside Apple, one of the most influential, profitable, and iconic companies ever, tracing its history, most consequential moments, and ongoing cultural impact.",
+        "end":  "2027-01-02T02:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T02:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
-        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
-        "end":  "2027-01-01T03:00:00.0000000"
+        "start":  "2027-01-02T02:00:00.0000000",
+        "title":  "Dr. Sanjay Gupta Reports: Animal Pharm",
+        "desc":  "Xenotransplantation, or transplanting animal organs into humans, could be on the precipice of a breakthrough, and Dr. Sanjay Gupta is speaking with the doctors, geneticists and ethicists on the cutting edge of this groundbreaking research.",
+        "end":  "2027-01-02T03:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T03:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
-        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
-        "end":  "2027-01-01T04:00:00.0000000"
+        "start":  "2027-01-02T03:00:00.0000000",
+        "title":  "Zuckerberg: Facebook and the Cost of Connection",
+        "desc":  "When Facebook launched in 2004, it changed our world; suddenly we could connect with anyone, anywhere; but that power also brought fake news, hate speech and harm to many teens impacting Facebook and Mark Zuckerberg\u0027s complicated legacy.",
+        "end":  "2027-01-02T04:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T04:00:00.0000000",
-        "title":  "CNN New Year\u0027s Eve Live With Anderson Cooper and Andy Cohen",
-        "desc":  "Anderson Cooper and Andy Cohen co-host their 10th CNN\u0027s New Year\u0027s Eve Live celebration from Times Square in New York City with special guests and performances including Colman Domingo, Ricky Martin, Tim McGraw, Ashe \u0026 Patti LaBelle.",
-        "end":  "2027-01-01T04:30:00.0000000"
+        "start":  "2027-01-02T04:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-02T05:00:00.0000000"
     },
     {
-        "start":  "2027-01-01T04:30:00.0000000",
-        "title":  "Live: World Sport",
-        "desc":  "Up-to-the-minute sports news, highlights, analysis and interviews with the biggest names in global sport.",
-        "end":  "2027-01-01T05:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T05:00:00.0000000",
-        "title":  "The Story Is With Elex Michaelson",
+        "start":  "2027-01-02T05:00:00.0000000",
+        "title":  "Live: The Story Is With Elex Michaelson",
         "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
-        "end":  "2027-01-02T00:00:00.0000000"
+        "end":  "2027-01-03T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T00:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-02T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T01:00:00.0000000",
+        "title":  "The Whole Story With Anderson Cooper",
+        "desc":  "Fifty years after its founding, Bill Weir takes viewers inside Apple, one of the most influential, profitable, and iconic companies ever, tracing its history, most consequential moments, and ongoing cultural impact.",
+        "end":  "2027-01-02T02:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T02:00:00.0000000",
+        "title":  "Dr. Sanjay Gupta Reports: Animal Pharm",
+        "desc":  "Xenotransplantation, or transplanting animal organs into humans, could be on the precipice of a breakthrough, and Dr. Sanjay Gupta is speaking with the doctors, geneticists and ethicists on the cutting edge of this groundbreaking research.",
+        "end":  "2027-01-02T03:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T03:00:00.0000000",
+        "title":  "Zuckerberg: Facebook and the Cost of Connection",
+        "desc":  "When Facebook launched in 2004, it changed our world; suddenly we could connect with anyone, anywhere; but that power also brought fake news, hate speech and harm to many teens impacting Facebook and Mark Zuckerberg\u0027s complicated legacy.",
+        "end":  "2027-01-02T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T04:00:00.0000000",
+        "title":  "Amanpour",
+        "desc":  "Hard-hitting interviews with the world\u0027s leading newsmakers showcased in the network\u0027s flagship daily news and current affairs program hosted by Christiane Amanpour.",
+        "end":  "2027-01-02T05:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-02T05:00:00.0000000",
+        "title":  "Live: The Story Is With Elex Michaelson",
+        "desc":  "Elex Michaelson tackles the breaking stories making headlines with sharp analysis, fresh perspective and a dose of humor.",
+        "end":  "2027-01-03T00:00:00.0000000"
     }
 ]
