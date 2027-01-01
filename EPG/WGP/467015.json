@@ -1,359 +1,5 @@
 [
     {
-        "start":  "2026-12-31T00:00:00.0000000",
-        "title":  "News 4 NY at 7",
-        "desc":  "Stay informed with the breaking news and headlines.",
-        "end":  "2026-12-31T00:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T00:30:00.0000000",
-        "title":  "New York Live Tonight",
-        "desc":  "New York Live Tonight brings you celebrity interviews and discusses recipes, beauty, fashion and current events pertinent to the tri-state region.",
-        "end":  "2026-12-31T01:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T01:00:00.0000000",
-        "title":  "Chicago Fire",
-        "desc":  "Firehouse 51 is called to an airfield when a passenger jet suddenly goes silent midair, triggering a high-stakes emergency; their discovery cracks open a bigger and deadlier mystery with consequences that could put countless lives in jeopardy.",
-        "end":  "2026-12-31T02:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T02:00:00.0000000",
-        "title":  "Chicago Med",
-        "desc":  "The doctors at Gaffney are thrust into a race against time as they work to unravel a baffling medical mystery linked to the passenger jet, while lives hang in the balance.",
-        "end":  "2026-12-31T03:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T03:00:00.0000000",
-        "title":  "Chicago P.D.",
-        "desc":  "An airfield emergency triggers a deeper mystery involving a passenger plane, propelling the Intelligence Unit into a high-stakes pursuit of the culprit, all under the sharp eye of the FBI.",
-        "end":  "2026-12-31T04:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:00:00.0000000",
-        "title":  "Live: News 4 NY at 11",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-31T04:34:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T04:34:00.0000000",
-        "title":  "The Tonight Show Starring Jimmy Fallon",
-        "desc":  "Actor Arnold Schwarzenegger; actor Jack Lowden; casting director John Papsidera; author and magician Oz Pearlman; cameo by Julio Torres.",
-        "end":  "2026-12-31T05:35:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T05:35:00.0000000",
-        "title":  "Late Night With Seth Meyers",
-        "desc":  "Actor Adam Driver; actress Betty Gilpin.",
-        "end":  "2026-12-31T06:34:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T06:34:00.0000000",
-        "title":  "News 4 NY at 11",
-        "desc":  "Local and regional news.",
-        "end":  "2026-12-31T07:09:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:09:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
-        "end":  "2026-12-31T07:39:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T07:39:00.0000000",
-        "title":  "Top Story With Tom Llamas",
-        "desc":  "Reporting of breaking news and developing stories in real time.",
-        "end":  "2026-12-31T08:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T08:30:00.0000000",
-        "title":  "New York Live Tonight",
-        "desc":  "New York Live Tonight brings you celebrity interviews and discusses recipes, beauty, fashion and current events pertinent to the tri-state region.",
-        "end":  "2026-12-31T09:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T09:00:00.0000000",
-        "title":  "Early Today",
-        "desc":  "This early-morning news covers overnight events, breaking domestic and international news as well as a preview of the day\u0027s anticipated events. The program also presents regular reports from the worlds of business, entertainment and sports.",
-        "end":  "2026-12-31T09:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T09:30:00.0000000",
-        "title":  "Today in New York",
-        "desc":  "The local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T10:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T10:00:00.0000000",
-        "title":  "Today in New York",
-        "desc":  "The local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T11:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T11:00:00.0000000",
-        "title":  "Today in New York @ 6AM",
-        "desc":  "The latest local news, weather and investigative stories impacting the community.",
-        "end":  "2026-12-31T12:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T12:00:00.0000000",
-        "title":  "Today",
-        "desc":  "News headlines, interviews, and stories intended to inform, entertain, inspire and set the agenda each morning for Americans and help viewers with their finances, health and well-being.",
-        "end":  "2026-12-31T14:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T14:00:00.0000000",
-        "title":  "Today 3rd Hour",
-        "desc":  "A news program intended to inform, entertain, inspire and set the agenda each morning, offering news, weather reports, and interviews with newsmakers from the worlds of politics, business, media, entertainment and sports.",
-        "end":  "2026-12-31T15:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T15:00:00.0000000",
-        "title":  "Today With Jenna \u0026 Sheinelle",
-        "desc":  "America\u0027s feel-good morning show with big stars and sweet surprises; Jenna Bush Hager and Sheinelle Jones host an hour of heartfelt connection, inspirational stories, fun and laughs.",
-        "end":  "2026-12-31T16:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T16:00:00.0000000",
-        "title":  "Live: News 4 NY at 11AM",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T16:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T16:30:00.0000000",
-        "title":  "New York Live",
-        "desc":  "Celebrity interviews and discussing recipes, beauty, fashion and current events pertinent to the tri-state region.",
-        "end":  "2026-12-31T17:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T17:00:00.0000000",
-        "title":  "NBC News Daily",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
-        "end":  "2026-12-31T18:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T18:00:00.0000000",
-        "title":  "Dateline",
-        "desc":  "When a soldier vanishes from Fort Hood, her family do everything they can to bring attention to her disappearance; Secretary of the Army Ryan McCarthy speaks about the investigation and allegations of sexual assault in the military.",
-        "end":  "2026-12-31T19:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T19:00:00.0000000",
-        "title":  "NBC News Daily",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
-        "end":  "2026-12-31T20:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T20:00:00.0000000",
-        "title":  "Live: News Zone",
-        "desc":  "News, as it happens; raw coverage and inside access from the tri-state and beyond.",
-        "end":  "2026-12-31T21:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T21:00:00.0000000",
-        "title":  "Live: News 4 NY at 4",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T21:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T21:30:00.0000000",
-        "title":  "Live: News 4 NY at 4:30",
-        "desc":  "NY news.",
-        "end":  "2026-12-31T22:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T22:00:00.0000000",
-        "title":  "Live: News 4 NY at 5",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T22:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T22:30:00.0000000",
-        "title":  "Live: News 4 NY at 5:30",
-        "desc":  "NY news.",
-        "end":  "2026-12-31T23:00:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T23:00:00.0000000",
-        "title":  "Live: News 4 NY at 6",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2026-12-31T23:30:00.0000000"
-    },
-    {
-        "start":  "2026-12-31T23:30:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
-        "end":  "2027-01-01T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:00:00.0000000",
-        "title":  "News 4 NY at 7",
-        "desc":  "Stay informed with the breaking news and headlines.",
-        "end":  "2027-01-01T00:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:30:00.0000000",
-        "title":  "New York Live Tonight",
-        "desc":  "New York Live Tonight brings you celebrity interviews and discusses recipes, beauty, fashion and current events pertinent to the tri-state region.",
-        "end":  "2027-01-01T01:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T01:00:00.0000000",
-        "title":  "NBC 100: The Countdown",
-        "desc":  "NBC celebrates its centennial with a countdown of the 100 most memorable moments in its history; from beloved sitcoms and groundbreaking dramas to legendary sports, news, late night and radio, it\u0027s 100 years of unforgettable TV, counting down to one.",
-        "end":  "2027-01-01T02:58:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T02:58:00.0000000",
-        "title":  "News 4 NY at 11",
-        "desc":  "Local and regional news.",
-        "end":  "2027-01-01T03:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T03:30:00.0000000",
-        "title":  "A Toast to 2026!",
-        "desc":  "Hoda Kotb and Jenna Bush Hager ring in the new year with a wide-ranging lineup of actors, athletes, comedians, TV personalities and NBC News talent to look back at the most unforgettable, buzziest and funniest moments of 2026.",
-        "end":  "2027-01-01T05:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T05:30:00.0000000",
-        "title":  "New Year\u0027s Eve Fireworks Around the World 2027",
-        "desc":  "Ringing in 2027 with fireworks from around the globe.",
-        "end":  "2027-01-01T06:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T06:30:00.0000000",
-        "title":  "News 4 NY at 11",
-        "desc":  "Local and regional news.",
-        "end":  "2027-01-01T07:01:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T07:01:00.0000000",
-        "title":  "New Year\u0027s Eve Fireworks Around the World 2027",
-        "desc":  "Ringing in 2027 with fireworks from around the globe.",
-        "end":  "2027-01-01T08:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T08:00:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
-        "end":  "2027-01-01T08:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T08:35:00.0000000",
-        "title":  "New York Live Tonight",
-        "desc":  "New York Live Tonight brings you celebrity interviews and discusses recipes, beauty, fashion and current events pertinent to the tri-state region.",
-        "end":  "2027-01-01T09:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T09:00:00.0000000",
-        "title":  "Early Today",
-        "desc":  "This early-morning news covers overnight events, breaking domestic and international news as well as a preview of the day\u0027s anticipated events. The program also presents regular reports from the worlds of business, entertainment and sports.",
-        "end":  "2027-01-01T09:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T09:30:00.0000000",
-        "title":  "George to the Rescue",
-        "desc":  "George Oliphant comes to the rescue of families in need of renovating their homes.",
-        "end":  "2027-01-01T10:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T10:00:00.0000000",
-        "title":  "Today in New York",
-        "desc":  "The local news, weather and investigative stories impacting your community.",
-        "end":  "2027-01-01T11:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T11:00:00.0000000",
-        "title":  "Today in New York @ 6AM",
-        "desc":  "The latest local news, weather and investigative stories impacting the community.",
-        "end":  "2027-01-01T12:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T12:00:00.0000000",
-        "title":  "Today",
-        "desc":  "New Year\u0027s resolutions look back; 2026 boosts; the year ahead in entertainment; the year ahead in fashion and lifestyle with Jasmine Snow; holiday food: New Year\u0027s brunch with Meredith Hayden.",
-        "end":  "2027-01-01T14:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T14:00:00.0000000",
-        "title":  "Today 3rd Hour",
-        "desc":  "Lomar Farms; Winnie the Pooh celebrates 100 years; artists with disabilities transform work into fashion; Lush bath bombs and hair masks; Uno tournaments.",
-        "end":  "2027-01-01T15:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T15:00:00.0000000",
-        "title":  "Today With Jenna \u0026 Sheinelle",
-        "desc":  "Best of inspirational stories; professional basketball player Jayson Tatum; author Mel Robbins; viral adoption story; surprise reunion for deserving teacher; The X for Boys non-profit organization.",
-        "end":  "2027-01-01T16:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T16:00:00.0000000",
-        "title":  "Live: 138th Rose Parade",
-        "desc":  "Thousands of fans line the streets of Pasadena, California, as gorgeous rose-covered floats and marching bands take part in the 138th Rose Parade.",
-        "end":  "2027-01-01T18:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T18:00:00.0000000",
-        "title":  "Dateline",
-        "desc":  "A teenager\u0027s life is turned upside down by a shocking discovery as what seems like a fatal accident reveals itself to be something much more disturbing.",
-        "end":  "2027-01-01T19:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T19:00:00.0000000",
-        "title":  "NBC News Daily",
-        "desc":  "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
-        "end":  "2027-01-01T20:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T20:00:00.0000000",
-        "title":  "Live: News Zone",
-        "desc":  "News, as it happens; raw coverage and inside access from the tri-state and beyond.",
-        "end":  "2027-01-01T21:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T21:00:00.0000000",
-        "title":  "Live: News 4 NY at 4",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2027-01-01T21:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T21:30:00.0000000",
-        "title":  "Live: News 4 NY at 4:30",
-        "desc":  "NY news.",
-        "end":  "2027-01-01T22:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T22:00:00.0000000",
-        "title":  "Live: News 4 NY at 5",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2027-01-01T22:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T22:30:00.0000000",
-        "title":  "Live: News 4 NY at 5:30",
-        "desc":  "NY news.",
-        "end":  "2027-01-01T23:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T23:00:00.0000000",
-        "title":  "Live: News 4 NY at 6",
-        "desc":  "The latest local news, weather and investigative stories impacting your community.",
-        "end":  "2027-01-01T23:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T23:30:00.0000000",
-        "title":  "NBC Nightly News With Tom Llamas",
-        "desc":  "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
-        "end":  "2027-01-02T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T00:00:00.0000000",
-        "title":  "News 4 NY at 7",
-        "desc":  "Stay informed with the breaking news and headlines.",
-        "end":  "2027-01-03T00:00:00.0000000"
-    },
-    {
         "start":  "2027-01-01T00:00:00.0000000",
         "title":  "News 4 NY at 7",
         "desc":  "Stay informed with the breaking news and headlines.",
@@ -862,6 +508,36 @@
         "title":  "Live: NFL Football",
         "desc":  "The Jaguars host the Commanders in Week 17 NFL action at EverBank Stadium. Washington won the last meeting, 28-22, and hold a four-to-one edge in the last five matchups between these two franchises.",
         "end":  "2027-01-03T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T01:00:00.0000000",
+        "title":  "The Rockford Files",
+        "desc":  "Fresh out of prison and threatened by debtors, Jim Rockford reluctantly takes on a teenager\u0027s infidelity case and quickly finds himself at the center of a high-profile murder plot that puts both him and his young client in the crosshairs.",
+        "end":  "2027-01-03T02:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T02:00:00.0000000",
+        "title":  "Dateline NBC",
+        "desc":  "A 21-year-old college student is found murdered; the case remains cold for nearly 40 years until a new detective uses an innovative method to catch her killer.",
+        "end":  "2027-01-03T03:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T03:00:00.0000000",
+        "title":  "Saturday Night Live",
+        "desc":  "From May 17, 2025: Host Scarlett Johansson; Bad Bunny performs.",
+        "end":  "2027-01-03T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T04:00:00.0000000",
+        "title":  "Live: News 4 NY at 11",
+        "desc":  "Local and regional news.",
+        "end":  "2027-01-03T04:29:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T04:29:00.0000000",
+        "title":  "Saturday Night Live",
+        "desc":  "Live from New York for more than four decades, celebrity hosts join an award-winning ensemble cast to perform comedic sketches, satirical news and digital shorts, alongside popular musical acts; capturing the pop-culture zeitgeist, the show\u0027s sketches and segments often go viral the next day. Over the years, cast members have included Jimmy Fallon, Will Ferrell, Tina Fey, Kate McKinnon, Seth Meyer",
+        "end":  "2027-01-04T00:00:00.0000000"
     },
     {
         "start":  "2027-01-03T01:00:00.0000000",
