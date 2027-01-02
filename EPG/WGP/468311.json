@@ -1,395 +1,5 @@
 [
     {
-        "start":  "2027-01-01T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2027-01-01T00:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T00:30:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2027-01-01T01:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T01:00:00.0000000",
-        "title":  "New Year\u0027s Eve Live: Nashville\u0027s Big Bash",
-        "desc":  "Celebrating the new year with performances by some of the biggest artists in country music, including HARDY, Little Big Town and The Red Clay Strays.",
-        "end":  "2027-01-01T03:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T03:00:00.0000000",
-        "title":  "CBS News New York 11pm",
-        "desc":  "Local news coverage.",
-        "end":  "2027-01-01T03:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T03:30:00.0000000",
-        "title":  "New Year\u0027s Eve Live: Nashville\u0027s Big Bash",
-        "desc":  "Celebrating the new year with performances by some of the biggest artists in country music, including HARDY, Little Big Town and The Red Clay Strays.",
-        "end":  "2027-01-01T06:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T06:05:00.0000000",
-        "title":  "Best of the Best 2026",
-        "desc":  "",
-        "end":  "2027-01-01T07:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T07:05:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Gary Owen; Byron Allen; Caroline Rhea; Tommy Davidson.",
-        "end":  "2027-01-01T07:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T07:35:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2027-01-01T08:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T08:05:00.0000000",
-        "title":  "CBS News Roundup",
-        "desc":  "The headlines one needs to know overnight... plus, a roundup of MoneyWatch, health, consumer and up-to-the-minute technology news, the latest weather, and inspiring stories of kindness and hope.",
-        "end":  "2027-01-01T09:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T09:00:00.0000000",
-        "title":  "CBS News Mornings",
-        "desc":  "CBS News Mornings broadcasts on weekdays and offers viewers up-to-date news, comprehensive weather forecasts, and highlights from the world of sports.",
-        "end":  "2027-01-01T09:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T09:30:00.0000000",
-        "title":  "CBS News New York This Morning 4:30am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2027-01-01T10:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T10:00:00.0000000",
-        "title":  "Snapshot NY: Season of Gratitude",
-        "desc":  "",
-        "end":  "2027-01-01T10:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T10:30:00.0000000",
-        "title":  "Finding Purpose In Parkinson\u0027s",
-        "desc":  "",
-        "end":  "2027-01-01T11:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T11:00:00.0000000",
-        "title":  "CBS News New York This Morning 6am",
-        "desc":  "News coverage to start the day.",
-        "end":  "2027-01-01T12:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T12:00:00.0000000",
-        "title":  "CBS Mornings",
-        "desc":  "Reporting on international news stories, interviews, and in-depth pieces, covering topics from news, sports, climate and technology to race, health, parenting and personal finance.",
-        "end":  "2027-01-01T14:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T14:00:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Cameron Diaz joins Drew and Valerie Bertinelli at the news desk to hit the latest headlines.",
-        "end":  "2027-01-01T14:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T14:30:00.0000000",
-        "title":  "The Drew Barrymore Show",
-        "desc":  "Actors Cameron Diaz, Ed O\u0027Neill, Danielle Brooks, John Higgins and Rhenzy Feliz (\"Bad Day\").",
-        "end":  "2027-01-01T15:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T15:00:00.0000000",
-        "title":  "Let\u0027s Make a Deal",
-        "desc":  "Contestants in quirky costumes bargain with host Wayne Brady, trading for cash or mystery prizes.",
-        "end":  "2027-01-01T16:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T16:00:00.0000000",
-        "title":  "The Price Is Right",
-        "desc":  "Television\u0027s longest-running game show, featuring host Bob Barker, where audience members try to win cash prizes.",
-        "end":  "2027-01-01T17:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T17:00:00.0000000",
-        "title":  "CBS News New York 12pm",
-        "desc":  "Midday news update.",
-        "end":  "2027-01-01T17:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T17:30:00.0000000",
-        "title":  "The Young and the Restless",
-        "desc":  "As Sally and Billy\u0027s wedding begins, a surprise guest joins the festivities.",
-        "end":  "2027-01-01T18:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T18:30:00.0000000",
-        "title":  "The Bold and the Beautiful",
-        "desc":  "Eric Forrester\u0027s new couture line is previewed to the press; publishing mogul Bill Spencer Sr. demands that Ridge stop dating his daughter Caroline before he breaks her heart; Brooke arrives home to her sister Katie.",
-        "end":  "2027-01-01T19:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T19:00:00.0000000",
-        "title":  "Beyond the Gates",
-        "desc":  "Kenny Lattimore sings for New Year\u0027s Eve; the Dupree sisters receive heart-wrenching news; Ted and Shanice\u0027s friendship takes a turn; Chelsea schemes while Ashley and Derek have an awkward conversation.",
-        "end":  "2027-01-01T20:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T20:00:00.0000000",
-        "title":  "Judge Judy",
-        "desc":  "A woman accuses her boyfriend of taking her money to pay for legal fees to get custody of his 7-year-old child; a man sues his son for repayment of personal loans.",
-        "end":  "2027-01-01T20:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T20:30:00.0000000",
-        "title":  "Adam\u0027s Law",
-        "desc":  "A car buyer wants to unwind a deal after discovering what she says is a hidden lien; the seller says the vehicle\u0027s title is clear.",
-        "end":  "2027-01-01T21:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T21:00:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "A woman says her roommate always found excuses not to pay utilities, while he says he always drove her around and paid for other expenses.",
-        "end":  "2027-01-01T21:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T21:30:00.0000000",
-        "title":  "Hot Bench",
-        "desc":  "Twin sisters battle over a car loan after the vehicle is stolen and an insurance company payout disappears; one says she financed the car and was left paying debt, while the other says past loans cancel out what\u0027s owed.",
-        "end":  "2027-01-01T22:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T22:00:00.0000000",
-        "title":  "CBS News New York 5pm",
-        "desc":  "Evening news coverage.",
-        "end":  "2027-01-01T22:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T22:30:00.0000000",
-        "title":  "Snapshot NY: Season of Gratitude",
-        "desc":  "",
-        "end":  "2027-01-01T23:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T23:00:00.0000000",
-        "title":  "CBS News New York 6pm",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2027-01-01T23:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-01T23:30:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2027-01-02T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T00:00:00.0000000",
-        "title":  "Inside Edition",
-        "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
-        "end":  "2027-01-02T00:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T00:30:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2027-01-02T01:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T01:00:00.0000000",
-        "title":  "Sheriff Country",
-        "desc":  "When a courthouse security test ends in a shocking murder, Sheriff Mickey Fox uncovers a dangerous conspiracy reaching deep into Edgewater\u0027s justice system.",
-        "end":  "2027-01-02T02:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T02:00:00.0000000",
-        "title":  "Fire Country",
-        "desc":  "As Edgewater celebrates its annual Founders\u0027 Day festival, a catastrophic sinkhole opens beneath Main Street, trapping residents underground and forcing Station 42 into a high-stakes rescue; a mysterious former firefighter arrives in Edgewater.",
-        "end":  "2027-01-02T03:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T03:00:00.0000000",
-        "title":  "Boston Blue",
-        "desc":  "A drive-by shooting at the church pulls Lena and Danny into the complicated past of one of Reverend Peters\u0027 associates; Mae faces painful revelations about her family; the team manages internal friction.",
-        "end":  "2027-01-02T04:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T04:00:00.0000000",
-        "title":  "CBS News New York 11pm",
-        "desc":  "Local news coverage.",
-        "end":  "2027-01-02T04:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T04:35:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Tiffany Haddish; Joe DeVito; Tom Dreesen; Jeff Wayne.",
-        "end":  "2027-01-02T05:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T05:05:00.0000000",
-        "title":  "Comics Unleashed With Byron Allen",
-        "desc":  "Joe Devito; Jonny Loquasto; George Wallace; Erica Rhodes.",
-        "end":  "2027-01-02T05:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T05:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy, Sheryl Underwood, Brad Williams, Byron Allen, Natasha Leggero and Tommy Davidson.",
-        "end":  "2027-01-02T06:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T06:05:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Guest stars include Adam Carolla, Sheryl Underwood, Bill Engvall, Byron Allen, Caroline Rhea and Brad Williams.",
-        "end":  "2027-01-02T06:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T06:35:00.0000000",
-        "title":  "Funny You Should Ask",
-        "desc":  "Jamie Kennedy; Sheryl Underwood; Gary Owen; Byron Allen; Caroline Rhea; Tommy Davidson.",
-        "end":  "2027-01-02T07:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T07:05:00.0000000",
-        "title":  "Protect Your Family From Identity Theft",
-        "desc":  "Every 5 seconds there\u0027s a victim of identity theft; LifeLock helps alert you, restore your identity, and reimburse lost fundsâ€”leading the way in protecting families every day.",
-        "end":  "2027-01-02T07:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T07:35:00.0000000",
-        "title":  "Bathroom Makeover",
-        "desc":  "Transform your bath affordably in just one day!",
-        "end":  "2027-01-02T08:05:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T08:05:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2027-01-02T08:35:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T08:35:00.0000000",
-        "title":  "Missing",
-        "desc":  "Missing persons cases come from all over the United States.",
-        "end":  "2027-01-02T09:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T09:00:00.0000000",
-        "title":  "Pets.TV",
-        "desc":  "Celebrating people\u0027s love for their pets which is tailor-made for these pet owners; pet news, care, health and lifestyles are among the topics covered.",
-        "end":  "2027-01-02T09:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T09:30:00.0000000",
-        "title":  "Real Green",
-        "desc":  "Zero-emission heating units; recycling paint; recycling garden hoses.",
-        "end":  "2027-01-02T10:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T10:00:00.0000000",
-        "title":  "Judge Judy",
-        "desc":  "A woman regrets giving a complete stranger an SUV and signing over the title without receiving any money; dog owners fight over responsibility after a large, leashed boxer attacks a little Maltese.",
-        "end":  "2027-01-02T10:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T10:30:00.0000000",
-        "title":  "Game Time With Boomer Esiason",
-        "desc":  "Olympic medalists Madison Chock and Evan Bates.",
-        "end":  "2027-01-02T11:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T11:00:00.0000000",
-        "title":  "Lucky Dog: Down Under",
-        "desc":  "A mom must decide if a gentle giant named Harley is the right fit for her two young sons; a couple hoping to complete their family tries to win the trust of Tess, a Staffordshire terrier mix with a traumatic past.",
-        "end":  "2027-01-02T11:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T11:30:00.0000000",
-        "title":  "Dr. Chris: Pet Vet",
-        "desc":  "A bull\u0027s horns begin growing into its skull; a turtle rescue group tackles an epidemic; Neil gets to play while the doctor\u0027s away.",
-        "end":  "2027-01-02T12:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T12:00:00.0000000",
-        "title":  "CBS Saturday Morning",
-        "desc":  "Each Saturday morning, Adriana Diaz and Kelly O\u0027Grady report on the week\u0027s top stories; the broadcast, known for its signature segments The Dish and Saturday Sessions, offers insightful conversations with artists, authors, chefs and musicians.",
-        "end":  "2027-01-02T14:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T14:00:00.0000000",
-        "title":  "CBS News New York Saturday 9am",
-        "desc":  "Weekend news coverage.",
-        "end":  "2027-01-02T15:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T15:00:00.0000000",
-        "title":  "CBS News New York Saturday 10am",
-        "desc":  "Weekend news coverage.",
-        "end":  "2027-01-02T16:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T16:00:00.0000000",
-        "title":  "CBS News New York Saturday 11am",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2027-01-02T16:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T16:30:00.0000000",
-        "title":  "The Point",
-        "desc":  "",
-        "end":  "2027-01-02T17:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T17:00:00.0000000",
-        "title":  "Trademasters",
-        "desc":  "Commercial diving students; women breaking barriers and building careers in the construction trades in Los Angeles; electrical lineworkers competing at the International Lineman\u0027s Rodeo in Kansas.",
-        "end":  "2027-01-02T17:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T17:30:00.0000000",
-        "title":  "The Visioneers With Zay Harding",
-        "desc":  "How electric vehicle batteries get a powerful second life; space-derived smart tires are tested.",
-        "end":  "2027-01-02T18:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T18:00:00.0000000",
-        "title":  "Live: Inside College Basketball",
-        "desc":  "In-depth highlights and analysis of the latest college basketball results and news. Plus profiles of coaches and players from the nation\u0027s elite teams and previews of the top upcoming games.",
-        "end":  "2027-01-02T18:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T18:30:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "From Allen Fieldhouse in Lawrence, Kan.",
-        "end":  "2027-01-02T20:45:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T20:45:00.0000000",
-        "title":  "Live: College Basketball",
-        "desc":  "From Pinnacle Bank Arena in Lincoln, Neb.",
-        "end":  "2027-01-02T23:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T23:00:00.0000000",
-        "title":  "CBS News New York",
-        "desc":  "Stay informed with the latest breaking news and headlines.",
-        "end":  "2027-01-02T23:30:00.0000000"
-    },
-    {
-        "start":  "2027-01-02T23:30:00.0000000",
-        "title":  "CBS Evening News",
-        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
-        "end":  "2027-01-03T00:00:00.0000000"
-    },
-    {
-        "start":  "2027-01-03T00:00:00.0000000",
-        "title":  "Entertainment Tonight",
-        "desc":  "News and features about performers, productions and the milieu.",
-        "end":  "2027-01-04T00:00:00.0000000"
-    },
-    {
         "start":  "2027-01-02T00:00:00.0000000",
         "title":  "Inside Edition",
         "desc":  "A syndicated news magazine includes investigative reports, interviews with newsmakers, human interest stories and celebrity and pop-culture features.",
@@ -627,7 +237,139 @@
         "start":  "2027-01-03T05:05:00.0000000",
         "title":  "Blue Bloods",
         "desc":  "When a video surfaces of cops being harassed by a group of people at a housing complex, Frank orders a raid to round up anyone with an outstanding warrant, against Garrett\u0027s advice.",
+        "end":  "2027-01-03T06:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T06:05:00.0000000",
+        "title":  "Blue Bloods",
+        "desc":  "A video surfaces of officers partaking in a clear case of entrapment; Frank searches for the leaker; Eddie retaliates against a co-worker who is pranking Jamie; Danny and Baez investigate the murder of a tabloid writer.",
+        "end":  "2027-01-03T07:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T07:05:00.0000000",
+        "title":  "The Equalizer",
+        "desc":  "A local motorcycle club seeks McCall and the team\u0027s help in keeping a member out of prison by proving the illegal guns found in his van were planted; Delilah\u0027s father insists on knowing the truth about McCall\u0027s work.",
+        "end":  "2027-01-03T08:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T08:05:00.0000000",
+        "title":  "In Touch With Dr. Charles Stanley",
+        "desc":  "Charles Stanley, pastor of the First Baptist Church in Atlanta, shares his insights on Christian faith and enlightens viewers with spiritual motivation.",
+        "end":  "2027-01-03T08:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T08:35:00.0000000",
+        "title":  "Natural Blood Pressure Management",
+        "desc":  "Unleash the power of My Best Heart\u0027s patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.",
+        "end":  "2027-01-03T09:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T09:00:00.0000000",
+        "title":  "Made in Hollywood",
+        "desc":  "Cameron Diaz; Ed O\u0027Neill; Taraji P. Henson; Danielle Brooks; director Brad Bird; Michael Jai White; Dominic Cooper; Tom Berenger; Tasha Smith; composer Michael Giacchino.",
+        "end":  "2027-01-03T09:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T09:30:00.0000000",
+        "title":  "Inside Edition Weekend",
+        "desc":  "A news magazine show covering entertainment news and celebrity reports; investigative reports dig into top stories and human interest headlines.",
+        "end":  "2027-01-03T10:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T10:00:00.0000000",
+        "title":  "Entertainment Tonight",
+        "desc":  "News and features about performers, productions and the milieu.",
+        "end":  "2027-01-03T11:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T11:00:00.0000000",
+        "title":  "The Visioneers With Zay Harding",
+        "desc":  "How electric vehicle batteries get a powerful second life; space-derived smart tires are tested.",
+        "end":  "2027-01-03T11:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T11:30:00.0000000",
+        "title":  "CBS News New York Sunday",
+        "desc":  "",
+        "end":  "2027-01-03T12:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T12:00:00.0000000",
+        "title":  "CBS News New York Sunday 7am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2027-01-03T13:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T13:00:00.0000000",
+        "title":  "CBS News New York Sunday 8am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2027-01-03T14:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T14:00:00.0000000",
+        "title":  "CBS News Sunday Morning",
+        "desc":  "News, features, weather and commentary.",
+        "end":  "2027-01-03T15:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T15:30:00.0000000",
+        "title":  "Face the Nation",
+        "desc":  "Margaret Brennan hosts news interviews with distinguished national and foreign figures, offering insight and analysis on the top issues of the day.",
+        "end":  "2027-01-03T16:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T16:30:00.0000000",
+        "title":  "Jets Gameday",
+        "desc":  "Caroline Hendershot and Quincy Enunwa preview the matchup with expert analysis, key storylines and everything you need to know before kickoff.",
+        "end":  "2027-01-03T17:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T17:00:00.0000000",
+        "title":  "Live: The NFL Today",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Russell Wilson and Kyle Long.",
+        "end":  "2027-01-03T18:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T18:00:00.0000000",
+        "title":  "Live: NFL Football",
+        "desc":  "The Jets host the Vikings in NFL regular-season play at MetLife Stadium. Minnesota have won four of the last five meetings between these sides, and arrive as one of the stronger teams in the league against a Jets squad ranked near the bottom.",
+        "end":  "2027-01-03T21:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T21:00:00.0000000",
+        "title":  "Live: NFL Today Postgame",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Matt Ryan, JJ Watt and lead NFL insider Jonathan Jones.",
+        "end":  "2027-01-03T21:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T21:30:00.0000000",
+        "title":  "Live: NFL Today Postgame",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Matt Ryan, JJ Watt and lead NFL insider Jonathan Jones.",
+        "end":  "2027-01-03T22:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T22:00:00.0000000",
+        "title":  "Sail Grand Prix: 2026 Wrap-Up \u0026 2027 Lookahead",
+        "desc":  "Recapping the 2026 season, and previewing what\u0027s to come in 2027.",
+        "end":  "2027-01-03T23:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T23:00:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2027-01-03T23:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T23:30:00.0000000",
+        "title":  "CBS News New York",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
         "end":  "2027-01-04T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T00:00:00.0000000",
+        "title":  "60 Minutes",
+        "desc":  "The largest maker of wooden barrels; singer Christone \"Kingfish\" Ingram and actor Morgan Freeman.",
+        "end":  "2027-01-05T00:00:00.0000000"
     },
     {
         "start":  "2027-01-03T00:00:00.0000000",
@@ -669,6 +411,228 @@
         "start":  "2027-01-03T05:05:00.0000000",
         "title":  "Blue Bloods",
         "desc":  "When a video surfaces of cops being harassed by a group of people at a housing complex, Frank orders a raid to round up anyone with an outstanding warrant, against Garrett\u0027s advice.",
+        "end":  "2027-01-03T06:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T06:05:00.0000000",
+        "title":  "Blue Bloods",
+        "desc":  "A video surfaces of officers partaking in a clear case of entrapment; Frank searches for the leaker; Eddie retaliates against a co-worker who is pranking Jamie; Danny and Baez investigate the murder of a tabloid writer.",
+        "end":  "2027-01-03T07:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T07:05:00.0000000",
+        "title":  "The Equalizer",
+        "desc":  "A local motorcycle club seeks McCall and the team\u0027s help in keeping a member out of prison by proving the illegal guns found in his van were planted; Delilah\u0027s father insists on knowing the truth about McCall\u0027s work.",
+        "end":  "2027-01-03T08:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T08:05:00.0000000",
+        "title":  "In Touch With Dr. Charles Stanley",
+        "desc":  "Charles Stanley, pastor of the First Baptist Church in Atlanta, shares his insights on Christian faith and enlightens viewers with spiritual motivation.",
+        "end":  "2027-01-03T08:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T08:35:00.0000000",
+        "title":  "Natural Blood Pressure Management",
+        "desc":  "Unleash the power of My Best Heart\u0027s patented Red Spinach-Potassium Nitrate combination, plus 8 natural dietary blood pressure regulators to maintain a normal healthy range. Improve circulation and restore more youthful energy and vitality.",
+        "end":  "2027-01-03T09:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T09:00:00.0000000",
+        "title":  "Made in Hollywood",
+        "desc":  "Cameron Diaz; Ed O\u0027Neill; Taraji P. Henson; Danielle Brooks; director Brad Bird; Michael Jai White; Dominic Cooper; Tom Berenger; Tasha Smith; composer Michael Giacchino.",
+        "end":  "2027-01-03T09:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T09:30:00.0000000",
+        "title":  "Inside Edition Weekend",
+        "desc":  "A news magazine show covering entertainment news and celebrity reports; investigative reports dig into top stories and human interest headlines.",
+        "end":  "2027-01-03T10:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T10:00:00.0000000",
+        "title":  "Entertainment Tonight",
+        "desc":  "News and features about performers, productions and the milieu.",
+        "end":  "2027-01-03T11:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T11:00:00.0000000",
+        "title":  "The Visioneers With Zay Harding",
+        "desc":  "How electric vehicle batteries get a powerful second life; space-derived smart tires are tested.",
+        "end":  "2027-01-03T11:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T11:30:00.0000000",
+        "title":  "CBS News New York Sunday",
+        "desc":  "",
+        "end":  "2027-01-03T12:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T12:00:00.0000000",
+        "title":  "CBS News New York Sunday 7am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2027-01-03T13:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T13:00:00.0000000",
+        "title":  "CBS News New York Sunday 8am",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
+        "end":  "2027-01-03T14:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T14:00:00.0000000",
+        "title":  "CBS News Sunday Morning",
+        "desc":  "News, features, weather and commentary.",
+        "end":  "2027-01-03T15:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T15:30:00.0000000",
+        "title":  "Face the Nation",
+        "desc":  "Margaret Brennan hosts news interviews with distinguished national and foreign figures, offering insight and analysis on the top issues of the day.",
+        "end":  "2027-01-03T16:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T16:30:00.0000000",
+        "title":  "Jets Gameday",
+        "desc":  "Caroline Hendershot and Quincy Enunwa preview the matchup with expert analysis, key storylines and everything you need to know before kickoff.",
+        "end":  "2027-01-03T17:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T17:00:00.0000000",
+        "title":  "Live: The NFL Today",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Russell Wilson and Kyle Long.",
+        "end":  "2027-01-03T18:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T18:00:00.0000000",
+        "title":  "Live: NFL Football",
+        "desc":  "The Jets host the Vikings in NFL regular-season play at MetLife Stadium. Minnesota have won four of the last five meetings between these sides, and arrive as one of the stronger teams in the league against a Jets squad ranked near the bottom.",
+        "end":  "2027-01-03T21:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T21:00:00.0000000",
+        "title":  "Live: NFL Today Postgame",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Matt Ryan, JJ Watt and lead NFL insider Jonathan Jones.",
+        "end":  "2027-01-03T21:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T21:30:00.0000000",
+        "title":  "Live: NFL Today Postgame",
+        "desc":  "Featuring highlights, analysis, and the latest news across the league with host James Brown alongside analysts Nate Burleson, Bill Cowher, Matt Ryan, JJ Watt and lead NFL insider Jonathan Jones.",
+        "end":  "2027-01-03T22:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T22:00:00.0000000",
+        "title":  "Sail Grand Prix: 2026 Wrap-Up \u0026 2027 Lookahead",
+        "desc":  "Recapping the 2026 season, and previewing what\u0027s to come in 2027.",
+        "end":  "2027-01-03T23:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T23:00:00.0000000",
+        "title":  "CBS Evening News",
+        "desc":  "Tony Dokoupil shares the day\u0027s most important stories, delivering context and depth to bring greater understanding to one\u0027s world.",
+        "end":  "2027-01-03T23:30:00.0000000"
+    },
+    {
+        "start":  "2027-01-03T23:30:00.0000000",
+        "title":  "CBS News New York",
+        "desc":  "Stay informed with the latest breaking news and headlines.",
         "end":  "2027-01-04T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T00:00:00.0000000",
+        "title":  "60 Minutes",
+        "desc":  "The largest maker of wooden barrels; singer Christone \"Kingfish\" Ingram and actor Morgan Freeman.",
+        "end":  "2027-01-04T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T01:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "HD. 11/05/2026: Olivia recruits her friend Celeste to be the lead plaintiff in a class action lawsuit against an AI training company accused of wage and overtime abuse; meanwhile, Michael, Christy and Natalia track down someone with information on Bo.",
+        "end":  "2027-01-04T02:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T02:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "Michael and Olivia defend a journalist who is framed for murder in a case that exposes the vast surveillance apparatus tracking every American; Bo tries to reconnect with Christy and the team.",
+        "end":  "2027-01-04T03:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T03:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "Michael and Olivia defend a wrongfully imprisoned teen against a tech-biased judge and an ADA citing AI-fabricated precedent; sparks reignite between Michael and Nichole.",
+        "end":  "2027-01-04T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T04:00:00.0000000",
+        "title":  "CBS News New York 11pm",
+        "desc":  "Local news coverage.",
+        "end":  "2027-01-04T04:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T04:35:00.0000000",
+        "title":  "Jets Late Night",
+        "desc":  "",
+        "end":  "2027-01-04T05:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T05:05:00.0000000",
+        "title":  "Joni Table Talk",
+        "desc":  "Joni Lamb, a seasoned interviewer, author and respected leader in the global faith-based community, hosts a roundtable discussion tackling a wide range of relevant issues and hard-hitting topics with candor, humor and wit.",
+        "end":  "2027-01-04T05:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T05:35:00.0000000",
+        "title":  "Bathroom Makeover",
+        "desc":  "Transform your bath affordably in just one day!",
+        "end":  "2027-01-05T00:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T00:00:00.0000000",
+        "title":  "60 Minutes",
+        "desc":  "The largest maker of wooden barrels; singer Christone \"Kingfish\" Ingram and actor Morgan Freeman.",
+        "end":  "2027-01-04T01:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T01:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "HD. 11/05/2026: Olivia recruits her friend Celeste to be the lead plaintiff in a class action lawsuit against an AI training company accused of wage and overtime abuse; meanwhile, Michael, Christy and Natalia track down someone with information on Bo.",
+        "end":  "2027-01-04T02:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T02:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "Michael and Olivia defend a journalist who is framed for murder in a case that exposes the vast surveillance apparatus tracking every American; Bo tries to reconnect with Christy and the team.",
+        "end":  "2027-01-04T03:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T03:00:00.0000000",
+        "title":  "Cupertino",
+        "desc":  "Michael and Olivia defend a wrongfully imprisoned teen against a tech-biased judge and an ADA citing AI-fabricated precedent; sparks reignite between Michael and Nichole.",
+        "end":  "2027-01-04T04:00:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T04:00:00.0000000",
+        "title":  "CBS News New York 11pm",
+        "desc":  "Local news coverage.",
+        "end":  "2027-01-04T04:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T04:35:00.0000000",
+        "title":  "Jets Late Night",
+        "desc":  "",
+        "end":  "2027-01-04T05:05:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T05:05:00.0000000",
+        "title":  "Joni Table Talk",
+        "desc":  "Joni Lamb, a seasoned interviewer, author and respected leader in the global faith-based community, hosts a roundtable discussion tackling a wide range of relevant issues and hard-hitting topics with candor, humor and wit.",
+        "end":  "2027-01-04T05:35:00.0000000"
+    },
+    {
+        "start":  "2027-01-04T05:35:00.0000000",
+        "title":  "Bathroom Makeover",
+        "desc":  "Transform your bath affordably in just one day!",
+        "end":  "2027-01-05T00:00:00.0000000"
     }
 ]
